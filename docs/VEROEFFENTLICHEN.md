@@ -1,74 +1,85 @@
-# Wordwise auf GitHub veröffentlichen
+# Wordwise auf GitHub – veröffentlicht & einfach aktualisierbar
 
-> **Status:** Die App ist vollständig lokal fertig und für GitHub Pages vorbereitet,
-> aber in diesem Arbeitsschritt **noch nicht veröffentlicht** worden. Es gibt
-> noch keine öffentliche Wordwise-URL. Die Anleitung unten beschreibt, wie du
-> das Projekt in ein eigenes GitHub-Repository hochlädst und die enthaltenen
-> Workflows aktivierst.
+> **Status:** Wordwise ist seit **27.12.2026** über GitHub Pages veröffentlicht.
+>
+> | | |
+> |---|---|
+> | **Live-App** | **[wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/)** |
+> | **Quellcode** | [github.com/WGerst-byte/wordwise](https://github.com/WGerst-byte/wordwise) |
+> | **Deployment** | GitHub Actions → GitHub Pages, Branch `main`, HTTPS erzwungen |
+> | **Erster Lauf** | CI erfolgreich; GitHub-Pages-Lauf erfolgreich; Live-URL mit HTTP 200 geprüft |
 
-Der Projektordner enthält die fertige App, die GitHub-Workflows und alle
-Daten. Ein lokales Git-Repository mit Remote wurde noch nicht angelegt; die
-Schritte unten führen dich von null bis zur eigenen Pages-Adresse.
+Du musst nichts mehr einrichten oder veröffentlichen – die App ist bereits
+online. Die folgenden Abschnitte erklären, was eingerichtet wurde, wie du
+später Änderungen hochlädst und wie du bei Bedarf eine eigene Kopie anlegst.
 
-## 1. GitHub-Repository anlegen
+## 1. Was bereits eingerichtet ist
 
-1. Auf [github.com/new](https://github.com/new) ein neues Repository anlegen,
-   z. B. `wordwise`.
-2. **Kein** README, **keine** `.gitignore` und **keine** Lizenz auf GitHub
-   hinzufügen – diese Dateien sind schon im lokalen Projekt.
-3. Als Sichtbarkeit „Public“ wählen (für GitHub Pages im Free-Tarif nötig).
+- Lokales Git-Repository im Projektordner `C:\Users\Walter\Downloads\EnglischApp`,
+  Branch `main`, Remote `origin` =
+  `https://github.com/WGerst-byte/wordwise.git`.
+- Öffentliches GitHub-Repository **`WGerst-byte/wordwise`** mit Beschreibung,
+  Homepage und Topics.
+- GitHub Pages auf **GitHub Actions** gestellt (`build_type: workflow`);
+  HTTPS ist erzwungen.
+- `.github/workflows/ci.yml`: baut den Wortschatz reproduzierbar neu, prüft,
+  ob `data/source/words.json`, `data/vocab.json` und `data/vocab.js` aktuell
+  sind, und führt Unit-Tests sowie die Daten-/PWA-Prüfung aus.
+- `.github/workflows/pages.yml`: veröffentlicht bei jedem Push auf `main`
+  den gesamten statischen Ordner über GitHub Pages.
+- Die App ist unter **https://wgerst-byte.github.io/wordwise/** erreichbar;
+  Manifest, Service Worker, Wortschatz, Icons und Screenshots wurden über
+  HTTPS geprüft.
 
-## 2. Lokales Repository verbinden und pushen
+## 2. Später aktualisieren
 
-Git muss installiert sein. Alternativ kannst du [GitHub Desktop](https://desktop.github.com/)
-öffnen, „Add existing repository“ wählen und den Projektordner hinzufügen.
-Für die Kommandozeile im Projektordner:
+### Mit GitHub Desktop (bequem)
+
+1. GitHub Desktop öffnen. Falls der Ordner nicht in der Repository-Liste
+   steht: **File → Add Local Repository…** → `C:\Users\Walter\Downloads\EnglischApp`
+   auswählen. (Der Ordner ist bereits ein Git-Repository.)
+2. Änderungen an der App vornehmen.
+3. Links die Änderungen prüfen, eine kurze Zusammenfassung schreiben und
+   **Commit to main** klicken.
+4. **Push origin** klicken.
+5. Unter [Actions](https://github.com/WGerst-byte/wordwise/actions) prüfen,
+   ob **CI** und **GitHub Pages** grün sind. Nach etwa einer Minute ist die
+   Änderung unter der Live-URL sichtbar (ggf. mit `Strg`+`F5` neu laden).
+
+### Mit der Kommandozeile
+
+Git ist auf diesem Rechner im GitHub-Desktop-Paket enthalten und nicht im
+globalen `PATH`. Deshalb entweder GitHub Desktop verwenden oder in
+PowerShell den gebündelten Git-Pfad nutzen (Versionsnummer ggf. anpassen):
 
 ```powershell
-cd C:\Users\Walter\Downloads\EnglischApp
-git init -b main
-git add .
-git commit -m "Wordwise v1.0.0"
-git remote add origin https://github.com/DEIN-NAME/wordwise.git
-git push -u origin main
+$git = "$env:LOCALAPPDATA\GitHubDesktop\app-4.0.1\resources\app\git\cmd\git.exe"
+Set-Location "$env:USERPROFILE\Downloads\EnglischApp"
+& $git status
+& $git add -A
+& $git commit -m "Kurze Beschreibung der Änderung"
+& $git push
 ```
 
-`DEIN-NAME` durch deinen GitHub-Benutzernamen ersetzen. Falls `origin` schon
-existiert:
+Alternativ kannst du Git for Windows installieren; danach genügen `git add
+-A`, `git commit -m "…"` und `git push` im Projektordner.
 
-```powershell
-git remote set-url origin https://github.com/DEIN-NAME/wordwise.git
-git push -u origin main
-```
+**Wichtig:** Wurden Dateien geändert, die im `APP_SHELL` von `sw.js` stehen
+(z. B. HTML, CSS, JS, Daten, Bilder), dort `VERSION` erhöhen (z. B.
+`wordwise-v1.0.1`). Sonst zeigen bereits installierte Geräte unter Umständen
+noch die alte App-Shell. Der Pages-Workflow deployt danach automatisch; die
+App bietet bei geöffneter Seite „Eine neue Version von Wordwise ist
+verfügbar“ mit „Jetzt aktualisieren“ an.
 
-Beim ersten Push fragt Git nach Zugangsdaten. Nutze am besten GitHub Desktop
-oder einen Personal Access Token bzw. `gh auth login`; dein Passwort wird nicht
-mehr akzeptiert. Ein eventuell vorhandener `_work/`-Ordner ist nur lokale
-Entwicklungswerkstatt und gehört nicht ins Repository; er steht in
-`.gitignore`. Die hier ausgelieferte Fassung wurde ohne ihn gepackt.
+Vor größeren Änderungen ein JSON-Backup aus der App herunterladen und
+`python scripts/build_vocab.py`, `npm test` sowie `npm run check:data`
+laufen lassen. Der Build schreibt `data/source/words.json`, `data/vocab.json`
+und `data/vocab.js`; diese drei Dateien gehören mit ins Commit.
 
-## 3. GitHub Pages aktivieren
+## 3. Auf dem Smartphone installieren
 
-1. Im Repository **Settings → Pages** öffnen.
-2. Unter **Build and deployment → Source** die Option **GitHub Actions**
-   auswählen (nicht „Deploy from a branch“).
-3. Der Workflow `.github/workflows/pages.yml` startet automatisch nach dem
-   Push auf `main`. Unter **Actions** den Lauf „GitHub Pages“ beobachten.
-4. Nach etwa einer Minute erscheint die Adresse:
-   `https://DEIN-NAME.github.io/wordwise/`
-
-Alle Pfade sind relativ (`./`), deshalb funktioniert das Projekt auch in
-einem Unterordner wie `/wordwise/` ohne Anpassung. Die Datei `.nojekyll` ist
-enthalten.
-
-**Falls Actions nicht verfügbar sind:** Unter Settings → Pages →
-„Deploy from a branch“ wählen, Branch `main`, Ordner `/ (root)`. Der
-Workflow kann dann unverändert im Repository bleiben.
-
-## 4. Auf dem Smartphone installieren
-
-Die Seite muss über **HTTPS** erreichbar sein – bei GitHub Pages ist das
-automatisch der Fall. Öffne die Pages-Adresse:
+Öffne **[wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/)**
+auf dem Gerät – die Seite ist per HTTPS erreichbar:
 
 - **Android (Chrome):** Menü (⋮) → „App installieren“ oder „Zum
   Startbildschirm hinzufügen“.
@@ -77,18 +88,16 @@ automatisch der Fall. Öffne die Pages-Adresse:
 - **Desktop (Chrome/Edge):** Installationssymbol in der Adressleiste oder
   Browsermenü → „Wordwise installieren“.
 
-In Wordwise selbst führen die Buttons **App installieren** (Sidebar, mobil
-oben rechts bzw. in den Einstellungen) zur Anleitung, falls der Browser
-keinen automatischen Installationsdialog anbietet.
+In Wordwise selbst führen die Buttons **App installieren** zur Anleitung,
+falls der Browser keinen automatischen Installationsdialog anbietet. Nach
+dem ersten vollständigen Laden werden App-Shell, Wortschatz, Schriften,
+Bilder und Icons vom Service Worker gespeichert; danach funktioniert die App
+auch ohne Internet.
 
-Nach dem ersten vollständigen Laden werden App-Shell, Wortschatz, Schriften,
-Bilder und Icons vom Service Worker gespeichert. Danach funktioniert Wordwise
-auch ohne Internet. Der erste Besuch und die Installation benötigen noch
-eine Verbindung.
+## 4. Nach einem Deploy prüfen
 
-## 5. Nach dem ersten Deploy prüfen
-
-1. `https://DEIN-NAME.github.io/wordwise/` öffnen und die Begrüßung abschließen.
+1. [wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/)
+   öffnen und die Begrüßung abschließen.
 2. Eine Karte beantworten, Seite neu laden: Der Fortschritt bleibt erhalten.
 3. In den DevTools unter **Application → Service Workers** prüfen, ob der
    Worker aktiv ist; unter **Cache Storage** liegt `static-wordwise-v1.0.0`.
@@ -96,32 +105,43 @@ eine Verbindung.
    weiter funktionieren.
 5. Auf dem Smartphone installieren und die App einmal im Standalone-Modus
    öffnen.
-6. In den Einstellungen ein JSON-Backup herunterladen und die Datei
-   aufbewahren.
 
-## 6. Repository auf GitHub hübsch machen
+## 5. Repository auf GitHub
 
-- **About:** Beschreibung z. B. „Offlinefähige Englisch-Lern-PWA mit 1.817
-  Grundwörtern, SRS, Import und Fortschritt – ohne Konto und Tracking.“
-- **Topics:** `english`, `englisch`, `language-learning`, `pwa`,
-  `offline-first`, `spaced-repetition`, `vanilla-javascript`, `education`.
-- **Website:** deine Pages-Adresse.
-- **Social Preview:** `assets/screenshots/desktop-heute.png` hochladen.
-- **Releases:** Nach dem ersten Deploy ein Release `v1.0.0` anlegen.
+Beschreibung, Homepage (`https://wgerst-byte.github.io/wordwise/`) und Topics
+sind gesetzt. Optional kannst du unter **Settings → General → Social preview**
+noch `assets/screenshots/desktop-heute.png` hochladen. Unter **Releases**
+lässt sich bei Bedarf ein Release `v1.0.0` anlegen.
 
-## 7. Später aktualisieren
+## 6. Eigene Kopie in einem anderen Repository veröffentlichen
 
-1. Änderungen committen und auf `main` pushen.
-2. Wurden Dateien geändert, die im `APP_SHELL` von `sw.js` stehen, dort
-   `VERSION` erhöhen (z. B. `wordwise-v1.0.1`). Sonst zeigen installierte
-   Geräte u. U. noch die alte App-Shell.
-3. Der Pages-Workflow deployt automatisch. Die App zeigt bei geöffneter
-   Seite „Eine neue Version von Wordwise ist verfügbar“ mit
-   „Jetzt aktualisieren“.
-4. Vor größeren Änderungen ein JSON-Backup aus der App herunterladen und
-   `python scripts/build_vocab.py` sowie `npm test` laufen lassen.
+Falls du die App einmal unter einem anderen Konto oder Repository-Namen
+veröffentlichen möchtest:
 
-## 8. Rechte an der Wortliste
+1. Auf [github.com/new](https://github.com/new) ein leeres öffentliches
+   Repository anlegen (kein README, keine `.gitignore`, keine Lizenz).
+2. Im Projektordner das Remote umbiegen:
+
+   ```powershell
+   $git = "$env:LOCALAPPDATA\GitHubDesktop\app-4.0.1\resources\app\git\cmd\git.exe"
+   Set-Location "$env:USERPROFILE\Downloads\EnglischApp"
+   & $git remote set-url origin https://github.com/DEIN-NAME/DEIN-REPO.git
+   & $git push -u origin main
+   ```
+
+3. Im neuen Repository **Settings → Pages → Build and deployment → Source**
+   auf **GitHub Actions** stellen. Der enthaltene Workflow
+   `.github/workflows/pages.yml` veröffentlicht die App dann unter
+   `https://DEIN-NAME.github.io/DEIN-REPO/`.
+4. Alle Pfade sind relativ (`./`), deshalb funktioniert das Projekt auch in
+   einem Unterordner wie `/DEIN-REPO/` ohne Anpassung. Die Datei `.nojekyll`
+   ist enthalten.
+
+**Falls Actions nicht verfügbar sind:** Unter Settings → Pages →
+„Deploy from a branch“ wählen, Branch `main`, Ordner `/ (root)`. Der
+Workflow kann dann unverändert im Repository bleiben.
+
+## 7. Rechte an der Wortliste
 
 Die MIT-Lizenz deckt Code und Dokumentation. Die 15 Themen und 1.940
 Quellzeilen stammen aus der zuvor erstellten Palabra-App des
@@ -129,8 +149,8 @@ Projekteigentümers. Die englischen Wörter, Alternativen, Beispielsätze und
 Lernhilfen wurden für Wordwise neu erstellt (Stand 27.12.2026); es wurde
 keine fremde Wortliste mit anderer Lizenz eingebunden.
 
-Vor einer öffentlichen Veröffentlichung bitte prüfen, ob die thematische
-Vorlage aus der Palabra-App weitergegeben werden darf, oder die Quelle in
-[data/README.md](../data/README.md) ergänzen. Die App bezieht ihren Wortschatz
-aus `data/vocab.js`; für eine ganz andere Liste genügen Anpassungen an
-`data/source/` und `scripts/build_vocab.py`.
+Die thematische Vorlage ist im öffentlichen Repository enthalten. Falls du
+die Rechte an dieser Vorlage nicht selbst halten solltest, prüfe die
+Weitergabe vor einer öffentlichen Veröffentlichung oder ersetze sie durch
+eine eigene Liste; die Quelle ist in [data/README.md](../data/README.md)
+beschrieben.

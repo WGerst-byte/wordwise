@@ -2,8 +2,9 @@
 
 Stand: 27.12.2026 · Wordwise 1.0.0
 
-Geprüft wurde die lokale Fassung im Projektordner `EnglischApp`. Die
-automatisierten Daten- und Unit-Prüfungen sowie die Browserabläufe sind
+Geprüft wurde die lokale Fassung im Projektordner `EnglischApp` und die
+veröffentlichte Fassung unter **https://wgerst-byte.github.io/wordwise/**.
+Die automatisierten Daten- und Unit-Prüfungen sowie die Browserabläufe sind
 reproduzierbar; die Screenshots verwenden einen **Demo-Lernstand** (30
 gesehene Wörter, 7-Tage-Serie, 4 fällige Karten, 8 neue Wörter heute) und
 keine echten Nutzerdaten.
@@ -67,6 +68,8 @@ sind nicht Teil der App-Auslieferung.
 | 390 × 844 px: Heute, Lernen, Feedback; kein horizontaler Überlauf, Bottom-Navigation sichtbar | bestanden |
 | 1440 × 960 / 1440 × 900 / 1280 × 800: kein horizontaler Überlauf; Screenshots erstellt | bestanden |
 | Keine JavaScript-Ausnahmen, keine Konsolenfehler in den Flow-, Import-, Backup-, Tastatur- und Screenshot-Läufen | bestanden |
+| GitHub-Veröffentlichung: Repository `WGerst-byte/wordwise` öffentlich, Branch `main` gepusht, CI-Lauf erfolgreich, Pages-Workflow erfolgreich | bestanden |
+| Live-URL per HTTPS: Startseite (HTTP 200, Titel „Wordwise – Englisch, das bleibt.“), Manifest, `sw.js`, `data/vocab.json`, Icon, Screenshot und README erreichbar | bestanden |
 
 **Service Worker / Offline:**
 
@@ -133,9 +136,10 @@ sind nicht Teil der App-Auslieferung.
 - **Sprachausgabe mit einer bestimmten Systemstimme.** Die App nutzt die
   Browser-Sprachsynthese; ob eine englische Stimme offline verfügbar ist,
   hängt vom Gerät ab. Ohne Audio funktioniert alles andere vollständig.
-- **GitHub-Pages-Deployment.** Die Workflows und die Anleitung sind
-  vorbereitet, aber es wurde kein Repository angelegt und kein Deploy
-  ausgeführt; eine öffentliche URL existiert noch nicht.
+- **Test der Live-App auf einem echten Smartphone.** Das Deployment war
+  erfolgreich und die HTTPS-Endpunkte wurden geprüft; die Installation und
+  ein kompletter Lernablauf auf einem physischen Android-/iOS-Gerät stehen
+  noch aus.
 - **Fachliche CEFR-Einstufung.** Die Karten enthalten bewusst keine
   CEFR-Level; die Auswahl deckt einen breiten Grundwortschatz ab, ist aber
   keine zertifizierte Niveaustufe.
@@ -160,5 +164,5 @@ sind nicht Teil der App-Auslieferung.
 | Keine Dark Patterns, keine Werbung, keine Bestrafung | **erfüllt** |
 | Tests für SRS, Antwortprüfung, Auswahl | **erfüllt** – 65 Unit-Tests gesamt |
 | README mit Start, Importformat, Tastenkürzeln, Didaktik | **erfüllt** |
-| GitHub-Vorbereitung | **erfüllt** – CI, Pages-Workflow, Lizenz, Templates, Anleitung; noch kein Deploy |
+| GitHub-Veröffentlichung | **erfüllt** – öffentliches Repository, CI, Pages-Workflow, HTTPS-Live-URL, Lizenz, Templates, Update-Anleitung |
 | Smartphone-tauglich und installierbar | **erfüllt als PWA** – Manifest, Icons, Screenshots, Service Worker und mobile Ansicht geprüft; physische Installation offen |

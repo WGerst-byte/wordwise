@@ -3,6 +3,8 @@
 **Die offlinefähige Englisch-Lern-App fürs Handy, Tablet und den Desktop.**
 1.817 Grundwörter aus 15 Themen, jedes mit Beispielsatz und deutscher Übersetzung, kluge Wiederholungen, eigene Wortlisten und Fortschritt – ohne Konto, ohne Backend, ohne Tracking.
 
+**Live:** [wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/) · **Quellcode:** [github.com/WGerst-byte/wordwise](https://github.com/WGerst-byte/wordwise)
+
 Wordwise ist die Englisch-Schwester der Spanisch-App **Palabra**: gleiche ruhige Lernidee, gleiches Designsystem, gleiche Datenschutzversprechen – aber ein neu erstellter englischer Wortschatz, englische Antwortlogik und eine eigene Wortmarke. Für die Einrichtung brauchst du keinen neuen Prompt; die Spanisch-App diente als Bauplan.
 
 | Desktop | Smartphone |
@@ -45,9 +47,9 @@ Beim ersten Start fragt Wordwise nach deinem Rhythmus (5, 10 oder 15 Minuten) un
 
 ## Veröffentlichung & Updates
 
-**Status:** Die App ist vollständig lokal fertig und für GitHub Pages vorbereitet; eine eigene öffentliche URL wurde in diesem Arbeitsschritt nicht eingerichtet. (Die frühere Palabra-URL gehört zur Spanisch-App und wird hier nicht verwendet.)
+**Status:** Veröffentlicht am 27.12.2026 unter **[wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/)**. Der Quellcode liegt unter **[github.com/WGerst-byte/wordwise](https://github.com/WGerst-byte/wordwise)**; GitHub Pages wird über GitHub Actions aus dem Branch `main` deployt. Der erste CI-Lauf und der Pages-Lauf waren erfolgreich.
 
-Für eine eigene Veröffentlichung: leeres GitHub-Repository anlegen, `origin` auf die eigene Adresse setzen, `main` pushen und unter **Settings → Pages → Source** „GitHub Actions“ wählen. Jeder Push auf `main` startet dann die CI und das GitHub-Pages-Deployment; die Workflows liegen unter `.github/workflows/`. Die ausführliche Anleitung (inkl. Fallback ohne Actions, Updates und Rechtecheck) steht in **[docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md)**.
+Das lokale Repository ist eingerichtet (`main`, Remote `origin`). Für Updates genügt ein Commit und ein Push auf `main` – GitHub Desktop oder die Kommandozeile; die Workflows unter `.github/workflows/` starten CI und Deployment automatisch. Für eine eigene Kopie in einem anderen Repository: leeres GitHub-Repository anlegen, `origin` auf die eigene Adresse setzen, `main` pushen und unter **Settings → Pages → Source** „GitHub Actions“ wählen. Die ausführliche Anleitung (inkl. GitHub Desktop, Fallback ohne Actions, Updates und Rechtecheck) steht in **[docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md)**.
 
 Enthalten sind außerdem:
 
@@ -59,7 +61,7 @@ Enthalten sind außerdem:
 
 ## Auf dem Smartphone installieren
 
-Wordwise ist eine installierbare **PWA** – kein App-Store, keine Anmeldung, keine Kosten. Nach dem ersten Laden liegen alle Dateien im Cache.
+Wordwise ist eine installierbare **PWA** – kein App-Store, keine Anmeldung, keine Kosten. Nach dem ersten Laden liegen alle Dateien im Cache. Öffne auf dem Smartphone einfach **[wgerst-byte.github.io/wordwise](https://wgerst-byte.github.io/wordwise/)** und installiere die App wie unten beschrieben.
 
 | Gerät | Installation |
 |---|---|
