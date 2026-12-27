@@ -1,0 +1,27 @@
+name: Idee oder Verbesserung
+description: Ein Vorschlag für neue Inhalte oder bessere Bedienung.
+title: "[Idee] "
+labels: []
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschst du dir?
+      description: Beschreibe die Idee und welches Problem sie für dich löst.
+    validations:
+      required: true
+  - type: textarea
+    id: didactic
+    attributes:
+      label: Passt es zu den Lernprinzipien?
+      description: Wordwise setzt auf freundliches, adaptives Lernen ohne Bestrafung, Verknappung oder Werbung. Wie fügt sich deine Idee dazu?
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativen oder Beispiele
+      description: Optional – z. B. Skizze, anderes Lernwerkzeug oder konkrete Wortliste.
+    validations:
+      required: false
+

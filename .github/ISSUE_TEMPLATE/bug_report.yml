@@ -1,0 +1,52 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet.
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du hilfst, Wordwise besser zu machen. Bitte beschreibe den Fehler so konkret wie möglich – ohne persönliche Lerninhalte oder private Daten zu teilen.
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe das erwartete und das tatsächliche Verhalten.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachvollziehen
+      placeholder: |
+        1. „Lernen“ öffnen
+        2. Antwort „…“ eingeben
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Gerät, Browser & Version
+      placeholder: z. B. iPhone 14, Safari 18 / Windows 11, Chrome 131
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Wie wird Wordwise genutzt?
+      options:
+        - Als installierte App (PWA)
+        - Im Browser
+        - Lokal über einen Entwicklungsserver
+        - Weiß ich nicht
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Weitere Hinweise
+      description: Optional – z. B. Screenshot, Konsolenfehler oder ob es offline passiert.
+    validations:
+      required: false
+

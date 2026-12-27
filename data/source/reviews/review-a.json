@@ -1,0 +1,702 @@
+[
+  {
+    "id": "w0068",
+    "field": "acceptEn",
+    "current": [
+      "a lot",
+      "many",
+      "a lot of"
+    ],
+    "proposed": [
+      "a lot",
+      "a lot of"
+    ],
+    "reason": "\"many\" bedeutet „viele“ (zählbar); „viel“ + unzählbares Nomen (Beispiel: much time) heißt much. \"a lot\"/\"a lot of\" sind als umgangssprachliche Entsprechungen tragbar, \"many\" ist es nicht.",
+    "severity": "must"
+  },
+  {
+    "id": "w0069",
+    "field": "acceptEn",
+    "current": [
+      "few"
+    ],
+    "proposed": [],
+    "reason": "\"few\" = wenige (zählbar); „wenig“ + unzählbares Nomen (Beispiel: little milk) = little. \"few\" ist keine gleichwertige Antwort.",
+    "severity": "must"
+  },
+  {
+    "id": "w0071",
+    "field": "acceptEn",
+    "current": [
+      "too many"
+    ],
+    "proposed": [],
+    "reason": "\"too many\" = zu viele (zählbar); „zu viel“ + unzählbares Nomen (Beispiel: too much sugar) = too much.",
+    "severity": "must"
+  },
+  {
+    "id": "w0076",
+    "field": "acceptEn",
+    "current": [
+      "anything"
+    ],
+    "proposed": [],
+    "reason": "\"anything\" = irgendetwas (v. a. in Fragen/Verneinungen); im bejahten Aussagesatz \"I have something to tell you\" ist \"anything\" falsch.",
+    "severity": "must"
+  },
+  {
+    "id": "w0086",
+    "field": "acceptEn",
+    "current": [
+      "bigger",
+      "larger",
+      "elder"
+    ],
+    "proposed": [
+      "elder"
+    ],
+    "reason": "\"bigger\"/\"larger\" = (räumlich) größer; gemeint ist „älter“ (older brother). „Größer“ ist hier nur umgangssprachlich für „älter“; die Karte prüft older. \"elder\" ist gleichwertig.",
+    "severity": "must"
+  },
+  {
+    "id": "w0087",
+    "field": "acceptEn",
+    "current": [
+      "smaller"
+    ],
+    "proposed": [],
+    "reason": "\"smaller\" = kleiner (Größe); gemeint ist „jünger“ (younger sister). \"smaller\" trifft die gemeinte Bedeutung nicht.",
+    "severity": "must"
+  },
+  {
+    "id": "w0139",
+    "field": "acceptEn",
+    "current": [
+      "yet"
+    ],
+    "proposed": [],
+    "reason": "Im bejahten Satz entspricht „noch“ = still; \"yet\" steht in Fragen/Verneinungen („noch nicht“ = not yet). Für \"She is still waiting\" ist \"yet\" keine gleichwertige Antwort. (Zusätzlich akzeptiert die App \"nor\"/\"or\" über w1815 außerhalb des Bereichs.)",
+    "severity": "must"
+  },
+  {
+    "id": "w0176",
+    "field": "acceptEn",
+    "current": [
+      "bright"
+    ],
+    "proposed": [],
+    "reason": "In der Farbbedeutung ist „hell“ = light (heller Grünton, light shade of green), nicht bright (= leuchtend/kräftig). \"bright shade of green\" ist eine andere Aussage. (w1317 \"bright | hell/klar\" sorgt außerhalb des Bereichs zusätzlich für \"bright\"/\"clear\".)",
+    "severity": "must"
+  },
+  {
+    "id": "w0352",
+    "field": "acceptEn",
+    "current": [
+      "recipe"
+    ],
+    "proposed": [],
+    "reason": "\"recipe\" = Kochrezept; „Rezept“ beim Arzt = prescription. Klassischer falscher Freund; das Beispiel (Schmerzmittel) ist eindeutig medizinisch. Die inzwischen ergänzte Notiz zu w0352 warnt selbst vor \"recipe\" – acceptEn widerspricht dem.",
+    "severity": "must"
+  },
+  {
+    "id": "w0361",
+    "field": "acceptEn",
+    "current": [
+      "jab",
+      "vaccine"
+    ],
+    "proposed": [
+      "jab"
+    ],
+    "reason": "\"vaccine\" = Impfstoff, nicht Impfung. \"jab\" (brit. ugs. für Impfung) ist gleichwertig.",
+    "severity": "must"
+  },
+  {
+    "id": "w0435",
+    "field": "acceptEn",
+    "current": [
+      "contact lens"
+    ],
+    "proposed": [],
+    "reason": "Singular bei pluralischem Prompt „Kontaktlinsen“; bloße Numerusvariante, laut Auftrag nicht zulässig.",
+    "severity": "must"
+  },
+  {
+    "id": "w0436",
+    "field": "acceptEn",
+    "current": [
+      "clock"
+    ],
+    "proposed": [],
+    "reason": "\"watch\" = Armbanduhr; \"clock\" = Wand-/Standuhr. Die Karte und das Beispiel („My watch is five minutes fast“) meinen die Armbanduhr; \"clock\" ist keine gleichwertige Antwort.",
+    "severity": "must"
+  },
+  {
+    "id": "w0461",
+    "field": "acceptEn",
+    "current": [
+      "get dressed",
+      "dress"
+    ],
+    "proposed": [],
+    "reason": "\"put on\" = etwas anziehen (mit Objekt: Put on your coat); \"get dressed\"/\"dress\" = sich anziehen (reflexiv) und haben ihre eigene Karte w0459. Der Prompt „anziehen“ ist hier transitiv gemeint.",
+    "severity": "must"
+  },
+  {
+    "id": "w0474",
+    "field": "acceptEn",
+    "current": [
+      "classical"
+    ],
+    "proposed": [],
+    "reason": "\"classical\" = klassisch (Musik/Antike); \"classic\" = klassisch/zeitlos (Kleidung). „A classical white shirt“ wäre nicht dasselbe wie „a classic white shirt“.",
+    "severity": "must"
+  },
+  {
+    "id": "w0851",
+    "field": "acceptEn",
+    "current": [
+      "ride",
+      "go"
+    ],
+    "proposed": [],
+    "reason": "Die Karte lehrt \"drive\" = (Auto) fahren. \"ride\" = reiten/Fahrrad fahren, \"go\" = gehen/fahren allgemein; für das Beispiel „My father drives me to school“ sind beide nicht gleichwertig.",
+    "severity": "must"
+  },
+  {
+    "id": "w0871",
+    "field": "acceptEn",
+    "current": [
+      "heaven"
+    ],
+    "proposed": [],
+    "reason": "\"sky\" = Himmel (Firmament); \"heaven\" = Himmel (Paradies). Das Beispiel „The sky turned bright orange“ verträgt kein \"heaven\".",
+    "severity": "must"
+  },
+  {
+    "id": "w0970",
+    "field": "acceptEn",
+    "current": [
+      "rabbit"
+    ],
+    "proposed": [],
+    "reason": "\"rabbit\" = Kaninchen, \"hare\" = Feldhase. Anderes Tier; „Kaninchen“ hat bereits die Karte w0559 (rabbit).",
+    "severity": "must"
+  },
+  {
+    "id": "w0986",
+    "field": "acceptEn",
+    "current": [
+      "ape"
+    ],
+    "proposed": [],
+    "reason": "\"ape\" = Menschenaffe; \"monkey\" = Affe (i. d. R. mit Schwanz). Nicht deckungsgleich; das Beispiel spricht vom Affen, der eine Banane stiehlt.",
+    "severity": "must"
+  },
+  {
+    "id": "w1003",
+    "field": "acceptEn",
+    "current": [
+      "tortoise"
+    ],
+    "proposed": [],
+    "reason": "\"tortoise\" = Landschildkröte, \"turtle\" = (Meeres-)Schildkröte. Das Beispiel ist ausdrücklich eine „sea turtle“; „Schildkröte“ ist allgemeiner, die Karte lehrt turtle.",
+    "severity": "must"
+  },
+  {
+    "id": "w1013",
+    "field": "acceptEn",
+    "current": [
+      "midge",
+      "gnat"
+    ],
+    "proposed": [],
+    "reason": "\"midge\"/\"gnat\" sind andere (nicht stechende) Mücken; \"mosquito\" = Stechmücke. Das Beispiel „A mosquito bit my arm“ passt nicht zu midge/gnat.",
+    "severity": "must"
+  },
+  {
+    "id": "w1021",
+    "field": "acceptEn",
+    "current": [
+      "hawk"
+    ],
+    "proposed": [],
+    "reason": "\"hawk\" = Habicht/Bussard, \"falcon\" = Falke. Anderer Greifvogel; nicht gleichwertig.",
+    "severity": "must"
+  },
+  {
+    "id": "w1022",
+    "field": "acceptEn",
+    "current": [
+      "owl",
+      "horned owl"
+    ],
+    "proposed": [],
+    "reason": "„Uhu“ = \"eagle owl\". \"owl\" ist der Oberbegriff (Eule), \"horned owl\" eine andere Art (Ohreule). Beide treffen die Art nicht.",
+    "severity": "must"
+  },
+  {
+    "id": "w0219",
+    "field": "merge",
+    "current": "boyfriend | de: \"Freund/Bräutigam\" | acceptEn: [\"groom\"]",
+    "proposed": "en: \"boyfriend\" | de: \"Freund\" | acceptEn: []",
+    "reason": "\"Bräutigam\" ist nicht \"boyfriend\"; \"groom\" ist keine gleichwertige Antwort. Die Mischung stammt aus span. \"novio\" (Freund/Bräutigam). Im EN→DE-Modus würde sonst für \"boyfriend\" auch \"Bräutigam\" akzeptiert; zudem akzeptiert \"Freund\" dann \"groom\". Für „Bräutigam“ ggf. eigene Karte (groom).",
+    "severity": "must"
+  },
+  {
+    "id": "w0220",
+    "field": "merge",
+    "current": "girlfriend | de: \"Freundin/Braut\" | acceptEn: [\"bride\"]",
+    "proposed": "en: \"girlfriend\" | de: \"Freundin\" | acceptEn: []",
+    "reason": "\"Braut\" ist nicht \"girlfriend\"; \"bride\" ist keine gleichwertige Antwort (span. \"novia\"). Im EN→DE-Modus würde für \"girlfriend\" auch \"Braut\" akzeptiert. Für „Braut“ ggf. eigene Karte (bride).",
+    "severity": "must"
+  },
+  {
+    "id": "w0225",
+    "field": "merge",
+    "current": "child | de: \"Kind/Junge\" | acceptEn: [\"boy\"]",
+    "proposed": "en: \"child\" | de: \"Kind\" | acceptEn: []",
+    "reason": "\"Junge\" = boy, „Kind“ = child. Die Karte lehrt child; \"boy\" ist keine gleichwertige Antwort. EN→DE \"child\" akzeptiert derzeit auch „Junge“. Für „Junge/boy“ ggf. eigene Karte.",
+    "severity": "must"
+  },
+  {
+    "id": "w0240",
+    "field": "merge",
+    "current": "companion | de: \"Kollege/Kollegin/Gefährte/Gefährtin\" | acceptEn: [\"colleague\"]",
+    "proposed": "en: \"companion\" | de: \"Gefährte/Gefährtin\" | acceptEn: []",
+    "reason": "\"companion\" = Gefährte/Begleiter/in, nicht Kollege/Kollegin (colleague, w0242). Die de-Aliase kollidieren mit w0242 („Kollege“/„Gefährte“); EN→DE \"companion\" akzeptiert auch „Kollege/Kollegin“, DE→EN „Kollege“ auch \"companion\". Bitte zusammen mit w0242 bereinigen.",
+    "severity": "must"
+  },
+  {
+    "id": "w0242",
+    "field": "de",
+    "current": "Kollege/Gefährte",
+    "proposed": "Kollege/Kollegin",
+    "reason": "„Gefährte“ gehört zu companion (w0240), nicht zu colleague; der Alias kollidiert mit w0240 und sorgt dafür, dass „Gefährte“ auch companion akzeptiert. Bitte de auf „Kollege/Kollegin“ setzen (acceptEn coworker/co-worker bleibt).",
+    "severity": "must"
+  },
+  {
+    "id": "w0257",
+    "field": "merge",
+    "current": "police officer | de: \"Polizei/Polizist\" | acceptEn: [\"police\"]",
+    "proposed": "en: \"police officer\" | de: \"Polizist/Polizistin\" | acceptEn: []",
+    "reason": "\"police\" = Polizei (Institution/Behörde), kein \"police officer\". „Polizei“ ist keine Personenbezeichnung; EN→DE \"police officer\" akzeptiert derzeit auch „Polizei“.",
+    "severity": "must"
+  },
+  {
+    "id": "w0429",
+    "field": "merge",
+    "current": "handkerchief | de: \"Taschentuch/Halstuch\" | acceptEn: [\"scarf\"]",
+    "proposed": "de: \"Taschentuch\" | acceptEn: []",
+    "reason": "\"handkerchief\" = Taschentuch; „Halstuch“ = scarf (vgl. w0424 scarf | Schal). Das Beispiel verwendet ein Taschentuch; \"scarf\" ist keine gleichwertige Antwort. EN→DE \"handkerchief\" akzeptiert derzeit auch „Halstuch“.",
+    "severity": "must"
+  },
+  {
+    "id": "w0483",
+    "field": "merge",
+    "current": "dish | de: \"Gericht/Teller\" | acceptEn: [\"plate\"]",
+    "proposed": "de: \"Gericht\" | acceptEn: []",
+    "reason": "\"dish\" = Gericht (bzw. Schüssel), \"plate\" = Teller. Das Beispiel ist ein Gemüsegericht. EN→DE \"dish\" akzeptiert derzeit auch „Teller“.",
+    "severity": "must"
+  },
+  {
+    "id": "w0893",
+    "field": "merge",
+    "current": "weather | de: \"Wetter/Zeit\" | acceptEn: [\"time\"]",
+    "proposed": "de: \"Wetter\" | acceptEn: []",
+    "reason": "\"weather\" = Wetter, nicht „Zeit“ (span. \"tiempo\"); \"time\" ist keine gleichwertige Antwort. Das Beispiel handelt vom Wetter; EN→DE \"weather\" akzeptiert derzeit auch „Zeit“.",
+    "severity": "must"
+  },
+  {
+    "id": "w1034",
+    "field": "merge",
+    "current": "w0556: chicken | de \"Huhn\" | acceptEn []; w1034: chicken | de \"Huhn/Küken\" | acceptEn [\"hen\", \"chick\"]",
+    "proposed": "w1034: de \"Huhn (Tier)\" | acceptEn [\"hen\"] (w0556 bleibt \"Huhn\")",
+    "reason": "\"Küken\" = chick, nicht chicken; \"chick\" ist keine gleichwertige Antwort. Über die gemeinsame englische Form akzeptiert w0556 (Huhn = Fleisch) derzeit auch „Küken“ und \"hen\". „Huhn (Tier)“ trennt das Paar wie „Fisch (Speise)/(Tier)“; die Basisantwort \"Huhn\" bleibt über w0556 (gleiche en) akzeptiert. Klammer-Toleranz siehe Befund \"other\" zu w0560.",
+    "severity": "must"
+  },
+  {
+    "id": "w0500",
+    "field": "merge",
+    "current": "w0499: pasta | \"Nudeln\" | acceptEn [\"noodles\"]; w0500: noodles | \"Nudeln\" | acceptEn [\"pasta\"]",
+    "proposed": "w0500 in w0499 zusammenführen (w0500 entfernen): w0499 en \"pasta\", de \"Nudeln\", acceptEn [\"noodles\"]",
+    "reason": "Beide Karten haben identischen Prompt „Nudeln“ und akzeptieren gegenseitig ihre Antwort; sie sind weder in DE→EN noch in EN→DE unterscheidbar (doppelte Karte, doppelte MC-Frage mit verschiedener „richtiger“ Lösung). Zusammenführen ist die sauberste Lösung.",
+    "severity": "must"
+  },
+  {
+    "id": "w0560",
+    "field": "other",
+    "current": "de mit Klammerzusatz: \"Fisch (Speise)\" (w0560), \"Fisch (Tier)\" (w0952), \"Eis (gefrorenes Wasser)\" (w0648), \"Tasche (am Kleidungsstück)\" (w0444); \"Glas (Material)\" (w0679). checkAnswer akzeptiert im EN→DE-Modus nur die Eingabe mit Klammertext: \"Fisch\", \"Eis\", \"Tasche\" → incorrect (getestet mit js/core/matching.js).",
+    "proposed": "Matching: Klammerzusätze bei de-Antworten optional machen (Basiswort, z. B. \"Fisch\", zusätzlich akzeptieren) oder die de-Prompts ohne Klammer führen. Inhaltlich soll die Disambiguierung bleiben.",
+    "reason": "Bewusste Disambiguierung ist inhaltlich okay (vgl. Vorgabe), aber die App verlangt aktuell den Klammertext (Tipp: „2 Wörter“). Natürliche Antworten wie \"Fisch\" auf \"fish\" gelten als falsch. Betroffen sind alle Klammer-Prompts im Bereich; \"Glas\" funktioniert nur zufällig über w0642 (glass | Glas). Ein Fix im Matching ist einer Änderung der Prompts vorzuziehen.",
+    "severity": "must"
+  },
+  {
+    "id": "w0170",
+    "field": "acceptEn",
+    "current": [
+      "rose"
+    ],
+    "proposed": [],
+    "reason": "\"rose\" ist ein bestimmter, deutlich dunklerer Roséton und nicht der allgemeine Begriff „rosa“ (= pink); als gleichwertige Antwort zu speziell.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0185",
+    "field": "acceptEn",
+    "current": [
+      "sky-blue",
+      "light blue"
+    ],
+    "proposed": [
+      "sky-blue"
+    ],
+    "reason": "\"light blue\" = hellblau; „himmelblau“ ist eine bestimmte helle Blautönung (sky blue). \"sky-blue\" ist die Schreibvariante; \"light blue\" nur eine Annäherung.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0355",
+    "field": "acceptEn",
+    "current": [
+      "nursing station"
+    ],
+    "proposed": [],
+    "reason": "\"nursing station\" = Schwesternzimmer/Stationszimmer; \"ward\" = Krankenhausstation/Pflegestation. Nicht dasselbe.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0362",
+    "field": "acceptEn",
+    "current": [
+      "test"
+    ],
+    "proposed": [],
+    "reason": "\"test\" = Test/Untersuchung, „Analyse“ = analysis. Im Beispiel „blood analysis“ ist \"test\" nur eine verwandte, nicht gleichwertige Übersetzung (Bluttest).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0406",
+    "field": "acceptEn",
+    "current": [
+      "hoodie"
+    ],
+    "proposed": [],
+    "reason": "\"hoodie\" = Kapuzenpullover; ein sweatshirt kann ohne Kapuze sein. Zu speziell.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0426",
+    "field": "acceptEn",
+    "current": [
+      "beanie",
+      "hat"
+    ],
+    "proposed": [
+      "beanie"
+    ],
+    "reason": "\"hat\" = Hut (Oberbegriff); „Mütze“ = woolly hat/beanie. \"hat\" ist zu breit; zudem akzeptiert die App „Hut“ (w0427) dann auch „Mütze“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0430",
+    "field": "acceptEn",
+    "current": [
+      "bag"
+    ],
+    "proposed": [],
+    "reason": "\"bag\" = Tasche (allgemein); „Handtasche“ = handbag. \"bag\" ist zu breit.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0537",
+    "field": "acceptEn",
+    "current": [
+      "pepper",
+      "sweet pepper",
+      "capsicum"
+    ],
+    "proposed": [
+      "sweet pepper",
+      "capsicum"
+    ],
+    "reason": "\"pepper\" allein heißt meist Pfeffer (w0486) und ist mehrdeutig; über die gemeinsame Form akzeptiert „bell pepper“ derzeit sogar „Pfeffer“. \"sweet pepper\"/\"capsicum\" sind eindeutig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0540",
+    "field": "acceptEn",
+    "current": [
+      "squash"
+    ],
+    "proposed": [],
+    "reason": "\"squash\" ist der Oberbegriff für Kürbisgewächse; „Kürbis“ = pumpkin. Zu breit.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0563",
+    "field": "acceptEn",
+    "current": [
+      "shellfish"
+    ],
+    "proposed": [],
+    "reason": "\"shellfish\" = Schalentiere/Krustentiere; „Meeresfrüchte“ = seafood (einschließlich Fisch). \"shellfish\" ist enger.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0589",
+    "field": "acceptEn",
+    "current": [
+      "delightful",
+      "tasty"
+    ],
+    "proposed": [
+      "tasty"
+    ],
+    "reason": "\"delightful\" = entzückend/erfreulich, kein Geschmacksadjektiv. \"tasty\" ist gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0596",
+    "field": "acceptEn",
+    "current": [
+      "griddled",
+      "barbecued"
+    ],
+    "proposed": [
+      "barbecued"
+    ],
+    "reason": "\"griddled\" = auf dem Griddle/in der Pfanne gebraten, nicht gegrillt. \"barbecued\" ist als BBQ-Variante tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0663",
+    "field": "acceptEn",
+    "current": [
+      "entrance hall",
+      "foyer"
+    ],
+    "proposed": [],
+    "reason": "\"entrance hall\"/\"foyer\" = Eingangshalle/Foyer; „Empfangsraum“ = reception room. Räumlich nicht dasselbe.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0669",
+    "field": "acceptEn",
+    "current": [
+      "yard",
+      "patio"
+    ],
+    "proposed": [
+      "yard"
+    ],
+    "reason": "\"patio\" = Terrasse, nicht Hof. \"yard\" (bes. AmE) ist eine brauchbare Entsprechung; \"patio\" kollidiert zudem mit „Terrasse“ (w0666) und lässt EN \"terrace\" auch „Hof“ akzeptieren.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0680",
+    "field": "acceptEn",
+    "current": [
+      "shutter",
+      "blind"
+    ],
+    "proposed": [
+      "shutter"
+    ],
+    "reason": "\"blind\" = Jalousie/Raffrollo; „Rollladen“ = roller shutter. Zudem akzeptiert „roller shutter“ über \"blind\" derzeit auch das Adjektiv \"blind\" (w0398). \"shutter\" ist okay.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0781",
+    "field": "acceptEn",
+    "current": [
+      "inn",
+      "youth hostel"
+    ],
+    "proposed": [
+      "youth hostel"
+    ],
+    "reason": "\"inn\" = Gasthof/Gasthaus; „Herberge“ = hostel. \"youth hostel\" ist okay.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0797",
+    "field": "acceptEn",
+    "current": [
+      "boat"
+    ],
+    "proposed": [],
+    "reason": "\"boat\" = Boot; \"ship\" = Schiff. Alltagssprachlich gibt es Überschneidungen, \"boat\" ist aber die kleinere Art und nicht gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0800",
+    "field": "acceptEn",
+    "current": [
+      "road",
+      "rural road"
+    ],
+    "proposed": [
+      "rural road"
+    ],
+    "reason": "\"road\" = Straße (Oberbegriff); „Landstraße“ = country road. \"rural road\" ist gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0807",
+    "field": "acceptEn",
+    "current": [
+      "road sign"
+    ],
+    "proposed": [],
+    "reason": "\"road sign\" = Verkehrsschild; die Karte „sign | Schild“ ist allgemeiner (Beispiel: Schild am Eingang). Zu eng.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0849",
+    "field": "acceptEn",
+    "current": [
+      "journey",
+      "travel"
+    ],
+    "proposed": [
+      "journey"
+    ],
+    "reason": "\"travel\" ist unzählbar (das Reisen) und kein Ersatz für „Reise“; \"journey\" ist gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0853",
+    "field": "acceptEn",
+    "current": [
+      "stroll"
+    ],
+    "proposed": [],
+    "reason": "\"stroll\" = schlendern (eine Art des Gehens); „gehen“ = walk/go. Nicht gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0856",
+    "field": "acceptEn",
+    "current": [
+      "get to",
+      "reach"
+    ],
+    "proposed": [],
+    "reason": "\"arrive\" ist intransitiv; \"get to\"/\"reach\" brauchen ein Objekt und bedeuten „erreichen“. Als alleinige Antwort auf „ankommen“ nicht gleichwertig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0865",
+    "field": "acceptEn",
+    "current": [
+      "halt",
+      "pull over"
+    ],
+    "proposed": [
+      "halt"
+    ],
+    "reason": "\"pull over\" = an den Straßenrand fahren; „anhalten“ = stop/halt. Zu eng; das Beispiel „The car stopped in front of the hotel“ ist kein Pull-over.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0899",
+    "field": "acceptEn",
+    "current": [
+      "dawn"
+    ],
+    "proposed": [],
+    "reason": "\"dawn\" = Morgendämmerung/Tagesanbruch; „Sonnenaufgang“ = sunrise (Moment, in dem die Sonne erscheint). Nicht dasselbe.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0917",
+    "field": "acceptEn",
+    "current": [
+      "bay"
+    ],
+    "proposed": [],
+    "reason": "\"bay\" = Bucht; „Golf“ = gulf (größere Meeresbucht). \"bay\" ist zu eng/andere Größenordnung; „Bucht“ hat w0918.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0923",
+    "field": "acceptEn",
+    "current": [
+      "rainforest"
+    ],
+    "proposed": [],
+    "reason": "\"rainforest\" = Regenwald (auch gemäßigte Regenwälder); „Dschungel“ = jungle. Nicht deckungsgleich.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0927",
+    "field": "acceptEn",
+    "current": [
+      "grassland"
+    ],
+    "proposed": [],
+    "reason": "\"grassland\" = Grasland (Oberbegriff); „Wiese“ = meadow. Zu breit.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0944",
+    "field": "acceptEn",
+    "current": [
+      "stem"
+    ],
+    "proposed": [],
+    "reason": "\"stem\" = Stängel/Stiel (Krautpflanze); „Stamm“ (Baum) = trunk. Nicht dasselbe.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0978",
+    "field": "acceptEn",
+    "current": [
+      "deer",
+      "roe"
+    ],
+    "proposed": [
+      "roe"
+    ],
+    "reason": "\"deer\" ist der Oberbegriff (Hirsch und Reh); die Karte lehrt \"roe deer\". \"roe\" ist als Kurzform okay.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1016",
+    "field": "acceptEn",
+    "current": [
+      "bug"
+    ],
+    "proposed": [],
+    "reason": "\"bug\" = Käfer/Insekt (ugs., auch Wanze); „Käfer“ = beetle. Zu breit; zudem akzeptiert „beetle“ dann auch „Insekt“ (w0955).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1023",
+    "field": "acceptEn",
+    "current": [
+      "owl"
+    ],
+    "proposed": [],
+    "reason": "\"owl\" = Eule (Oberbegriff); „Schleiereule“ = barn owl. Zu breit; über \"owl\" akzeptiert „barn owl“ derzeit auch „Uhu“ (w1022).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1032",
+    "field": "acceptEn",
+    "current": [
+      "chicken"
+    ],
+    "proposed": [],
+    "reason": "\"chicken\" = Huhn (Oberbegriff), „Henne“ = hen. Zu breit und kollidiert mit w1034.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w0155",
+    "field": "de",
+    "current": "etwa",
+    "proposed": "etwa (in Fragen)",
+    "reason": "„Etwa“ wird ohne Kontext meist als „ungefähr“ verstanden; gemeint ist hier die Modalpartikel in Fragen („Suchen Sie etwa Ihre Schlüssel?“). Der Themen-Badge „Zahlen, Mengen und Zeit“ verstärkt die Fehlinterpretation. Alternativ mit w0153 (maybe | vielleicht) zusammenführen. Klammer-Toleranz im Matching siehe Befund w0560/other.",
+    "severity": "suggestion"
+  }
+]

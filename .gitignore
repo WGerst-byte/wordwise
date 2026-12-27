@@ -1,0 +1,25 @@
+# Abhängigkeiten und lokale Werkzeuge
+node_modules/
+.pnpm-store/
+__pycache__/
+*.py[cod]
+
+# Betriebssystem & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Logs, Build- und Testartefakte
+*.log
+coverage/
+test-results/
+playwright-report/
+
+# Lokale Arbeitskopien / Geheimnisse
+.env
+.env.*
+work/
+_work/

@@ -1,0 +1,1173 @@
+{
+ "w0001": {
+  "en": "zero",
+  "exampleEn": "The temperature dropped to zero degrees this morning.",
+  "exampleDe": "Die Temperatur fiel heute Morgen auf null Grad."
+ },
+ "w0002": {
+  "en": "one",
+  "exampleEn": "She has one brother and two sisters.",
+  "exampleDe": "Sie hat einen Bruder und zwei Schwestern."
+ },
+ "w0003": {
+  "en": "two",
+  "exampleEn": "We booked two tickets for the evening show.",
+  "exampleDe": "Wir haben zwei Karten für die Abendvorstellung gebucht."
+ },
+ "w0004": {
+  "en": "three",
+  "exampleEn": "The recipe calls for three eggs and some milk.",
+  "exampleDe": "Das Rezept verlangt drei Eier und etwas Milch."
+ },
+ "w0005": {
+  "en": "four",
+  "exampleEn": "Our team has four players on the bench today.",
+  "exampleDe": "Unsere Mannschaft hat heute vier Spieler auf der Bank."
+ },
+ "w0006": {
+  "en": "five",
+  "exampleEn": "The meeting starts in five minutes, so hurry up.",
+  "exampleDe": "Die Besprechung beginnt in fünf Minuten, also beeil dich."
+ },
+ "w0007": {
+  "en": "six",
+  "exampleEn": "The bakery opens at six o'clock every weekday.",
+  "exampleDe": "Die Bäckerei öffnet jeden Werktag um sechs Uhr."
+ },
+ "w0008": {
+  "en": "seven",
+  "exampleEn": "My little cousin turned seven last Saturday.",
+  "exampleDe": "Mein kleiner Cousin ist letzten Samstag sieben geworden."
+ },
+ "w0009": {
+  "en": "eight",
+  "exampleEn": "The train leaves from platform eight at noon.",
+  "exampleDe": "Der Zug fährt mittags von Gleis acht ab."
+ },
+ "w0010": {
+  "en": "nine",
+  "exampleEn": "The shop closes at nine on Sunday evenings.",
+  "exampleDe": "Das Geschäft schließt sonntagabends um neun."
+ },
+ "w0011": {
+  "en": "ten",
+  "exampleEn": "She counted to ten before opening her eyes.",
+  "exampleDe": "Sie zählte bis zehn, bevor sie die Augen öffnete."
+ },
+ "w0012": {
+  "en": "eleven",
+  "exampleEn": "We usually have lunch at eleven at weekends.",
+  "exampleDe": "Am Wochenende essen wir meistens um elf zu Mittag."
+ },
+ "w0013": {
+  "en": "twelve",
+  "exampleEn": "The old clock struck twelve at midnight.",
+  "exampleDe": "Die alte Uhr schlug um Mitternacht zwölf."
+ },
+ "w0014": {
+  "en": "thirteen",
+  "exampleEn": "My sister is thirteen and plays in the school band.",
+  "exampleDe": "Meine Schwester ist dreizehn und spielt in der Schulband."
+ },
+ "w0015": {
+  "en": "fourteen",
+  "exampleEn": "The children walked fourteen kilometres during the hike.",
+  "exampleDe": "Die Kinder liefen während der Wanderung vierzehn Kilometer."
+ },
+ "w0016": {
+  "en": "fifteen",
+  "exampleEn": "You need fifteen minutes to walk to the station.",
+  "exampleDe": "Man braucht fünfzehn Minuten zu Fuß bis zum Bahnhof."
+ },
+ "w0017": {
+  "en": "sixteen",
+  "exampleEn": "He got his first bicycle when he was sixteen.",
+  "exampleDe": "Er bekam sein erstes Fahrrad, als er sechzehn war."
+ },
+ "w0018": {
+  "en": "seventeen",
+  "exampleEn": "The film is not suitable for children under seventeen.",
+  "exampleDe": "Der Film ist nicht für Kinder unter siebzehn geeignet."
+ },
+ "w0019": {
+  "en": "eighteen",
+  "exampleEn": "Most of my classmates are eighteen years old.",
+  "exampleDe": "Die meisten meiner Klassenkameraden sind achtzehn Jahre alt."
+ },
+ "w0020": {
+  "en": "nineteen",
+  "exampleEn": "The hotel has nineteen rooms and a small garden.",
+  "exampleDe": "Das Hotel hat neunzehn Zimmer und einen kleinen Garten."
+ },
+ "w0021": {
+  "en": "twenty",
+  "exampleEn": "The bus ride takes about twenty minutes.",
+  "exampleDe": "Die Busfahrt dauert etwa zwanzig Minuten."
+ },
+ "w0022": {
+  "en": "twenty-one",
+  "exampleEn": "The new bridge is twenty-one metres long.",
+  "exampleDe": "Die neue Brücke ist einundzwanzig Meter lang."
+ },
+ "w0023": {
+  "en": "twenty-two",
+  "exampleEn": "Our neighbour has twenty-two cats in her house.",
+  "exampleDe": "Unsere Nachbarin hat zweiundzwanzig Katzen im Haus."
+ },
+ "w0024": {
+  "en": "twenty-three",
+  "exampleEn": "My brother turned twenty-three last month.",
+  "exampleDe": "Mein Bruder ist letzten Monat dreiundzwanzig geworden."
+ },
+ "w0025": {
+  "en": "twenty-four",
+  "exampleEn": "The small café is open twenty-four hours a day.",
+  "exampleDe": "Das kleine Café ist vierundzwanzig Stunden am Tag geöffnet."
+ },
+ "w0026": {
+  "en": "twenty-five",
+  "exampleEn": "She saved twenty-five euros for the concert ticket.",
+  "exampleDe": "Sie hat fünfundzwanzig Euro für die Konzertkarte gespart."
+ },
+ "w0027": {
+  "en": "twenty-six",
+  "exampleEn": "The alphabet has twenty-six letters from A to Z.",
+  "exampleDe": "Das Alphabet hat sechsundzwanzig Buchstaben von A bis Z."
+ },
+ "w0028": {
+  "en": "twenty-seven",
+  "exampleEn": "Our class has twenty-seven pupils this year.",
+  "exampleDe": "Unsere Klasse hat dieses Jahr siebenundzwanzig Schüler."
+ },
+ "w0029": {
+  "en": "twenty-eight",
+  "exampleEn": "February usually has twenty-eight days.",
+  "exampleDe": "Der Februar hat normalerweise achtundzwanzig Tage."
+ },
+ "w0030": {
+  "en": "twenty-nine",
+  "exampleEn": "The shop sold twenty-nine bikes in one week.",
+  "exampleDe": "Der Laden verkaufte in einer Woche neunundzwanzig Fahrräder."
+ },
+ "w0031": {
+  "en": "thirty",
+  "exampleEn": "The little girl can already count to thirty.",
+  "exampleDe": "Das kleine Mädchen kann schon bis dreißig zählen."
+ },
+ "w0032": {
+  "en": "forty",
+  "exampleEn": "My father worked for forty years at the same company.",
+  "exampleDe": "Mein Vater arbeitete vierzig Jahre lang bei derselben Firma."
+ },
+ "w0033": {
+  "en": "fifty",
+  "exampleEn": "The cinema has fifty seats in the small hall.",
+  "exampleDe": "Das Kino hat fünfzig Sitze im kleinen Saal."
+ },
+ "w0034": {
+  "en": "sixty",
+  "exampleEn": "The theatre group performed sixty shows this year.",
+  "exampleDe": "Die Theatergruppe zeigte dieses Jahr sechzig Vorstellungen."
+ },
+ "w0035": {
+  "en": "seventy",
+  "exampleEn": "The village is about seventy kilometres from the coast.",
+  "exampleDe": "Das Dorf liegt etwa siebzig Kilometer von der Küste entfernt."
+ },
+ "w0036": {
+  "en": "eighty",
+  "exampleEn": "The new speed limit on this road is eighty kilometres per hour.",
+  "exampleDe": "Das neue Tempolimit auf dieser Straße beträgt achtzig Kilometer pro Stunde."
+ },
+ "w0037": {
+  "en": "ninety",
+  "exampleEn": "Her great-grandfather will be ninety next spring.",
+  "exampleDe": "Ihr Urgroßvater wird nächsten Frühling neunzig."
+ },
+ "w0038": {
+  "en": "hundred",
+  "acceptEn": [
+   "one hundred"
+  ],
+  "exampleEn": "More than a hundred people came to the village festival.",
+  "exampleDe": "Mehr als hundert Menschen kamen zum Dorffest."
+ },
+ "w0039": {
+  "mergeInto": "w0038"
+ },
+ "w0040": {
+  "en": "two hundred",
+  "exampleEn": "Two hundred guests were invited to the wedding.",
+  "exampleDe": "Zur Hochzeit wurden zweihundert Gäste eingeladen."
+ },
+ "w0041": {
+  "en": "three hundred",
+  "exampleEn": "The hotel has three hundred rooms and two restaurants.",
+  "exampleDe": "Das Hotel hat dreihundert Zimmer und zwei Restaurants."
+ },
+ "w0042": {
+  "en": "four hundred",
+  "exampleEn": "The runners raised four hundred euros for charity.",
+  "exampleDe": "Die Läufer sammelten vierhundert Euro für einen wohltätigen Zweck."
+ },
+ "w0043": {
+  "en": "five hundred",
+  "exampleEn": "The new laptop costs five hundred pounds.",
+  "exampleDe": "Der neue Laptop kostet fünfhundert Pfund."
+ },
+ "w0044": {
+  "en": "six hundred",
+  "exampleEn": "About six hundred students study at this college.",
+  "exampleDe": "Etwa sechshundert Studenten studieren an diesem College."
+ },
+ "w0045": {
+  "en": "seven hundred",
+  "exampleEn": "Our choir sang in front of seven hundred people.",
+  "exampleDe": "Unser Chor sang vor siebenhundert Menschen."
+ },
+ "w0046": {
+  "en": "eight hundred",
+  "exampleEn": "The mountain is about eight hundred metres high.",
+  "exampleDe": "Der Berg ist etwa achthundert Meter hoch."
+ },
+ "w0047": {
+  "en": "nine hundred",
+  "exampleEn": "The bridge was built nine hundred years ago.",
+  "exampleDe": "Die Brücke wurde vor neunhundert Jahren gebaut."
+ },
+ "w0048": {
+  "en": "thousand",
+  "acceptEn": [
+   "one thousand"
+  ],
+  "exampleEn": "A thousand people attended the concert in the park.",
+  "exampleDe": "Tausend Menschen besuchten das Konzert im Park."
+ },
+ "w0049": {
+  "en": "million",
+  "acceptEn": [
+   "one million"
+  ],
+  "exampleEn": "The city has more than one million inhabitants.",
+  "exampleDe": "Die Stadt hat mehr als eine Million Einwohner."
+ },
+ "w0050": {
+  "en": "first",
+  "exampleEn": "This is my first day at the new school.",
+  "exampleDe": "Das ist mein erster Tag an der neuen Schule."
+ },
+ "w0051": {
+  "en": "second",
+  "exampleEn": "Our flat is on the second floor.",
+  "exampleDe": "Unsere Wohnung liegt im zweiten Stock."
+ },
+ "w0052": {
+  "en": "third",
+  "exampleEn": "She finished third in the school race.",
+  "exampleDe": "Sie belegte beim Schulrennen den dritten Platz."
+ },
+ "w0053": {
+  "en": "fourth",
+  "exampleEn": "Our team won its fourth match in a row.",
+  "exampleDe": "Unsere Mannschaft gewann ihr viertes Spiel in Folge."
+ },
+ "w0054": {
+  "en": "fifth",
+  "exampleEn": "He lives on the fifth floor of that building.",
+  "exampleDe": "Er wohnt im fünften Stock dieses Gebäudes."
+ },
+ "w0055": {
+  "en": "sixth",
+  "exampleEn": "The sixth chapter of the book is the most exciting.",
+  "exampleDe": "Das sechste Kapitel des Buches ist das spannendste."
+ },
+ "w0056": {
+  "en": "seventh",
+  "exampleEn": "This is the seventh time I have called you.",
+  "exampleDe": "Das ist das siebte Mal, dass ich dich anrufe."
+ },
+ "w0057": {
+  "en": "eighth",
+  "exampleEn": "The eighth episode of the series was my favourite.",
+  "exampleDe": "Die achte Folge der Serie war meine liebste."
+ },
+ "w0058": {
+  "en": "ninth",
+  "exampleEn": "My birthday is on the ninth of June.",
+  "exampleDe": "Mein Geburtstag ist am neunten Juni."
+ },
+ "w0059": {
+  "en": "tenth",
+  "exampleEn": "This is the tenth anniversary of our little café.",
+  "exampleDe": "Dies ist das zehnte Jubiläum unseres kleinen Cafés."
+ },
+ "w0060": {
+  "en": "half",
+  "exampleEn": "I only ate half of the pizza.",
+  "exampleDe": "Ich habe nur die Hälfte der Pizza gegessen."
+ },
+ "w0061": {
+  "en": "one third",
+  "acceptEn": [
+   "a third",
+   "third"
+  ],
+  "exampleEn": "One third of the students come to school by bike.",
+  "exampleDe": "Ein Drittel der Schüler kommt mit dem Fahrrad zur Schule."
+ },
+ "w0062": {
+  "en": "double",
+  "exampleEn": "We need double the amount of flour for this cake.",
+  "exampleDe": "Wir brauchen für diesen Kuchen die doppelte Menge Mehl."
+ },
+ "w0063": {
+  "en": "triple",
+  "exampleEn": "The new machine works at triple the speed of the old one.",
+  "exampleDe": "Die neue Maschine ist dreimal so schnell wie die alte."
+ },
+ "w0064": {
+  "en": "pair",
+  "exampleEn": "She bought a new pair of shoes for the wedding.",
+  "exampleDe": "Sie kaufte ein neues Paar Schuhe für die Hochzeit."
+ },
+ "w0065": {
+  "en": "dozen",
+  "exampleEn": "We bought a dozen eggs at the farm shop.",
+  "exampleDe": "Wir kauften ein Dutzend Eier im Hofladen."
+ },
+ "w0066": {
+  "en": "amount",
+  "acceptEn": [
+   "quantity"
+  ],
+  "exampleEn": "The recipe needs a small amount of salt.",
+  "exampleDe": "Das Rezept braucht eine kleine Menge Salz."
+ },
+ "w0067": {
+  "en": "number",
+  "exampleEn": "Write the number seven on the board, please.",
+  "exampleDe": "Schreib bitte die Zahl sieben an die Tafel."
+ },
+ "w0068": {
+  "en": "much",
+  "acceptEn": [
+   "a lot",
+   "a lot of"
+  ],
+  "exampleEn": "I don't have much time before the train leaves.",
+  "exampleDe": "Ich habe nicht viel Zeit, bevor der Zug abfährt."
+ },
+ "w0069": {
+  "en": "little",
+  "exampleEn": "There is very little milk left in the fridge.",
+  "exampleDe": "Im Kühlschrank ist nur noch sehr wenig Milch."
+ },
+ "w0070": {
+  "en": "enough",
+  "acceptEn": [
+   "sufficient"
+  ],
+  "exampleEn": "We have enough chairs for all the guests.",
+  "exampleDe": "Wir haben genug Stühle für alle Gäste."
+ },
+ "w0071": {
+  "en": "too much",
+  "exampleEn": "You put too much sugar in my tea.",
+  "exampleDe": "Du hast zu viel Zucker in meinen Tee getan."
+ },
+ "w0072": {
+  "en": "more",
+  "exampleEn": "I need more time to finish this report.",
+  "exampleDe": "Ich brauche mehr Zeit, um diesen Bericht fertigzustellen."
+ },
+ "w0073": {
+  "en": "less",
+  "acceptEn": [
+   "fewer"
+  ],
+  "exampleEn": "Try to eat less sugar and more vegetables.",
+  "exampleDe": "Versuche, weniger Zucker und mehr Gemüse zu essen."
+ },
+ "w0074": {
+  "en": "everything",
+  "acceptEn": [
+   "all"
+  ],
+  "exampleEn": "Everything in this shop looks fresh and delicious.",
+  "exampleDe": "Alles in diesem Laden sieht frisch und lecker aus."
+ },
+ "w0075": {
+  "en": "nothing",
+  "exampleEn": "There is nothing in the fridge for dinner.",
+  "exampleDe": "Im Kühlschrank ist nichts für das Abendessen."
+ },
+ "w0076": {
+  "en": "something",
+  "exampleEn": "I have something to tell you before you leave.",
+  "exampleDe": "Ich habe dir etwas zu sagen, bevor du gehst."
+ },
+ "w0077": {
+  "en": "someone",
+  "acceptEn": [
+   "somebody"
+  ],
+  "exampleEn": "Someone left their umbrella on the bus.",
+  "exampleDe": "Jemand hat seinen Regenschirm im Bus gelassen."
+ },
+ "w0078": {
+  "en": "nobody",
+  "acceptEn": [
+   "no one"
+  ],
+  "exampleEn": "Nobody knew the answer to the teacher's question.",
+  "exampleDe": "Niemand kannte die Antwort auf die Frage der Lehrerin."
+ },
+ "w0079": {
+  "en": "every",
+  "acceptEn": [
+   "each"
+  ],
+  "exampleEn": "Every student in the class received a small gift.",
+  "exampleDe": "Jeder Schüler in der Klasse erhielt ein kleines Geschenk."
+ },
+ "w0080": {
+  "en": "several",
+  "exampleEn": "Several friends came over to help us move.",
+  "exampleDe": "Mehrere Freunde kamen vorbei, um uns beim Umzug zu helfen."
+ },
+ "w0081": {
+  "en": "some",
+  "acceptEn": [
+   "a few",
+   "several"
+  ],
+  "exampleEn": "Some of my classmates play football after school.",
+  "exampleDe": "Einige meiner Klassenkameraden spielen nach der Schule Fußball.",
+  "de": "einige"
+ },
+ "w0082": {
+  "en": "none",
+  "acceptEn": [
+   "nobody",
+   "no one"
+  ],
+  "exampleEn": "None of the shops were open on New Year's Day.",
+  "exampleDe": "Keiner der Läden war am Neujahrstag geöffnet."
+ },
+ "w0083": {
+  "en": "other",
+  "exampleEn": "Would you like to try the other cake?",
+  "exampleDe": "Möchtest du den anderen Kuchen probieren?"
+ },
+ "w0084": {
+  "en": "same",
+  "exampleEn": "We go to the same café every Sunday morning.",
+  "exampleDe": "Wir gehen jeden Sonntagmorgen in dasselbe Café."
+ },
+ "w0085": {
+  "en": "both",
+  "exampleEn": "Both children were excited about the trip to the zoo.",
+  "exampleDe": "Beide Kinder freuten sich auf den Ausflug in den Zoo."
+ },
+ "w0086": {
+  "en": "older",
+  "acceptEn": [
+   "elder"
+  ],
+  "exampleEn": "My older brother lives in Canada with his family.",
+  "exampleDe": "Mein älterer Bruder lebt mit seiner Familie in Kanada."
+ },
+ "w0087": {
+  "en": "younger",
+  "exampleEn": "My younger sister is still at primary school.",
+  "exampleDe": "Meine jüngere Schwester ist noch in der Grundschule."
+ },
+ "w0088": {
+  "en": "enormous",
+  "acceptEn": [
+   "huge"
+  ],
+  "exampleEn": "The new stadium is enormous and can hold fifty thousand fans.",
+  "exampleDe": "Das neue Stadion ist enorm und bietet Platz für fünfzigtausend Fans."
+ },
+ "w0089": {
+  "en": "minimal",
+  "exampleEn": "The damage to the car was minimal, so we drove home.",
+  "exampleDe": "Der Schaden am Auto war minimal, also fuhren wir nach Hause."
+ },
+ "w0090": {
+  "en": "maximum",
+  "exampleEn": "The maximum speed on this road is fifty kilometres per hour.",
+  "exampleDe": "Die maximale Geschwindigkeit auf dieser Straße beträgt fünfzig Kilometer pro Stunde."
+ },
+ "w0091": {
+  "en": "total",
+  "acceptEn": [
+   "whole",
+   "entire"
+  ],
+  "exampleEn": "The total cost of the trip was three hundred euros.",
+  "exampleDe": "Die Gesamtkosten der Reise betrugen dreihundert Euro."
+ },
+ "w0092": {
+  "en": "sum",
+  "acceptEn": [
+   "total"
+  ],
+  "exampleEn": "The sum of five and seven is twelve.",
+  "exampleDe": "Die Summe aus fünf und sieben ist zwölf."
+ },
+ "w0093": {
+  "en": "subtraction",
+  "exampleEn": "We learned addition and subtraction in our first maths lesson.",
+  "exampleDe": "Wir lernten Addition und Subtraktion in unserer ersten Mathestunde."
+ },
+ "w0094": {
+  "en": "average",
+  "acceptEn": [
+   "mean"
+  ],
+  "exampleEn": "The average price of a coffee here is three euros.",
+  "exampleDe": "Der durchschnittliche Preis für einen Kaffee liegt hier bei drei Euro."
+ },
+ "w0095": {
+  "en": "percentage",
+  "exampleEn": "A high percentage of students walk to school.",
+  "exampleDe": "Ein hoher Prozentsatz der Schüler geht zu Fuß zur Schule."
+ },
+ "w0096": {
+  "en": "time",
+  "acceptEn": [
+   "occasion"
+  ],
+  "exampleEn": "This is the first time I have seen snow.",
+  "exampleDe": "Das ist das erste Mal, dass ich Schnee sehe."
+ },
+ "w0097": {
+  "en": "times",
+  "exampleEn": "She has called me three times since breakfast.",
+  "exampleDe": "Sie hat mich seit dem Frühstück drei Mal angerufen."
+ },
+ "w0098": {
+  "en": "while",
+  "exampleEn": "Let's rest for a while before we continue walking.",
+  "exampleDe": "Lass uns eine Weile ausruhen, bevor wir weitergehen."
+ },
+ "w0099": {
+  "en": "moment",
+  "exampleEn": "Could you wait a moment, please?",
+  "exampleDe": "Könnten Sie bitte einen Moment warten?"
+ },
+ "w0100": {
+  "en": "instant",
+  "acceptEn": [
+   "moment"
+  ],
+  "exampleEn": "For a brief instant, nobody knew what to do.",
+  "exampleDe": "Für einen kurzen Augenblick wusste niemand, was zu tun war."
+ },
+ "w0101": {
+  "en": "era",
+  "acceptEn": [
+   "epoch"
+  ],
+  "exampleEn": "The invention of the internet began a new era.",
+  "exampleDe": "Die Erfindung des Internets begann eine neue Epoche."
+ },
+ "w0102": {
+  "en": "period",
+  "acceptEn": [
+   "time span"
+  ],
+  "exampleEn": "During this period, the shop will be closed for repairs.",
+  "exampleDe": "Während dieses Zeitraums bleibt der Laden für Reparaturen geschlossen."
+ },
+ "w0103": {
+  "en": "age",
+  "exampleEn": "At the age of six, she started learning the violin.",
+  "exampleDe": "Im Alter von sechs Jahren begann sie, Geige zu lernen."
+ },
+ "w0104": {
+  "en": "year",
+  "exampleEn": "We moved to this town three years ago.",
+  "exampleDe": "Wir sind vor drei Jahren in diese Stadt gezogen."
+ },
+ "w0105": {
+  "en": "month",
+  "exampleEn": "My birthday is next month, and I will be twenty.",
+  "exampleDe": "Mein Geburtstag ist nächsten Monat, und ich werde zwanzig."
+ },
+ "w0106": {
+  "en": "week",
+  "exampleEn": "We are going on holiday for two weeks in July.",
+  "exampleDe": "Wir fahren im Juli für zwei Wochen in Urlaub."
+ },
+ "w0107": {
+  "en": "day",
+  "exampleEn": "It was a sunny day, so we went to the beach.",
+  "exampleDe": "Es war ein sonniger Tag, also gingen wir zum Strand."
+ },
+ "w0108": {
+  "en": "hour",
+  "exampleEn": "It takes about an hour to drive to the lake.",
+  "exampleDe": "Es dauert etwa eine Stunde, um zum See zu fahren."
+ },
+ "w0109": {
+  "en": "minute",
+  "exampleEn": "The train will arrive in just a few minutes.",
+  "exampleDe": "Der Zug kommt in nur wenigen Minuten an."
+ },
+ "w0110": {
+  "en": "second",
+  "exampleEn": "Wait a second, I need to grab my keys.",
+  "exampleDe": "Warte eine Sekunde, ich muss schnell meine Schlüssel holen."
+ },
+ "w0111": {
+  "en": "morning",
+  "exampleEn": "I usually go for a run early in the morning.",
+  "exampleDe": "Ich gehe normalerweise früh am Morgen joggen."
+ },
+ "w0112": {
+  "en": "afternoon",
+  "exampleEn": "We spent the whole afternoon in the garden.",
+  "exampleDe": "Wir verbrachten den ganzen Nachmittag im Garten."
+ },
+ "w0113": {
+  "en": "night",
+  "exampleEn": "I could not sleep well last night.",
+  "exampleDe": "Ich konnte letzte Nacht nicht gut schlafen."
+ },
+ "w0114": {
+  "en": "early morning",
+  "acceptEn": [
+   "dawn",
+   "early hours"
+  ],
+  "exampleEn": "The farmers start work in the early morning.",
+  "exampleDe": "Die Bauern beginnen ihre Arbeit am frühen Morgen."
+ },
+ "w0115": {
+  "en": "midday",
+  "acceptEn": [
+   "noon"
+  ],
+  "exampleEn": "The market is busiest around midday.",
+  "exampleDe": "Der Markt ist gegen Mittag am belebtesten."
+ },
+ "w0116": {
+  "en": "midnight",
+  "exampleEn": "The party ended at midnight, and everyone went home.",
+  "exampleDe": "Die Party endete um Mitternacht und alle gingen nach Hause."
+ },
+ "w0117": {
+  "en": "yesterday",
+  "exampleEn": "We visited our grandparents yesterday afternoon.",
+  "exampleDe": "Wir haben unsere Großeltern gestern Nachmittag besucht."
+ },
+ "w0118": {
+  "en": "today",
+  "exampleEn": "I have a lot of homework to finish today.",
+  "exampleDe": "Ich habe heute noch viele Hausaufgaben zu erledigen."
+ },
+ "w0119": {
+  "en": "past",
+  "exampleEn": "You should not live in the past.",
+  "exampleDe": "Du solltest nicht in der Vergangenheit leben."
+ },
+ "w0120": {
+  "en": "future",
+  "exampleEn": "In the future, I would like to work abroad.",
+  "exampleDe": "In der Zukunft möchte ich gerne im Ausland arbeiten."
+ },
+ "w0121": {
+  "en": "beginning",
+  "de": "Anfang/Beginn",
+  "acceptEn": [
+   "start"
+  ],
+  "exampleEn": "At the beginning of the film, nobody knew the secret.",
+  "exampleDe": "Am Anfang des Films kannte niemand das Geheimnis."
+ },
+ "w0122": {
+  "en": "end",
+  "acceptEn": [
+   "ending"
+  ],
+  "exampleEn": "We reached the end of the path after two hours.",
+  "exampleDe": "Nach zwei Stunden erreichten wir das Ende des Weges."
+ },
+ "w0123": {
+  "mergeInto": "w0121"
+ },
+ "w0124": {
+  "mergeInto": "w0122"
+ },
+ "w0125": {
+  "en": "before",
+  "acceptEn": [
+   "beforehand",
+   "previously"
+  ],
+  "exampleEn": "I had never tasted sushi before.",
+  "exampleDe": "Ich hatte vorher noch nie Sushi probiert."
+ },
+ "w0126": {
+  "en": "afterwards",
+  "acceptEn": [
+   "afterward",
+   "later",
+   "after that"
+  ],
+  "exampleEn": "We had dinner and went for a walk afterwards.",
+  "exampleDe": "Wir aßen zu Abend und gingen danach spazieren."
+ },
+ "w0127": {
+  "en": "during",
+  "exampleEn": "We stayed inside during the heavy rain.",
+  "exampleDe": "Während des starken Regens blieben wir drinnen."
+ },
+ "w0128": {
+  "en": "while",
+  "acceptEn": [
+   "whilst"
+  ],
+  "exampleEn": "She listened to music while I was cooking dinner.",
+  "exampleDe": "Sie hörte Musik, während ich das Abendessen kochte."
+ },
+ "w0129": {
+  "en": "always",
+  "exampleEn": "She always drinks a cup of tea in the morning.",
+  "exampleDe": "Sie trinkt morgens immer eine Tasse Tee."
+ },
+ "w0130": {
+  "en": "never",
+  "de": "nie/niemals",
+  "exampleEn": "I have never been to Scotland, but I would love to go.",
+  "exampleDe": "Ich war noch nie in Schottland, würde aber gern hinfahren."
+ },
+ "w0131": {
+  "mergeInto": "w0130"
+ },
+ "w0132": {
+  "en": "sometimes",
+  "acceptEn": [
+   "at times",
+   "now and then"
+  ],
+  "exampleEn": "We sometimes go to the cinema on Friday evenings.",
+  "exampleDe": "Wir gehen manchmal freitagabends ins Kino."
+ },
+ "w0133": {
+  "en": "frequently",
+  "acceptEn": [
+   "often",
+   "regularly"
+  ],
+  "exampleEn": "My aunt frequently visits us at the weekend.",
+  "exampleDe": "Meine Tante besucht uns am Wochenende häufig."
+ },
+ "w0134": {
+  "en": "rarely",
+  "acceptEn": [
+   "seldom"
+  ],
+  "exampleEn": "We rarely eat out because we both love cooking.",
+  "exampleDe": "Wir essen selten auswärts, weil wir beide gern kochen."
+ },
+ "w0135": {
+  "en": "soon",
+  "exampleEn": "I hope to see you again soon.",
+  "exampleDe": "Ich hoffe, dich bald wiederzusehen."
+ },
+ "w0136": {
+  "en": "late",
+  "exampleEn": "I was late for work because the bus broke down.",
+  "exampleDe": "Ich kam zu spät zur Arbeit, weil der Bus liegen blieb."
+ },
+ "w0137": {
+  "en": "early",
+  "exampleEn": "We left early to avoid the morning traffic.",
+  "exampleDe": "Wir fuhren früh los, um den Berufsverkehr am Morgen zu vermeiden."
+ },
+ "w0138": {
+  "en": "already",
+  "exampleEn": "I have already finished my homework, so I can help you.",
+  "exampleDe": "Ich habe meine Hausaufgaben schon erledigt, also kann ich dir helfen."
+ },
+ "w0139": {
+  "en": "still",
+  "exampleEn": "She is still waiting for her friend to arrive.",
+  "exampleDe": "Sie wartet noch auf die Ankunft ihrer Freundin."
+ },
+ "w0140": {
+  "mergeInto": "w0139"
+ },
+ "w0141": {
+  "en": "almost",
+  "acceptEn": [
+   "nearly"
+  ],
+  "exampleEn": "It is almost midnight, so we should go home.",
+  "exampleDe": "Es ist fast Mitternacht, also sollten wir nach Hause gehen."
+ },
+ "w0142": {
+  "en": "approximately",
+  "acceptEn": [
+   "about",
+   "around",
+   "roughly"
+  ],
+  "exampleEn": "The journey takes approximately two hours by train.",
+  "exampleDe": "Die Fahrt dauert mit dem Zug ungefähr zwei Stunden."
+ },
+ "w0143": {
+  "en": "exactly",
+  "acceptEn": [
+   "precisely"
+  ],
+  "exampleEn": "The bill came to exactly fifty euros.",
+  "exampleDe": "Die Rechnung betrug genau fünfzig Euro."
+ },
+ "w0144": {
+  "en": "only",
+  "de": "nur/lediglich",
+  "acceptEn": [
+   "just"
+  ],
+  "exampleEn": "I only have two euros left in my wallet.",
+  "exampleDe": "Ich habe nur noch zwei Euro in meinem Portemonnaie."
+ },
+ "w0145": {
+  "mergeInto": "w0144"
+ },
+ "w0146": {
+  "en": "also",
+  "acceptEn": [
+   "too",
+   "as well"
+  ],
+  "exampleEn": "She speaks French and also a little Spanish.",
+  "exampleDe": "Sie spricht Französisch und auch ein wenig Spanisch."
+ },
+ "w0147": {
+  "en": "either",
+  "acceptEn": [
+   "neither",
+   "nor"
+  ],
+  "exampleEn": "I don't like spicy food, and my brother doesn't either.",
+  "exampleDe": "Ich mag kein scharfes Essen, und mein Bruder auch nicht."
+ },
+ "w0148": {
+  "en": "besides",
+  "acceptEn": [
+   "furthermore",
+   "moreover",
+   "in addition"
+  ],
+  "exampleEn": "The museum is free, and besides, it is open on Sundays.",
+  "exampleDe": "Das Museum ist kostenlos, und außerdem hat es sonntags geöffnet."
+ },
+ "w0149": {
+  "en": "even",
+  "exampleEn": "He was so tired that he even fell asleep at the cinema.",
+  "exampleDe": "Er war so müde, dass er sogar im Kino einschlief."
+ },
+ "w0150": {
+  "en": "except",
+  "acceptEn": [
+   "except for",
+   "apart from"
+  ],
+  "exampleEn": "The shop is open every day except Sunday.",
+  "exampleDe": "Der Laden ist jeden Tag außer sonntags geöffnet."
+ },
+ "w0151": {
+  "mergeInto": "w0150"
+ },
+ "w0152": {
+  "en": "depending on",
+  "exampleEn": "The price varies depending on the season.",
+  "exampleDe": "Der Preis variiert je nach Jahreszeit."
+ },
+ "w0153": {
+  "en": "maybe",
+  "acceptEn": [
+   "perhaps"
+  ],
+  "exampleEn": "Maybe we can meet for coffee tomorrow afternoon.",
+  "exampleDe": "Vielleicht können wir uns morgen Nachmittag auf einen Kaffee treffen."
+ },
+ "w0154": {
+  "mergeInto": "w0153"
+ },
+ "w0155": {
+  "en": "perhaps",
+  "acceptEn": [
+   "maybe",
+   "by any chance"
+  ],
+  "exampleEn": "Are you perhaps looking for your keys?",
+  "exampleDe": "Suchen Sie etwa Ihre Schlüssel?",
+  "de": "etwa (in Fragen)"
+ },
+ "w0156": {
+  "en": "yes",
+  "acceptEn": [
+   "yeah",
+   "yep"
+  ],
+  "exampleEn": "Yes, I would love to come to your birthday party.",
+  "exampleDe": "Ja, ich würde sehr gern zu deiner Geburtstagsparty kommen."
+ },
+ "w0157": {
+  "en": "no",
+  "acceptEn": [
+   "nope"
+  ],
+  "exampleEn": "No, I have not seen your blue jacket anywhere.",
+  "exampleDe": "Nein, ich habe deine blaue Jacke nirgends gesehen."
+ },
+ "w0158": {
+  "en": "sure",
+  "acceptEn": [
+   "of course",
+   "okay"
+  ],
+  "exampleEn": "Sure, I can help you carry those heavy boxes.",
+  "exampleDe": "Klar, ich kann dir helfen, diese schweren Kisten zu tragen."
+ },
+ "w0159": {
+  "en": "okay",
+  "acceptEn": [
+   "OK",
+   "all right",
+   "alright"
+  ],
+  "exampleEn": "Okay, let's meet at the library at four o'clock.",
+  "exampleDe": "Okay, treffen wir uns um vier Uhr in der Bibliothek."
+ },
+ "w0160": {
+  "en": "good",
+  "exampleEn": "The soup tastes really good with fresh bread.",
+  "exampleDe": "Die Suppe schmeckt mit frischem Brot richtig gut."
+ },
+ "w0161": {
+  "en": "white",
+  "exampleEn": "She wore a white dress to the summer party.",
+  "exampleDe": "Sie trug ein weißes Kleid zur Sommerparty."
+ },
+ "w0162": {
+  "en": "black",
+  "exampleEn": "The cat sat quietly on the black sofa.",
+  "exampleDe": "Die Katze saß ruhig auf dem schwarzen Sofa."
+ },
+ "w0163": {
+  "en": "red",
+  "exampleEn": "The red bus stops right outside our school.",
+  "exampleDe": "Der rote Bus hält direkt vor unserer Schule."
+ },
+ "w0164": {
+  "en": "blue",
+  "exampleEn": "The sky was bright blue after the storm.",
+  "exampleDe": "Der Himmel war nach dem Sturm strahlend blau."
+ },
+ "w0165": {
+  "en": "green",
+  "exampleEn": "The green apples on the tree are not ripe yet.",
+  "exampleDe": "Die grünen Äpfel am Baum sind noch nicht reif."
+ },
+ "w0166": {
+  "en": "yellow",
+  "exampleEn": "The yellow flowers in the garden smell lovely.",
+  "exampleDe": "Die gelben Blumen im Garten duften wunderbar."
+ },
+ "w0167": {
+  "en": "orange",
+  "exampleEn": "She chose an orange scarf for the autumn walk.",
+  "exampleDe": "Sie wählte einen orangefarbenen Schal für den Herbstspaziergang."
+ },
+ "w0168": {
+  "en": "violet",
+  "acceptEn": [
+   "purple"
+  ],
+  "exampleEn": "The small vase is a delicate violet colour.",
+  "exampleDe": "Die kleine Vase hat eine zarte violette Farbe."
+ },
+ "w0169": {
+  "mergeInto": "w0168"
+ },
+ "w0170": {
+  "en": "pink",
+  "exampleEn": "The little girl wanted a pink birthday cake.",
+  "exampleDe": "Das kleine Mädchen wollte eine rosa Geburtstagstorte."
+ },
+ "w0171": {
+  "en": "grey",
+  "acceptEn": [
+   "gray"
+  ],
+  "exampleEn": "Dark grey clouds covered the sky before the rain.",
+  "exampleDe": "Dunkle graue Wolken bedeckten den Himmel vor dem Regen."
+ },
+ "w0172": {
+  "en": "brown",
+  "exampleEn": "He bought a brown leather jacket at the market.",
+  "exampleDe": "Er kaufte sich auf dem Markt eine braune Lederjacke."
+ },
+ "w0173": {
+  "en": "beige",
+  "exampleEn": "The walls of the living room are painted beige.",
+  "exampleDe": "Die Wände des Wohnzimmers sind beige gestrichen."
+ },
+ "w0174": {
+  "en": "golden",
+  "acceptEn": [
+   "gold"
+  ],
+  "exampleEn": "The evening sun gave the river a golden glow.",
+  "exampleDe": "Die Abendsonne verlieh dem Fluss einen goldenen Glanz."
+ },
+ "w0175": {
+  "en": "silver",
+  "acceptEn": [
+   "silvery"
+  ],
+  "exampleEn": "She wore a silver necklace with a small heart.",
+  "exampleDe": "Sie trug eine silberne Halskette mit einem kleinen Herzen."
+ },
+ "w0176": {
+  "en": "light",
+  "exampleEn": "The bedroom walls are a light shade of green.",
+  "exampleDe": "Die Schlafzimmerwände haben einen hellen Grünton."
+ },
+ "w0177": {
+  "en": "dark",
+  "exampleEn": "She has dark hair and brown eyes.",
+  "exampleDe": "Sie hat dunkle Haare und braune Augen."
+ },
+ "w0178": {
+  "en": "shiny",
+  "acceptEn": [
+   "glossy",
+   "gleaming"
+  ],
+  "exampleEn": "The new table has a shiny surface.",
+  "exampleDe": "Der neue Tisch hat eine glänzende Oberfläche."
+ },
+ "w0179": {
+  "en": "matt",
+  "acceptEn": [
+   "matte",
+   "dull"
+  ],
+  "exampleEn": "I prefer a matt finish on the wooden table.",
+  "exampleDe": "Mir gefällt eine matte Oberfläche auf dem Holztisch besser."
+ },
+ "w0180": {
+  "en": "pale",
+  "exampleEn": "Her face looked pale after the long illness.",
+  "exampleDe": "Ihr Gesicht sah nach der langen Krankheit blass aus."
+ },
+ "w0181": {
+  "en": "intense",
+  "acceptEn": [
+   "vivid"
+  ],
+  "exampleEn": "The artist used intense colours in the painting.",
+  "exampleDe": "Der Künstler verwendete intensive Farben im Gemälde."
+ },
+ "w0182": {
+  "en": "transparent",
+  "acceptEn": [
+   "clear",
+   "see-through"
+  ],
+  "exampleEn": "The box has a transparent lid, so you can see inside.",
+  "exampleDe": "Die Box hat einen transparenten Deckel, sodass man hineinsehen kann."
+ },
+ "w0183": {
+  "en": "opaque",
+  "exampleEn": "The bathroom window is made of opaque glass.",
+  "exampleDe": "Das Badezimmerfenster besteht aus undurchsichtigem Glas."
+ },
+ "w0184": {
+  "en": "multicoloured",
+  "acceptEn": [
+   "multicolored",
+   "multi-coloured"
+  ],
+  "exampleEn": "She wore a multicoloured scarf on a cold winter morning.",
+  "exampleDe": "Sie trug an einem kalten Wintermorgen einen mehrfarbigen Schal."
+ },
+ "w0185": {
+  "en": "sky blue",
+  "acceptEn": [
+   "sky-blue"
+  ],
+  "exampleEn": "The kitchen walls are painted a fresh sky blue.",
+  "exampleDe": "Die Küchenwände sind in einem frischen Himmelblau gestrichen."
+ },
+ "w0186": {
+  "en": "turquoise",
+  "exampleEn": "The sea looked bright turquoise in the morning sun.",
+  "exampleDe": "Das Meer sah in der Morgensonne leuchtend türkis aus."
+ },
+ "w0187": {
+  "en": "garnet red",
+  "acceptEn": [
+   "garnet",
+   "dark red"
+  ],
+  "exampleEn": "The bridesmaids wore garnet red dresses at the wedding.",
+  "exampleDe": "Die Brautjungfern trugen bei der Hochzeit granatrote Kleider."
+ },
+ "w0188": {
+  "en": "salmon",
+  "acceptEn": [
+   "salmon pink"
+  ],
+  "exampleEn": "The bedroom walls are painted a soft salmon colour.",
+  "exampleDe": "Die Schlafzimmerwände sind in einem sanften Lachston gestrichen."
+ },
+ "w0189": {
+  "en": "lavender",
+  "exampleEn": "She painted the small bedroom a soft lavender colour.",
+  "exampleDe": "Sie strich das kleine Schlafzimmer in einem sanften Lavendelton."
+ },
+ "w0190": {
+  "en": "ivory",
+  "exampleEn": "She chose an ivory dress for her wedding day.",
+  "exampleDe": "Sie wählte ein elfenbeinfarbenes Kleid für ihren Hochzeitstag."
+ },
+ "w0191": {
+  "en": "coral",
+  "acceptEn": [
+   "coral red"
+  ],
+  "exampleEn": "The sunset over the sea was a warm coral colour.",
+  "exampleDe": "Der Sonnenuntergang über dem Meer hatte eine warme Korallenfarbe."
+ },
+ "w0192": {
+  "en": "indigo",
+  "acceptEn": [
+   "indigo blue"
+  ],
+  "exampleEn": "The night sky turned a deep indigo.",
+  "exampleDe": "Der Nachthimmel nahm ein tiefes Indigo an."
+ },
+ "w0193": {
+  "en": "ochre",
+  "acceptEn": [
+   "ocher"
+  ],
+  "exampleEn": "The old farmhouse has warm ochre walls.",
+  "exampleDe": "Das alte Bauernhaus hat warme ockerfarbene Wände."
+ },
+ "w0194": {
+  "en": "purple",
+  "exampleEn": "She chose a rich purple fabric for the curtains.",
+  "exampleDe": "Sie wählte einen satten purpurfarbenen Stoff für die Vorhänge."
+ }
+}

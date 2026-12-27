@@ -1,0 +1,824 @@
+[
+  {
+    "id": "w1060",
+    "field": "en",
+    "current": "secretariat",
+    "proposed": "school office",
+    "reason": "„secretariat“ ist im britischen Schulkontext unidiomatisch und laut Wörterbüchern fast nur für politische/internationale Organisationen üblich; das Schulsekretariat heißt „school office“ (vgl. LEO/Forumsdiskussion, Cambridge). Der Satz muss mitgeändert werden.",
+    "severity": "must"
+  },
+  {
+    "id": "w1060",
+    "field": "exampleEn",
+    "current": "You can collect the forms from the secretariat.",
+    "proposed": "You can collect the forms from the school office.",
+    "reason": "Folgeänderung zu en: „secretariat“ durch die britisch übliche Entsprechung „school office“ ersetzen; deutsche Übersetzung „im Sekretariat“ bleibt korrekt.",
+    "severity": "must"
+  },
+  {
+    "id": "w1060",
+    "field": "acceptEn",
+    "current": [
+      "secretary's office",
+      "school office"
+    ],
+    "proposed": [
+      "secretariat",
+      "secretary's office"
+    ],
+    "reason": "Nach der Umbenennung von en: „school office“ ist die Hauptantwort; „secretariat“ und „secretary's office“ bleiben als Alternativen sinnvoll, das bisherige „school office“ wäre doppelt.",
+    "severity": "must"
+  },
+  {
+    "id": "w1051",
+    "field": "acceptEn",
+    "current": [
+      "profession"
+    ],
+    "proposed": [],
+    "reason": "„profession“ (Beruf) ist kein gleichwertiges Wort für „career“ (Laufbahn/Karriere). Im Beispiel „start a career in medicine“ ergibt „start a profession in medicine“ keinen natürlichen Satz. Beruf deckt bereits w1105 (profession) ab.",
+    "severity": "must"
+  },
+  {
+    "id": "w1104",
+    "field": "acceptEn",
+    "current": [
+      "occupation"
+    ],
+    "proposed": [],
+    "reason": "„occupation“ = Beruf/Tätigkeit, nicht „employment“ (Beschäftigung/Anstellung). „He is looking for occupation in a big city“ ist unidiomatisch; gemeint und im Beispiel gezeigt ist die Stellensuche. „Beschäftigung“ im Sinn von Tätigkeit wäre eine eigene Bedeutung.",
+    "severity": "must"
+  },
+  {
+    "id": "w1118",
+    "field": "acceptEn",
+    "current": [
+      "salary",
+      "pay"
+    ],
+    "proposed": [
+      "pay"
+    ],
+    "reason": "„salary“ = Gehalt (eigene Karte w1117), „wage“ = Lohn (meist Stunden-/Stücklohn). Die Karte und das Beispiel („earns a good wage as a mechanic“) meinen den Lohn; salary ist nicht gleichwertig. „pay“ bleibt als Oberbegriff tragbar.",
+    "severity": "must"
+  },
+  {
+    "id": "w1119",
+    "field": "acceptEn",
+    "current": [
+      "payroll"
+    ],
+    "proposed": [],
+    "reason": "„payroll“ = Lohn-/Gehaltsabrechnung als System bzw. Abteilung (Lohnliste), nicht das Dokument „payslip“ (Gehaltsabrechnung). „net pay on your payroll“ ist sachlich falsch.",
+    "severity": "must"
+  },
+  {
+    "id": "w1124",
+    "field": "acceptEn",
+    "current": [
+      "retirement"
+    ],
+    "proposed": [],
+    "reason": "„retirement“ = Ruhestand (vgl. w1457 „retired | im Ruhestand“), nicht die Rente als Zahlung. „He receives a small retirement from his old company“ ist falsch; „pension“ ist die einzige Entsprechung.",
+    "severity": "must"
+  },
+  {
+    "id": "w1174",
+    "field": "acceptEn",
+    "current": [
+      "skiing"
+    ],
+    "proposed": [],
+    "reason": "„skiing“ ist die Sportart (Ski fahren), nicht der Gegenstand „Ski“. Das Beispiel „My left ski got stuck…“ handelt vom einzelnen Ski; „skiing“ ist keine gleichwertige Antwort. (Vgl. w1170 cycling/Radfahren.)",
+    "severity": "must"
+  },
+  {
+    "id": "w1217",
+    "field": "acceptEn",
+    "current": [
+      "watch"
+    ],
+    "proposed": [],
+    "reason": "„watch“ = beobachten/zuschauen, nicht „see“ (wahrnehmen). „We can watch the mountains from our window“ meint ein anderes, absichtliches Beobachten; der klassische see/watch-Unterschied würde eingeebnet. „sehen“ mit Fernsehen wird von w1264 abgedeckt.",
+    "severity": "must"
+  },
+  {
+    "id": "w1234",
+    "field": "acceptEn",
+    "current": [
+      "photo"
+    ],
+    "proposed": [],
+    "reason": "„photo“ = Foto (eigene Karte w1259), nicht „photography“ (Fotografie als Kunst/Studienfach). „She is studying photo at art college“ ist falsch; der Prompt „Fotografie“ ist eindeutig.",
+    "severity": "must"
+  },
+  {
+    "id": "w1266",
+    "field": "acceptEn",
+    "current": [
+      "advertisement",
+      "advert"
+    ],
+    "proposed": [],
+    "reason": "„advertisement“/„advert“ = Anzeige/Werbespot (eigene Karte w1267), nicht „advertising“ (Werbung als Tätigkeit/Branche). „The company spends a lot of money on advertisement“ ist unidiomatisch; das Beispiel meint eindeutig advertising.",
+    "severity": "must"
+  },
+  {
+    "id": "w1272",
+    "field": "acceptEn",
+    "current": [
+      "high"
+    ],
+    "proposed": [],
+    "reason": "„high“ ist für Personen falsch („My brother is very high for his age“); das Beispiel und „tall“ meinen die Körpergröße. „hoch“ ist zwar für hohe Gebäude eine gültige tall-Entsprechung, aber „high“ darf hier nicht als Antwort auf „hoch/groß“ akzeptiert werden; ggf. eigene Karte „high | hoch“.",
+    "severity": "must"
+  },
+  {
+    "id": "w1436",
+    "field": "acceptEn",
+    "current": [
+      "economical"
+    ],
+    "proposed": [],
+    "reason": "„economical“ = sparsam/wirtschaftlich im Sinn von Kosten sparend; „economic“ = die Wirtschaft betreffend. Klassischer Verwechslungsfall wie classical/classic; das Beispiel „economic role in this region“ verträgt „economical“ nicht.",
+    "severity": "must"
+  },
+  {
+    "id": "w1483",
+    "field": "acceptEn",
+    "current": [
+      "set",
+      "sit"
+    ],
+    "proposed": [
+      "set"
+    ],
+    "reason": "„sit“ = sitzen/sich setzen, nicht das transitive „seat“ (jemanden setzen). „She sat the little boy next to her“ ist kein Standardbritisch und lehrt den klassischen Fehler. „set“ bleibt als gleichwertige transitive Entsprechung tragbar.",
+    "severity": "must"
+  },
+  {
+    "id": "w1564",
+    "field": "acceptEn",
+    "current": [
+      "borrow"
+    ],
+    "proposed": [],
+    "reason": "„borrow“ = (sich) leihen (entleihen), „lend“ = verleihen. Der Prompt „leihen“ ohne „sich“ und das Beispiel „Could you lend me your pen…“ meinen verleihen; „Could you borrow me your pen“ ist falsch. Ggf. de zu „leihen (verleihen)“ schärfen.",
+    "severity": "must"
+  },
+  {
+    "id": "w1928",
+    "field": "acceptEn",
+    "current": [
+      "fewer and fewer"
+    ],
+    "proposed": [],
+    "reason": "„fewer and fewer“ steht nur bei zählbaren Nomen; das Beispiel verwendet das unzählbare „time“ („less and less time“). Analog zu w0069/„wenig“ ist die Alternative hier grammatisch nicht einsetzbar; „immer weniger“ + zählbar wäre eine andere Karte.",
+    "severity": "must"
+  },
+  {
+    "id": "w1273",
+    "field": "merge",
+    "current": "low | de: \"niedrig/klein\" | acceptEn: [\"short\"]",
+    "proposed": "de: \"niedrig\" | acceptEn: []",
+    "reason": "„low“ heißt niedrig, nicht „klein“ (das wäre small/short). „The ceiling … is very short“ ist falsch. „klein/short“ gehört zu small (w1271) bzw. einer eigenen Karte; den Misch-Prompt „niedrig/klein“ auf die Bedeutung der Karte reduzieren.",
+    "severity": "must"
+  },
+  {
+    "id": "w1488",
+    "field": "merge",
+    "current": "must | de: \"müssen/schulden\" | acceptEn: [\"have to\", \"owe\"]",
+    "proposed": "de: \"müssen\" | acceptEn: [\"have to\"]",
+    "reason": "„must/müssen“ und „owe/schulden“ sind verschiedene Verben (span. deber). Im EN→DE-Modus akzeptiert „must“ derzeit auch „schulden“, im DE→EN-Modus „owe“ auch „müssen“. Für „schulden/owe“ ggf. eigene Karte; „have to“ bleibt als gleichwertige Alternative.",
+    "severity": "must"
+  },
+  {
+    "id": "w1525",
+    "field": "merge",
+    "current": "follow | de: \"folgen/weitermachen\" | acceptEn: [\"continue\", \"carry on\"]",
+    "proposed": "de: \"folgen\" | acceptEn: []",
+    "reason": "„follow“ = folgen, nicht „weitermachen“; das Beispiel nutzt folgen. „continue/carry on“ sind Übersetzungen von „weitermachen“ (vgl. w1524 „continue | fortsetzen“). Vorschlag: „weitermachen“ dort als de-Alias ergänzen; hier Prompt und acceptEn auf folgen bereinigen.",
+    "severity": "must"
+  },
+  {
+    "id": "w1565",
+    "field": "merge",
+    "current": "ask for | de: \"bitten/bestellen\" | acceptEn: [\"ask\", \"order\", \"request\"]",
+    "proposed": "de: \"bitten (um)\" | acceptEn: [\"request\"]",
+    "reason": "„ask for“ = bitten um; „bestellen“ = order (w0604). Die Mischung stammt aus span. pedir. „ask“ ohne „for“ ist zudem nicht gleichwertig zu „ask for“. Den Prompt auf bitten (um) schärfen, „bestellen/order“ bleibt bei w0604; „request“ als Alternative behalten.",
+    "severity": "must"
+  },
+  {
+    "id": "w1594",
+    "field": "merge",
+    "current": "count | de: \"zählen/erzählen\" | acceptEn: [\"tell\"]",
+    "proposed": "de: \"zählen\" | acceptEn: []",
+    "reason": "„count“ = zählen, nicht „erzählen“ (= tell, w1608). Im EN→DE-Modus akzeptiert „count“ derzeit auch „erzählen“, im DE→EN „tell“. Prompt und acceptEn auf zählen/count reduzieren; w1608 deckt erzählen/tell bereits ab.",
+    "severity": "must"
+  },
+  {
+    "id": "w1680",
+    "field": "merge",
+    "current": "itch | de: \"jucken/stechen\" | acceptEn: [\"sting\", \"bite\"]",
+    "proposed": "de: \"jucken\" | acceptEn: []",
+    "reason": "„itch“ = jucken, nicht „stechen“ (= sting, bite). Das Beispiel verwendet jucken. „sting/bite“ als Antworten auf „jucken“ und „jucken/stechen“ als Prompt für itch sind irreführend; für stechen ggf. eigene Karte.",
+    "severity": "must"
+  },
+  {
+    "id": "w1690",
+    "field": "merge",
+    "current": "wait | de: \"hoffen/warten\" | acceptEn: [\"hope\"]",
+    "proposed": "de: \"warten\" | acceptEn: []",
+    "reason": "„wait“ = warten, nicht „hoffen“ (= hope). Das Beispiel verwendet warten; w0855 („wait | warten“) deckt die Grundbedeutung bereits ab. „hoffen“ als eigene Karte führen; hier Prompt und acceptEn auf warten bereinigen.",
+    "severity": "must"
+  },
+  {
+    "id": "w1742",
+    "field": "merge",
+    "current": "him | de: \"ihn/es\" | acceptEn: [\"it\"]",
+    "proposed": "de: \"ihn\" | acceptEn: []",
+    "reason": "„ihn“ (him) und „es“ (it) sind verschiedene Pronomen; der Prompt umfasst  beides, en ist aber nur him. EN→DE „him“ akzeptiert derzeit auch „es“. Für „es/it“ ggf. eigene Karte anlegen (es gibt sonst keine it-Karte).",
+    "severity": "must"
+  },
+  {
+    "id": "w1743",
+    "field": "merge",
+    "current": "her | de: \"sie/es\" | acceptEn: [\"it\"]",
+    "proposed": "de: \"sie/ihr\" | acceptEn: []",
+    "reason": "„es“ = it, nicht her; „sie“ (Akk.) und „ihr“ (Dat.) sind die richtigen weiblichen Formen für her. EN→DE „her“ akzeptiert derzeit auch „es“. „es/it“ ggf. eigene Karte; „ihr“ (Dativ) kann diese Karte mit abdecken.",
+    "severity": "must"
+  },
+  {
+    "id": "w1746",
+    "field": "merge",
+    "current": "him | de: \"ihm/ihr\" | acceptEn: [\"her\"]",
+    "proposed": "de: \"ihm\" | acceptEn: []",
+    "reason": "„ihm“ = him (Dativ maskulin), „ihr“ = her (Dativ feminin). Der Misch-Prompt führt dazu, dass EN→DE „him“ auch „ihr“ akzeptiert und DE→EN „ihr“ auch „him“. „ihr“ wird über w1743 (de „sie/ihr“) abgedeckt; hier auf ihm/him reduzieren.",
+    "severity": "must"
+  },
+  {
+    "id": "w1752",
+    "field": "merge",
+    "current": "his | de: \"sein/ihr/Ihr/seine/ihre/Ihre\" | acceptEn: [\"her\", \"their\", \"your\"]",
+    "proposed": "de: \"sein/seine\" | acceptEn: []",
+    "reason": "„his“ ist nur „sein/seine“; „ihr/Ihre/ihre“ sind her/their/your. Die Karte akzeptiert derzeit für „his“ u. a. „ihr“ (EN→DE getestet) und für „ihr“ auch „his“. Possessivbegleiter her/their ggf. als eigene Karten führen; das Beispiel „His car…“ ist eindeutig his.",
+    "severity": "must"
+  },
+  {
+    "id": "w1764",
+    "field": "merge",
+    "current": "his | de: \"sein/ihr/seine/ihre\" | acceptEn: [\"hers\", \"theirs\"]",
+    "proposed": "de: \"seiner/seine/seines\" | acceptEn: []",
+    "reason": "„his“ (Possessivpronomen) lautet im Beispiel „seiner“; der Prompt enthält diese Form gar nicht, dafür die Artikelformen „sein/ihr“ und die weiblichen/pluralen Formen „ihre“, die zu hers/theirs gehören. EN→DE „his“ akzeptiert „sein/ihr/seine/ihre“; „seiner“ aus dem Beispiel wird nur per Tippfehlertoleranz als „fast richtig“ gewertet. Auf seine Formen reduzieren; hers/theirs ggf. eigene Karte.",
+    "severity": "must"
+  },
+  {
+    "id": "w1815",
+    "field": "merge",
+    "current": "nor | de: \"noch\" | acceptEn: [\"or\"]",
+    "proposed": "de: \"noch (weder … noch)\" | acceptEn: []",
+    "reason": "„nor“ ist die Entsprechung von „noch“ nur in „weder … noch“; „or“ ist nach „neither“ nicht standardsprachlich und keine gleichwertige Antwort. Der Prompt „noch“ kollidiert zudem mit w0139 („still | noch“), sodass „noch“ auch „still“ akzeptiert. Prompt disambiguieren und „or“ entfernen.",
+    "severity": "must"
+  },
+  {
+    "id": "w1839",
+    "field": "merge",
+    "current": "from | de: \"seit/von\" | acceptEn: [\"since\"]",
+    "proposed": "de: \"von\" | acceptEn: []",
+    "reason": "„from“ = von (Zeit-/Ortsangabe: from nine to five), „since“ = seit. Das Beispiel „from nine to five“ verträgt „since“ nicht; EN→DE „from“ akzeptiert derzeit auch „seit“. „seit“ deckt w1821 (since) ab; Prompt und acceptEn auf von/from reduzieren.",
+    "severity": "must"
+  },
+  {
+    "id": "w1848",
+    "field": "merge",
+    "current": "through | de: \"durch/für\" | acceptEn: [\"for\"]",
+    "proposed": "de: \"durch\" | acceptEn: []",
+    "reason": "„through“ = durch, nicht „für“ (= for, w1847). Der Misch-Prompt führt dazu, dass EN→DE „through“ auch „für“ akzeptiert. Prompt und acceptEn auf durch/through reduzieren; „für/for“ bleibt bei w1847.",
+    "severity": "must"
+  },
+  {
+    "id": "w1762",
+    "field": "de",
+    "current": "dein/deine",
+    "proposed": "deiner/deine/deines",
+    "reason": "„yours“ ist ein Possessivpronomen; „dein/deine“ sind überwiegend Artikelformen. Das Beispiel verwendet „deiner“ („dieser Regenschirm ist deiner“), das im Prompt fehlt. Außerdem akzeptiert der Prompt „dein“ (w1750) derzeit auch „yours“, weil w1762 „dein“ als Alias führt. Auf die Pronominalformen deiner/deine/deines umstellen.",
+    "severity": "must"
+  },
+  {
+    "id": "w1760",
+    "field": "de",
+    "current": "mein/meine",
+    "proposed": "meiner/meine/meines",
+    "reason": "„mine“ ist ein Possessivpronomen; „mein“ ist die Artikelform (my). Das Beispiel nutzt „meine“ („Ist diese Tasse Tee meine…“), das Pronomen lautet aber meiner/meine/meines. Der Alias „mein“ sorgt dafür, dass der Prompt „mein“ auch „mine“ akzeptiert. Auf die Pronominalformen umstellen.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1069",
+    "field": "en",
+    "current": "eraser",
+    "proposed": "rubber",
+    "reason": "Laut Auftrag ist die britische Hauptform maßgeblich; „eraser“ ist vor allem US-amerikanisch (Merriam-Webster: chiefly US; brit. „rubber“). Britisch: „rubber“, „eraser“ als Alternative beibehalten, Beispiel mit anpassen.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1069",
+    "field": "exampleEn",
+    "current": "Use an eraser to remove the wrong letter.",
+    "proposed": "Use a rubber to remove the wrong letter.",
+    "reason": "Folgeänderung zu en: „eraser“ → „rubber“ (britisches Hauptwort); deutsche Übersetzung bleibt „Radiergummi“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1069",
+    "field": "acceptEn",
+    "current": [
+      "rubber"
+    ],
+    "proposed": [
+      "eraser"
+    ],
+    "reason": "Wenn en auf die britische Hauptform „rubber“ umgestellt wird, sollte „eraser“ (US) als Alternative erhalten bleiben und nicht doppelt zu „rubber“ stehen.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1241",
+    "field": "exampleDe",
+    "current": "Die Firma feiert dieses Jahr ihr fünfzigstes Jubiläum.",
+    "proposed": "Die Firma feiert dieses Jahr ihr fünfzigjähriges Jubiläum.",
+    "reason": "„fünfzigstes Jubiläum“ ist unübliche Kollokation (ein Jubiläum ist ein Anlass, kein Zähler); idiomatisch ist „fünfzigjähriges Jubiläum“ bzw. „50-jähriges Bestehen“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1602",
+    "field": "exampleDe",
+    "current": "Du kannst dir jedes Buch auswählen, das dir gefällt.",
+    "proposed": "Du kannst dir aus dem Regal jedes Buch aussuchen, das dir gefällt.",
+    "reason": "Der englische Satz enthält „from the shelf“, die deutsche Übersetzung lässt es weg. Vorschlag mit „aus dem Regal“ (und natürlicherem „aussuchen“).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1646",
+    "field": "exampleEn",
+    "current": "Our team drew the final match on Saturday.",
+    "proposed": "Our team drew the final on Saturday.",
+    "reason": "„the final match“ wird leicht als „das letzte Spiel“ gelesen (so auch maschinell übersetzt); die deutsche Fassung meint eindeutig „das Finale“. „drew the final“ ist eindeutig und bleibt natürlich.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1074",
+    "field": "acceptEn",
+    "current": [
+      "board",
+      "whiteboard"
+    ],
+    "proposed": [
+      "board"
+    ],
+    "reason": "„whiteboard“ ist eine andere Tafelart als das im Beispiel und in en genannte „blackboard“. „Tafel“ als deutscher Prompt ist zwar generisch, doch die Karte lehrt blackboard; „board“ bleibt als Oberbegriff tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1115",
+    "field": "acceptEn",
+    "current": [
+      "office",
+      "post",
+      "position"
+    ],
+    "proposed": [
+      "office"
+    ],
+    "reason": "„post“/„position“ = Stelle/Posten, nicht „public office“ (öffentliches Amt). Im Beispiel „elected to public office“ ergeben sie keinen natürlichen Satz; „office“ bleibt als Kurzform („elected to office“) tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1277",
+    "field": "acceptEn",
+    "current": [
+      "tight"
+    ],
+    "proposed": [],
+    "reason": "„tight“ = eng im Sinn von beengt/fest (Kleidung, Schuh), nicht „narrow“ für eine Straße. „The street … is very tight“ ist unidiomatisch; der Prompt „eng“ meint hier narrow.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1285",
+    "field": "acceptEn",
+    "current": [
+      "ancient",
+      "antique"
+    ],
+    "proposed": [
+      "ancient"
+    ],
+    "reason": "„antique“ beschreibt antike Möbel/Gegenstände, nicht ein altes Bauernhaus („an antique farmhouse“ ist falsch). „ancient“ ist als „uralt“ noch vertretbar; „antik“ wäre besser eine eigene Karte.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1317",
+    "field": "merge",
+    "current": "bright | de: \"hell/klar\" | acceptEn: [\"clear\", \"light\"]",
+    "proposed": "de: \"hell\" | acceptEn: [\"light\"]",
+    "reason": "„klar“ (clear) beschreibt ein Zimmer nicht; das Beispiel meint „hell“ (bright/light). „clear“ ist im EN→DE-Modus zudem die Brücke zu w0158 („sure | klar“). Prompt auf hell reduzieren; „light“ bleibt als gleichwertige Entsprechung.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1346",
+    "field": "acceptEn",
+    "current": [
+      "behind",
+      "in the back"
+    ],
+    "proposed": [
+      "in the back"
+    ],
+    "reason": "„behind“ = hinter (Präposition), nicht „hinten“. „Two boys were laughing behind of the classroom“ ist falsch; „in the back“ ist die passende umgangssprachliche Variante zu „at the back“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1397",
+    "field": "acceptEn",
+    "current": [
+      "inconvenient"
+    ],
+    "proposed": [],
+    "reason": "„inconvenient“ = unpraktisch/ungünstig, nicht „uncomfortable“ (unbequem). Die Stühle im Wartezimmer sind unbequem, nicht inconvenient; im Deutschen kann „unbequem“ zwar auch „lästig“ heißen, das Beispiel ist aber eindeutig körperlich.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1404",
+    "field": "acceptEn",
+    "current": [
+      "sleek"
+    ],
+    "proposed": [],
+    "reason": "„sleek“ = geschmeidig/elegant/stromlinienförmig, nicht das allgemeine „smooth“ (glatt). Für eine Tischoberfläche ist „sleek“ eine andere Aussage; „glatt“ wäre ggf. eigenständig zu üben.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1424",
+    "field": "acceptEn",
+    "current": [
+      "rustic"
+    ],
+    "proposed": [],
+    "reason": "„rustic“ = rustikal (Stil/Einrichtung), „rural“ = ländlich (Gegend). „Life in rustic areas“ ist unidiomatisch; das Beispiel meint eindeutig rural.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1428",
+    "field": "acceptEn",
+    "current": [
+      "breezy"
+    ],
+    "proposed": [],
+    "reason": "„breezy“ = windig/erfrischend, nicht „airy“ (luftig, gut durchlüftet). Ein Wohnzimmer wird durch Fenster hell und luftig, nicht breezy; die Wörter sind nur entfernt verwandt.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1431",
+    "field": "acceptEn",
+    "current": [
+      "vegetable",
+      "plant"
+    ],
+    "proposed": [
+      "plant"
+    ],
+    "reason": "„vegetable“ ist als Adjektiv auf Pflanzenöl/-fett beschränkt; „vegetable milk“ ist kein übliches Englisch für pflanzliche Milch. „plant“ (plant milk) bleibt tragbar; „plant-based“ ist die Hauptantwort.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1435",
+    "field": "acceptEn",
+    "current": [
+      "lasting"
+    ],
+    "proposed": [],
+    "reason": "„lasting“ = dauerhaft/beständig, nicht „sustainable“ (nachhaltig, umweltverträglich). Im Beispiel geht es um Umweltschutz; „lasting products“ wäre eine andere Aussage. „nachhaltig“ kann zwar auch „dauerhaft“ heißen, die Karte meint aber die ökologische Bedeutung.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1445",
+    "field": "acceptEn",
+    "current": [
+      "available"
+    ],
+    "proposed": [],
+    "reason": "„available“ = verfügbar (vgl. w1447), nicht „free“ im Sinn von frei/nicht eingesperrt. Im Beispiel „After ten years in prison, he was finally free“ ist „available“ falsch; die freie-Verfügbarkeit wäre eine eigene Karte.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1466",
+    "field": "acceptEn",
+    "current": [
+      "make"
+    ],
+    "proposed": [],
+    "reason": "„make“ ist im Beispiel „do my homework“ falsch (feste Kollokation do homework); der Prompt „machen“ ist allgemein, die Karte lehrt aber do. „make“ gehört zu anderen Kollokationen (make a cake) und wäre ggf. separat zu üben.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1486",
+    "field": "acceptEn",
+    "current": [
+      "wear"
+    ],
+    "proposed": [],
+    "reason": "„wear“ = Kleidung tragen, nicht „carry“ (Gegenstände tragen). „He wore the heavy box up the stairs“ ist falsch. Der Prompt „tragen“ ist zwar mehrdeutig, das Beispiel meint aber eindeutig carry; wear wäre ggf. eigene Karte.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1518",
+    "field": "acceptEn",
+    "current": [
+      "achieve",
+      "make it"
+    ],
+    "proposed": [
+      "make it"
+    ],
+    "reason": "„achieve“ ist nicht mit to-Infinitiv konstruierbar („She achieved to finish the exam“ ist falsch). Im Beispiel passt nur „managed to finish“ bzw. „made it“; „make it“ bleibt als umgangssprachliche Entsprechung von „(es) schaffen“ tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1524",
+    "field": "acceptEn",
+    "current": [
+      "carry on",
+      "go on"
+    ],
+    "proposed": [
+      "carry on"
+    ],
+    "reason": "„go on“ ist intransitiv („go on with the discussion“); „We will go on the discussion“ ist nicht grammatisch. „continue the discussion“ lässt sich mit „carry on the discussion“ wiedergeben, nicht mit „go on“ ohne with; Alternative entfernen oder „go on with“ schreiben.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1563",
+    "field": "acceptEn",
+    "current": [
+      "allow",
+      "leave"
+    ],
+    "proposed": [
+      "allow"
+    ],
+    "reason": "„leave“ = lassen im Sinn von in Ruhe lassen/verlassen, nicht „let“ (Erlaubnis). Im Beispiel „My parents let me stay up late“ wäre „leave me stay up late“ ungrammatisch; „lassen“ ist hier nur umgangssprachlich mehrdeutig.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1601",
+    "field": "acceptEn",
+    "current": [
+      "elect",
+      "select"
+    ],
+    "proposed": [
+      "select"
+    ],
+    "reason": "„elect“ = wählen im Sinn von (politisch) wählen; im Beispiel „choose between two dresses“ ist das falsch. „select“ und „choose“ passen, „elect“ gehört zu wählen/elect (eigene Karte).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1610",
+    "field": "acceptEn",
+    "current": [
+      "mark"
+    ],
+    "proposed": [],
+    "reason": "„mark“ = (Fehler) anstreichen/bewerten, nicht „correct“ (korrigieren). Im Beispiel „correct the mistakes“ wäre „mark the mistakes“ eine andere Handlung; „korrigieren“ meint hier korrigieren.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1611",
+    "field": "acceptEn",
+    "current": [
+      "revise"
+    ],
+    "proposed": [],
+    "reason": "„revise“ = überarbeiten bzw. (brit.) Stoff wiederholen, nicht „repeat“ (noch einmal sagen). „Could you revise the sentence more slowly?“ ist falsch; das Beispiel meint repeat.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1632",
+    "field": "acceptEn",
+    "current": [
+      "fulfill",
+      "meet"
+    ],
+    "proposed": [
+      "fulfill"
+    ],
+    "reason": "„meet“ passt zu Anforderungen/Zielen im engeren Sinn (meet a deadline/requirement), aber „meet her dream“ ist unidiomatisch; das Beispiel verlangt „fulfil her dream“. „fulfill“ ist nur die US-Schreibweise.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1637",
+    "field": "acceptEn",
+    "current": [
+      "cure"
+    ],
+    "proposed": [],
+    "reason": "„cure“ = Krankheiten heilen, „heal“ = Wunden/Verletzungen heilen. Im Sprichwort „Time heals all wounds“ (Wunden) ist „cures“ falsch; die Karte meint heal.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1657",
+    "field": "acceptEn",
+    "current": [
+      "wonder",
+      "be amazed"
+    ],
+    "proposed": [
+      "be amazed"
+    ],
+    "reason": "„wonder“ = sich wundern nur in der Wendung „wonder at/about“, nicht mit to-Infinitiv: „I wondered to see him“ ist unidiomatisch. „be amazed“ bleibt; für „sich wundern“ wäre ggf. „wonder at“ zu nennen.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1658",
+    "field": "acceptEn",
+    "current": [
+      "get a fright",
+      "be scared",
+      "be frightened"
+    ],
+    "proposed": [
+      "be scared",
+      "be frightened"
+    ],
+    "reason": "„get a fright“ wird im Englischen mit from/by konstruiert und passt nicht direkt in „I was startled by…“. „be scared/frightened by“ bleiben als gleichwertige Entsprechungen.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1668",
+    "field": "acceptEn",
+    "current": [
+      "occur"
+    ],
+    "proposed": [],
+    "reason": "„occur to“ bedeutet „einfallen“: „What occurred to your car?“ hätte eine andere Bedeutung. Für „geschehen/passieren“ im Beispiel passt „occur“ nur bei Ereignissen („An accident occurred“), nicht in „happen to sth“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1670",
+    "field": "acceptEn",
+    "current": [
+      "turn out",
+      "arise"
+    ],
+    "proposed": [
+      "arise"
+    ],
+    "reason": "„turn out“ = sich herausstellen, nicht „sich ergeben“ im Sinn von resultieren. „The problems turned out from a lack of communication“ ist falsch; „arise from“ passt.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1676",
+    "field": "acceptEn",
+    "current": [
+      "lack",
+      "be absent"
+    ],
+    "proposed": [
+      "be absent"
+    ],
+    "reason": "„lack“ ist transitiv („The report lacks a page“), nicht „be missing from“. Im Beispiel „One page is missing from the report“ wäre „lacks from“ ungrammatisch; „be absent“ bleibt tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1689",
+    "field": "acceptEn",
+    "current": [
+      "want"
+    ],
+    "proposed": [],
+    "reason": "„want“ ist im Muster „wish sb sth“ nicht einsetzbar: „I want you good luck“ ist ungrammatisch. Der Prompt „wünschen“ entspricht hier nur „wish“; „want“ wäre eine andere Konstruktion.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1698",
+    "field": "acceptEn",
+    "current": [
+      "find out"
+    ],
+    "proposed": [],
+    "reason": "„find out“ = herausfinden (Tatsache), „discover“ = entdecken. „We found out a lovely little café by chance“ ist unidiomatisch; das Beispiel meint discover.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1705",
+    "field": "acceptEn",
+    "current": [
+      "unhook"
+    ],
+    "proposed": [],
+    "reason": "„unhook“ = aushaken/abhaken, nicht allgemein „abhängen“ (take down). Bilder von der Wand nimmt man herunter; „unhook“ wäre eine engere, andere Handlung.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1710",
+    "field": "acceptEn",
+    "current": [
+      "split"
+    ],
+    "proposed": [],
+    "reason": "„split“ = aufteilen/zerteilen, „share“ = gemeinsam nutzen. Im Beispiel „The two sisters share a small flat“ wäre „split a small flat“ eine andere Aussage; das Beispiel meint share.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1791",
+    "field": "acceptEn",
+    "current": [
+      "as"
+    ],
+    "proposed": [],
+    "reason": "„as“ verändert die Aussage: „She sings as a professional singer“ heißt, sie ist professionelle Sängerin; das Beispiel meint den Vergleich „like“. Im Deutschen ist „wie“ meist like; „as“ gehört in „so … wie“/„as … as“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1828",
+    "field": "acceptEn",
+    "current": [
+      "above"
+    ],
+    "proposed": [],
+    "reason": "„above“ = oberhalb/über, nicht „on top“ (oben drauf). „The cake has fresh strawberries above“ ist falsch; das Beispiel meint on top.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1832",
+    "field": "acceptEn",
+    "current": [
+      "among"
+    ],
+    "proposed": [],
+    "reason": "„among“ steht bei mehr als zwei Bezugsgrößen; das Beispiel nennt genau zwei (Bäckerei und Post). „between“ ist hier die einzige richtige Wahl; among wäre eine andere Verwendung.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1833",
+    "field": "acceptEn",
+    "current": [
+      "over",
+      "above"
+    ],
+    "proposed": [],
+    "reason": "„over“/„above“ = über, nicht „on“ (auf einer Oberfläche). „Your keys are over the kitchen table“ meint etwas anderes (schwebend/oberhalb); die Schlüssel liegen auf dem Tisch.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1845",
+    "field": "acceptEn",
+    "current": [
+      "from"
+    ],
+    "proposed": [],
+    "reason": "„from“ ist in „the capital of France“ nicht einsetzbar („the capital from France“ ist falsch); „von“ heißt hier of. Die from-Bedeutung von „von“ (Herkunft) ist eine andere Karte.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1862",
+    "field": "acceptEn",
+    "current": [
+      "none"
+    ],
+    "proposed": [],
+    "reason": "„none“ ist ein Pronomen („I have none“), steht aber nicht attributiv vor einem Nomen. „There are none fresh eggs“ ist ungrammatisch; das Beispiel verlangt „no“.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1886",
+    "field": "acceptEn",
+    "current": [
+      "afterwards"
+    ],
+    "proposed": [],
+    "reason": "„afterwards“ = danach/im Anschluss, nicht „later“ (später). „I will call you afterwards this evening“ ist unidiomatisch; das Beispiel meint „later this evening“ (dt. eher „später am Abend“).",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1898",
+    "field": "acceptEn",
+    "current": [
+      "firstly",
+      "at first"
+    ],
+    "proposed": [
+      "firstly"
+    ],
+    "reason": "„at first“ = zunächst (Gegensatz zu später), nicht „first“ in einer Aufzählung. „At first, we need to buy all the ingredients“ ist hier unnatürlich; „firstly“ bleibt als Aufzählungsalternative tragbar.",
+    "severity": "suggestion"
+  },
+  {
+    "id": "w1916",
+    "field": "acceptEn",
+    "current": [
+      "actually"
+    ],
+    "proposed": [],
+    "reason": "„actually“ = eigentlich/tatsächlich; „That film was actually boring“ setzt einen anderen Kontrast als „really boring“ (wirklich sehr langweilig). Im Beispiel ist „really“ gemeint; „actually“ wäre eine andere Nuance.",
+    "severity": "suggestion"
+  }
+]

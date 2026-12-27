@@ -1,0 +1,81 @@
+{
+  "id": "./",
+  "name": "Wordwise – Englisch lernen",
+  "short_name": "Wordwise",
+  "description": "Englisch, das bleibt: 1.817 Grundwörter mit Beispielsätzen, kluge Wiederholungen, eigene Wortlisten und Fortschritt – offline, ohne Konto, ohne Tracking.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./#/heute",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F5EFE4",
+  "theme_color": "#F5EFE4",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./assets/screenshots/desktop-heute.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Wordwise auf dem Desktop: Tagesziel, Wiederholungen und Thema des Tages"
+    },
+    {
+      "src": "./assets/screenshots/mobile-lernen.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Wordwise auf dem Smartphone: Englisch lernen mit Multiple Choice"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lernen starten",
+      "short_name": "Lernen",
+      "description": "Beginne deine nächste Lerneinheit",
+      "url": "./#/lernen",
+      "icons": [
+        {
+          "src": "./assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Wortschatz durchsuchen",
+      "short_name": "Wörter",
+      "description": "Durchsuche den Grundwortschatz und deine eigenen Wörter",
+      "url": "./#/wortschatz",
+      "icons": [
+        {
+          "src": "./assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

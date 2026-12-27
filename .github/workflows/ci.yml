@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Daten, Logik & Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Startwortschatz reproduzierbar neu bauen
+        run: python scripts/build_vocab.py
+
+      - name: Prüfen, ob die eingebetteten Daten aktuell sind
+        run: git diff --exit-code -- data/source/words.json data/vocab.json data/vocab.js
+
+      - name: Unit-Tests ausführen
+        run: npm test
+
+      - name: Daten- und PWA-Konsistenz prüfen
+        run: npm run check:data
+

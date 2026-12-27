@@ -1,0 +1,1771 @@
+{
+ "w0475": {
+  "en": "food",
+  "exampleEn": "The food at this small café is always fresh.",
+  "exampleDe": "Das Essen in diesem kleinen Café ist immer frisch."
+ },
+ "w0476": {
+  "en": "food",
+  "acceptEn": [
+   "groceries",
+   "foodstuffs"
+  ],
+  "exampleEn": "We bought enough food for the whole family.",
+  "exampleDe": "Wir haben genug Lebensmittel für die ganze Familie gekauft."
+ },
+ "w0477": {
+  "en": "breakfast",
+  "exampleEn": "We usually have breakfast together on Sunday mornings.",
+  "exampleDe": "Normalerweise frühstücken wir am Sonntagmorgen gemeinsam."
+ },
+ "w0478": {
+  "en": "lunch",
+  "exampleEn": "We had a quick lunch at the café near work.",
+  "exampleDe": "Wir haben in dem Café in der Nähe der Arbeit schnell zu Mittag gegessen."
+ },
+ "w0479": {
+  "en": "dinner",
+  "exampleEn": "Our neighbours invited us to dinner on Friday evening.",
+  "exampleDe": "Unsere Nachbarn haben uns am Freitagabend zum Abendessen eingeladen."
+ },
+ "w0480": {
+  "en": "snack",
+  "exampleEn": "I usually have a small snack after school.",
+  "exampleDe": "Normalerweise esse ich nach der Schule eine kleine Zwischenmahlzeit."
+ },
+ "w0481": {
+  "en": "aperitif",
+  "exampleEn": "They enjoyed a cold aperitif on the terrace before dinner.",
+  "exampleDe": "Sie genossen vor dem Abendessen einen kalten Aperitif auf der Terrasse."
+ },
+ "w0482": {
+  "en": "dessert",
+  "acceptEn": [
+   "sweet",
+   "pudding"
+  ],
+  "exampleEn": "We shared a chocolate dessert after the main course.",
+  "exampleDe": "Nach dem Hauptgang teilten wir uns ein Schokoladendessert."
+ },
+ "w0483": {
+  "en": "dish",
+  "exampleEn": "This vegetable dish is easy to prepare at home.",
+  "exampleDe": "Dieses Gemüsegericht lässt sich leicht zu Hause zubereiten.",
+  "de": "Gericht"
+ },
+ "w0484": {
+  "en": "ingredient",
+  "exampleEn": "Mix all the ingredients in a large bowl.",
+  "exampleDe": "Mischen Sie alle Zutaten in einer großen Schüssel."
+ },
+ "w0485": {
+  "en": "salt",
+  "exampleEn": "Could you pass me the salt, please?",
+  "exampleDe": "Könntest du mir bitte das Salz reichen?"
+ },
+ "w0486": {
+  "en": "pepper",
+  "exampleEn": "Add a little salt and pepper to the soup.",
+  "exampleDe": "Geben Sie etwas Salz und Pfeffer in die Suppe."
+ },
+ "w0487": {
+  "en": "sugar",
+  "exampleEn": "Do you take sugar in your tea?",
+  "exampleDe": "Nimmst du Zucker in deinen Tee?"
+ },
+ "w0488": {
+  "en": "oil",
+  "exampleEn": "Heat some oil in the pan before adding the onions.",
+  "exampleDe": "Erhitze etwas Öl in der Pfanne, bevor du die Zwiebeln dazugibst."
+ },
+ "w0489": {
+  "en": "vinegar",
+  "exampleEn": "A splash of vinegar makes the salad taste fresher.",
+  "exampleDe": "Ein Schuss Essig lässt den Salat frischer schmecken."
+ },
+ "w0490": {
+  "en": "flour",
+  "exampleEn": "Put the flour, eggs and milk in a bowl.",
+  "exampleDe": "Geben Sie das Mehl, die Eier und die Milch in eine Schüssel."
+ },
+ "w0491": {
+  "en": "bread",
+  "exampleEn": "She bought a loaf of fresh bread from the bakery.",
+  "exampleDe": "Sie hat beim Bäcker einen Laib frisches Brot gekauft."
+ },
+ "w0492": {
+  "en": "bread roll",
+  "acceptEn": [
+   "roll",
+   "bun"
+  ],
+  "exampleEn": "He ate a warm bread roll with butter and jam.",
+  "exampleDe": "Er aß ein warmes Brötchen mit Butter und Marmelade."
+ },
+ "w0493": {
+  "en": "toast",
+  "exampleEn": "I had two slices of toast with butter for breakfast.",
+  "exampleDe": "Ich hatte zum Frühstück zwei Scheiben Toast mit Butter."
+ },
+ "w0494": {
+  "en": "pastry",
+  "acceptEn": [
+   "baked goods"
+  ],
+  "exampleEn": "The little bakery sells fresh pastry every morning.",
+  "exampleDe": "Die kleine Bäckerei verkauft jeden Morgen frisches Gebäck."
+ },
+ "w0495": {
+  "en": "cake",
+  "exampleEn": "My mother baked a chocolate cake for my birthday.",
+  "exampleDe": "Meine Mutter hat zu meinem Geburtstag einen Schokoladenkuchen gebacken."
+ },
+ "w0496": {
+  "en": "gateau",
+  "acceptEn": [
+   "cake",
+   "layer cake"
+  ],
+  "exampleEn": "The birthday gateau was covered with fresh strawberries.",
+  "exampleDe": "Die Geburtstagstorte war mit frischen Erdbeeren belegt."
+ },
+ "w0497": {
+  "en": "biscuit",
+  "acceptEn": [
+   "cookie"
+  ],
+  "exampleEn": "He dipped his biscuit into the hot cup of tea.",
+  "exampleDe": "Er hat seinen Keks in die heiße Tasse Tee getaucht."
+ },
+ "w0498": {
+  "en": "sponge cake",
+  "acceptEn": [
+   "sponge"
+  ],
+  "exampleEn": "Grandma served a light sponge cake with whipped cream.",
+  "exampleDe": "Oma servierte einen leichten Biskuitkuchen mit Schlagsahne."
+ },
+ "w0499": {
+  "en": "pasta",
+  "acceptEn": [
+   "noodles"
+  ],
+  "exampleEn": "We cooked pasta and mixed it with fresh vegetables.",
+  "exampleDe": "Wir haben Nudeln gekocht und mit frischem Gemüse gemischt."
+ },
+ "w0500": {
+  "mergeInto": "w0499"
+ },
+ "w0501": {
+  "en": "rice",
+  "exampleEn": "Serve the chicken with rice and a green salad.",
+  "exampleDe": "Servieren Sie das Hähnchen mit Reis und einem grünen Salat."
+ },
+ "w0502": {
+  "en": "potato",
+  "exampleEn": "She peeled a large potato and cut it into pieces.",
+  "exampleDe": "Sie schälte eine große Kartoffel und schnitt sie in Stücke."
+ },
+ "w0503": {
+  "en": "chips",
+  "acceptEn": [
+   "fries",
+   "French fries"
+  ],
+  "exampleEn": "Fish and chips is a popular meal in Britain.",
+  "exampleDe": "Fish and Chips ist in Großbritannien ein beliebtes Gericht."
+ },
+ "w0504": {
+  "en": "purée",
+  "acceptEn": [
+   "puree",
+   "mash"
+  ],
+  "exampleEn": "The carrots were cooked and then turned into a smooth purée.",
+  "exampleDe": "Die Karotten wurden gekocht und dann zu einem feinen Püree verarbeitet."
+ },
+ "w0505": {
+  "en": "soup",
+  "exampleEn": "She made a hot vegetable soup for dinner.",
+  "exampleDe": "Sie hat zum Abendessen eine heiße Gemüsesuppe gekocht."
+ },
+ "w0506": {
+  "en": "broth",
+  "acceptEn": [
+   "stock",
+   "bouillon"
+  ],
+  "exampleEn": "Simmer the bones for hours to make a rich broth.",
+  "exampleDe": "Lassen Sie die Knochen stundenlang köcheln, um eine kräftige Brühe herzustellen."
+ },
+ "w0507": {
+  "en": "salad",
+  "exampleEn": "We ordered a fresh salad with tomatoes and cucumber.",
+  "exampleDe": "Wir bestellten einen frischen Salat mit Tomaten und Gurke."
+ },
+ "w0508": {
+  "en": "vegetables",
+  "acceptEn": [
+   "veg"
+  ],
+  "exampleEn": "You should eat more fruit and vegetables every day.",
+  "exampleDe": "Du solltest jeden Tag mehr Obst und Gemüse essen."
+ },
+ "w0509": {
+  "mergeInto": "w0508"
+ },
+ "w0510": {
+  "en": "fruit",
+  "exampleEn": "Fresh fruit is a healthy choice for a snack.",
+  "exampleDe": "Frisches Obst ist eine gesunde Wahl für eine Zwischenmahlzeit."
+ },
+ "w0511": {
+  "en": "apple",
+  "exampleEn": "She cut the apple into four equal pieces.",
+  "exampleDe": "Sie schnitt den Apfel in vier gleiche Stücke."
+ },
+ "w0512": {
+  "en": "pear",
+  "exampleEn": "This pear is sweet, soft and full of juice.",
+  "exampleDe": "Diese Birne ist süß, weich und voller Saft."
+ },
+ "w0513": {
+  "en": "banana",
+  "exampleEn": "She sliced a ripe banana over her bowl of cereal.",
+  "exampleDe": "Sie schnitt eine reife Banane über ihre Schüssel Müsli."
+ },
+ "w0514": {
+  "en": "mandarin",
+  "acceptEn": [
+   "tangerine"
+  ],
+  "exampleEn": "Peel the mandarin and divide it into segments.",
+  "exampleDe": "Schäle die Mandarine und teile sie in Segmente."
+ },
+ "w0515": {
+  "en": "lemon",
+  "exampleEn": "Squeeze some lemon juice over the fish before serving.",
+  "exampleDe": "Drücken Sie etwas Zitronensaft über den Fisch, bevor Sie ihn servieren."
+ },
+ "w0516": {
+  "en": "lime",
+  "exampleEn": "Add a slice of lime to your cold drink.",
+  "exampleDe": "Geben Sie eine Limettenscheibe zu Ihrem kalten Getränk."
+ },
+ "w0517": {
+  "en": "grape",
+  "exampleEn": "She popped a sweet grape into her mouth.",
+  "exampleDe": "Sie steckte sich eine süße Traube in den Mund."
+ },
+ "w0518": {
+  "en": "strawberry",
+  "exampleEn": "We picked fresh strawberries in the garden this morning.",
+  "exampleDe": "Wir haben heute Morgen frische Erdbeeren im Garten gepflückt."
+ },
+ "w0519": {
+  "en": "raspberry",
+  "exampleEn": "This raspberry jam is sweet and slightly sour.",
+  "exampleDe": "Diese Himbeermarmelade ist süß und leicht säuerlich."
+ },
+ "w0520": {
+  "en": "blueberry",
+  "exampleEn": "She added a handful of blueberries to her yoghurt.",
+  "exampleDe": "Sie gab eine Handvoll Blaubeeren zu ihrem Joghurt."
+ },
+ "w0521": {
+  "en": "cherry",
+  "exampleEn": "There is a ripe cherry on top of the cake.",
+  "exampleDe": "Auf dem Kuchen liegt eine reife Kirsche."
+ },
+ "w0522": {
+  "en": "peach",
+  "exampleEn": "The peach was soft, sweet and juicy.",
+  "exampleDe": "Der Pfirsich war weich, süß und saftig."
+ },
+ "w0523": {
+  "en": "apricot",
+  "exampleEn": "Dried apricots are a sweet and healthy snack.",
+  "exampleDe": "Getrocknete Aprikosen sind ein süßer und gesunder Snack."
+ },
+ "w0524": {
+  "en": "plum",
+  "exampleEn": "She picked a ripe plum from the tree.",
+  "exampleDe": "Sie pflückte eine reife Pflaume vom Baum."
+ },
+ "w0525": {
+  "en": "kiwi",
+  "acceptEn": [
+   "kiwifruit"
+  ],
+  "exampleEn": "Cut the kiwi in half and scoop out the flesh.",
+  "exampleDe": "Schneiden Sie die Kiwi halb durch und löffeln Sie das Fruchtfleisch heraus."
+ },
+ "w0526": {
+  "en": "pineapple",
+  "exampleEn": "He cut fresh pineapple into small pieces for the fruit salad.",
+  "exampleDe": "Er schnitt frische Ananas in kleine Stücke für den Obstsalat."
+ },
+ "w0527": {
+  "en": "mango",
+  "exampleEn": "The mango is ripe and ready to eat.",
+  "exampleDe": "Die Mango ist reif und kann gegessen werden."
+ },
+ "w0528": {
+  "en": "melon",
+  "exampleEn": "A slice of cold melon is refreshing on a hot day.",
+  "exampleDe": "Eine Scheibe kalte Melone ist an einem heißen Tag erfrischend."
+ },
+ "w0529": {
+  "en": "watermelon",
+  "exampleEn": "We ate cold watermelon in the garden on Sunday afternoon.",
+  "exampleDe": "Wir aßen am Sonntagnachmittag kalte Wassermelone im Garten."
+ },
+ "w0530": {
+  "en": "avocado",
+  "exampleEn": "Mash the avocado with a little salt and lemon juice.",
+  "exampleDe": "Zerdrücken Sie die Avocado mit etwas Salz und Zitronensaft."
+ },
+ "w0531": {
+  "en": "tomato",
+  "exampleEn": "Slice the tomato and put it on the sandwich.",
+  "exampleDe": "Schneiden Sie die Tomate in Scheiben und legen Sie sie aufs Sandwich."
+ },
+ "w0532": {
+  "en": "lettuce",
+  "de": "Blattsalat",
+  "exampleEn": "Wash the lettuce carefully and dry the leaves.",
+  "exampleDe": "Waschen Sie den Blattsalat sorgfältig und trocknen Sie die Blätter."
+ },
+ "w0533": {
+  "en": "cucumber",
+  "exampleEn": "Cut the cucumber into thin slices for the salad.",
+  "exampleDe": "Schneiden Sie die Gurke in dünne Scheiben für den Salat."
+ },
+ "w0534": {
+  "en": "carrot",
+  "exampleEn": "The rabbit nibbled on a large orange carrot.",
+  "exampleDe": "Das Kaninchen knabberte an einer großen orangefarbenen Karotte."
+ },
+ "w0535": {
+  "en": "onion",
+  "exampleEn": "Chopping an onion often makes me cry.",
+  "exampleDe": "Beim Zwiebelschneiden muss ich oft weinen."
+ },
+ "w0536": {
+  "en": "garlic",
+  "exampleEn": "Add a clove of garlic to the hot oil.",
+  "exampleDe": "Geben Sie eine Knoblauchzehe in das heiße Öl."
+ },
+ "w0537": {
+  "en": "bell pepper",
+  "acceptEn": [
+   "sweet pepper",
+   "capsicum"
+  ],
+  "exampleEn": "She stuffed a red bell pepper with rice and cheese.",
+  "exampleDe": "Sie füllte einen roten Paprika mit Reis und Käse."
+ },
+ "w0538": {
+  "en": "aubergine",
+  "acceptEn": [
+   "eggplant"
+  ],
+  "exampleEn": "Slice the aubergine and grill it with olive oil.",
+  "exampleDe": "Schneiden Sie die Aubergine in Scheiben und grillen Sie sie mit Olivenöl."
+ },
+ "w0539": {
+  "en": "courgette",
+  "acceptEn": [
+   "zucchini"
+  ],
+  "exampleEn": "She grated a courgette into the vegetable soup.",
+  "exampleDe": "Sie rieb eine Zucchini in die Gemüsesuppe."
+ },
+ "w0540": {
+  "en": "pumpkin",
+  "exampleEn": "We made a hot pumpkin soup for cold autumn evenings.",
+  "exampleDe": "Wir haben eine heiße Kürbissuppe für kalte Herbstabende gemacht."
+ },
+ "w0541": {
+  "en": "spinach",
+  "exampleEn": "Wash the fresh spinach before cooking it.",
+  "exampleDe": "Waschen Sie den frischen Spinat, bevor Sie ihn kochen."
+ },
+ "w0542": {
+  "en": "chard",
+  "acceptEn": [
+   "Swiss chard"
+  ],
+  "exampleEn": "She cooked the chard with garlic and olive oil.",
+  "exampleDe": "Sie kochte den Mangold mit Knoblauch und Olivenöl."
+ },
+ "w0543": {
+  "en": "cabbage",
+  "exampleEn": "The soup is made with cabbage, potatoes and carrots.",
+  "exampleDe": "Die Suppe wird mit Kohl, Kartoffeln und Karotten zubereitet."
+ },
+ "w0544": {
+  "en": "cauliflower",
+  "exampleEn": "Cut the cauliflower into small pieces and boil them.",
+  "exampleDe": "Teilen Sie den Blumenkohl in kleine Stücke und kochen Sie ihn."
+ },
+ "w0545": {
+  "en": "broccoli",
+  "exampleEn": "Broccoli is a healthy green vegetable.",
+  "exampleDe": "Brokkoli ist ein gesundes grünes Gemüse."
+ },
+ "w0546": {
+  "en": "button mushroom",
+  "acceptEn": [
+   "mushroom",
+   "champignon"
+  ],
+  "exampleEn": "He ordered a steak with a creamy button mushroom sauce.",
+  "exampleDe": "Er bestellte ein Steak mit einer cremigen Champignonsauce."
+ },
+ "w0547": {
+  "en": "mushroom",
+  "exampleEn": "We found a large wild mushroom in the forest.",
+  "exampleDe": "Wir fanden einen großen wilden Pilz im Wald."
+ },
+ "w0548": {
+  "en": "sweetcorn",
+  "acceptEn": [
+   "corn",
+   "maize"
+  ],
+  "exampleEn": "Boil the sweetcorn for five minutes and serve it hot.",
+  "exampleDe": "Kochen Sie den Mais fünf Minuten lang und servieren Sie ihn heiß."
+ },
+ "w0549": {
+  "en": "pea",
+  "exampleEn": "The child put a single pea on her fork.",
+  "exampleDe": "Das Kind nahm eine einzelne Erbse auf ihre Gabel."
+ },
+ "w0550": {
+  "en": "bean",
+  "exampleEn": "She cooked a pot of bean soup for lunch.",
+  "exampleDe": "Sie kochte zum Mittagessen einen Topf Bohnensuppe."
+ },
+ "w0551": {
+  "en": "lentil",
+  "exampleEn": "Lentils are cheap, healthy and easy to cook.",
+  "exampleDe": "Linsen sind billig, gesund und einfach zu kochen."
+ },
+ "w0552": {
+  "en": "chickpea",
+  "acceptEn": [
+   "garbanzo bean"
+  ],
+  "exampleEn": "A handful of chickpeas makes the salad more filling.",
+  "exampleDe": "Eine Handvoll Kichererbsen macht den Salat sättigender."
+ },
+ "w0553": {
+  "en": "meat",
+  "exampleEn": "The restaurant serves fresh meat from local farms.",
+  "exampleDe": "Das Restaurant serviert frisches Fleisch von Bauernhöfen aus der Region."
+ },
+ "w0554": {
+  "en": "veal",
+  "exampleEn": "The chef cooked the veal slowly in a light sauce.",
+  "exampleDe": "Der Koch garte das Kalbfleisch langsam in einer leichten Soße."
+ },
+ "w0555": {
+  "en": "pork",
+  "exampleEn": "Roast pork with potatoes is a traditional Sunday meal.",
+  "exampleDe": "Schweinebraten mit Kartoffeln ist ein traditionelles Sonntagsessen."
+ },
+ "w0556": {
+  "en": "chicken",
+  "exampleEn": "We had chicken and rice for dinner last night.",
+  "exampleDe": "Wir hatten gestern Abend Huhn mit Reis zum Abendessen."
+ },
+ "w0557": {
+  "en": "turkey",
+  "exampleEn": "A whole turkey is traditional for Christmas dinner.",
+  "exampleDe": "Ein ganzer Truthahn ist traditionell für das Weihnachtsessen."
+ },
+ "w0558": {
+  "en": "lamb",
+  "exampleEn": "She cooked lamb with rosemary and roasted potatoes.",
+  "exampleDe": "Sie bereitete Lamm mit Rosmarin und Bratkartoffeln zu."
+ },
+ "w0559": {
+  "en": "rabbit",
+  "exampleEn": "Rabbit is a popular meat in some regions.",
+  "exampleDe": "Kaninchen ist in manchen Regionen ein beliebtes Fleisch."
+ },
+ "w0560": {
+  "en": "fish",
+  "exampleEn": "We eat fish at least twice a week.",
+  "exampleDe": "Wir essen mindestens zweimal pro Woche Fisch.",
+  "de": "Fisch (Speise)"
+ },
+ "w0561": {
+  "en": "tuna",
+  "exampleEn": "She made a quick tuna salad for lunch.",
+  "exampleDe": "Sie machte zum Mittagessen einen schnellen Thunfischsalat."
+ },
+ "w0562": {
+  "en": "cod",
+  "exampleEn": "Cod is a mild white fish from cold waters.",
+  "exampleDe": "Kabeljau ist ein milder weißer Fisch aus kalten Gewässern."
+ },
+ "w0563": {
+  "en": "seafood",
+  "exampleEn": "The restaurant offers a wide variety of fresh seafood.",
+  "exampleDe": "Das Restaurant bietet eine große Auswahl an frischen Meeresfrüchten."
+ },
+ "w0564": {
+  "en": "prawn",
+  "acceptEn": [
+   "shrimp"
+  ],
+  "exampleEn": "She ordered grilled prawns with garlic butter.",
+  "exampleDe": "Sie bestellte gegrillte Garnelen mit Knoblauchbutter."
+ },
+ "w0565": {
+  "en": "king prawn",
+  "acceptEn": [
+   "jumbo prawn",
+   "jumbo shrimp"
+  ],
+  "exampleEn": "The rice dish is topped with three king prawns.",
+  "exampleDe": "Das Reisgericht wird mit drei Riesengarnelen belegt."
+ },
+ "w0566": {
+  "en": "mussel",
+  "exampleEn": "Clean the mussels well before putting them in the pot.",
+  "exampleDe": "Reinigen Sie die Miesmuscheln gut, bevor Sie sie in den Topf geben."
+ },
+ "w0567": {
+  "en": "clam",
+  "exampleEn": "The clam soup was hot, salty and delicious.",
+  "exampleDe": "Die Venusmuschelsuppe war heiß, salzig und köstlich."
+ },
+ "w0568": {
+  "en": "octopus",
+  "exampleEn": "Grilled octopus is a popular dish in Spain.",
+  "exampleDe": "Gegrillter Oktopus ist in Spanien ein beliebtes Gericht."
+ },
+ "w0569": {
+  "en": "squid",
+  "acceptEn": [
+   "calamari",
+   "cuttlefish"
+  ],
+  "exampleEn": "They fried the squid in olive oil and garlic.",
+  "exampleDe": "Sie brieten den Tintenfisch in Olivenöl und Knoblauch."
+ },
+ "w0570": {
+  "en": "egg",
+  "exampleEn": "I usually eat a boiled egg for breakfast.",
+  "exampleDe": "Ich esse zum Frühstück normalerweise ein gekochtes Ei."
+ },
+ "w0571": {
+  "en": "omelette",
+  "acceptEn": [
+   "omelet"
+  ],
+  "exampleEn": "He made a cheese omelette for lunch.",
+  "exampleDe": "Er machte zum Mittagessen ein Käseomelett."
+ },
+ "w0572": {
+  "en": "cheese",
+  "exampleEn": "This cheese is soft and has a strong flavour.",
+  "exampleDe": "Dieser Käse ist weich und hat einen kräftigen Geschmack."
+ },
+ "w0573": {
+  "en": "milk",
+  "exampleEn": "She poured a glass of cold milk for the child.",
+  "exampleDe": "Sie goss dem Kind ein Glas kalte Milch ein."
+ },
+ "w0574": {
+  "en": "yoghurt",
+  "acceptEn": [
+   "yogurt"
+  ],
+  "exampleEn": "I eat plain yoghurt with fruit every morning.",
+  "exampleDe": "Ich esse jeden Morgen Naturjoghurt mit Obst."
+ },
+ "w0575": {
+  "en": "butter",
+  "exampleEn": "Spread a little butter on your warm toast.",
+  "exampleDe": "Streichen Sie ein wenig Butter auf Ihren warmen Toast."
+ },
+ "w0576": {
+  "en": "cream",
+  "exampleEn": "Fresh cream gives the mushroom sauce a rich taste.",
+  "exampleDe": "Frische Sahne gibt der Champignonsoße einen kräftigen Geschmack."
+ },
+ "w0577": {
+  "en": "ice cream",
+  "exampleEn": "The children wanted ice cream after their meal.",
+  "exampleDe": "Die Kinder wollten nach dem Essen ein Eis."
+ },
+ "w0578": {
+  "en": "honey",
+  "exampleEn": "A spoonful of honey in hot tea helps a sore throat.",
+  "exampleDe": "Ein Löffel Honig in heißem Tee hilft bei Halsschmerzen."
+ },
+ "w0579": {
+  "en": "jam",
+  "acceptEn": [
+   "preserve"
+  ],
+  "exampleEn": "She spread strawberry jam on a slice of bread.",
+  "exampleDe": "Sie strich Erdbeermarmelade auf eine Scheibe Brot."
+ },
+ "w0580": {
+  "en": "chocolate",
+  "exampleEn": "He gave her a box of dark chocolate.",
+  "exampleDe": "Er schenkte ihr eine Schachtel dunkle Schokolade."
+ },
+ "w0581": {
+  "en": "sweet",
+  "acceptEn": [
+   "candy"
+  ],
+  "exampleEn": "The little boy asked for another sweet from the jar.",
+  "exampleDe": "Der kleine Junge bat um ein weiteres Bonbon aus dem Glas."
+ },
+ "w0582": {
+  "en": "sweet",
+  "exampleEn": "This lemon cake is very sweet and has a strong flavour.",
+  "exampleDe": "Dieser Zitronenkuchen ist sehr süß und hat einen kräftigen Geschmack."
+ },
+ "w0583": {
+  "en": "salty",
+  "exampleEn": "The soup was far too salty for my taste.",
+  "exampleDe": "Die Suppe war für meinen Geschmack viel zu salzig."
+ },
+ "w0584": {
+  "en": "bitter",
+  "exampleEn": "The coffee is too bitter without any milk.",
+  "exampleDe": "Der Kaffee ist ohne Milch zu bitter."
+ },
+ "w0585": {
+  "en": "sour",
+  "acceptEn": [
+   "acidic",
+   "tart"
+  ],
+  "exampleEn": "The green apple tastes rather sour.",
+  "exampleDe": "Der grüne Apfel schmeckt ziemlich sauer."
+ },
+ "w0586": {
+  "en": "spicy",
+  "acceptEn": [
+   "hot"
+  ],
+  "exampleEn": "This chilli sauce is far too spicy for me.",
+  "exampleDe": "Diese Chilisauce ist mir viel zu scharf."
+ },
+ "w0587": {
+  "en": "bland",
+  "acceptEn": [
+   "tasteless"
+  ],
+  "exampleEn": "Without salt and pepper, the soup tasted bland.",
+  "exampleDe": "Ohne Salz und Pfeffer schmeckte die Suppe fad."
+ },
+ "w0588": {
+  "en": "tasty",
+  "acceptEn": [
+   "delicious",
+   "nice"
+  ],
+  "exampleEn": "This tomato soup is simple but very tasty.",
+  "exampleDe": "Diese Tomatensuppe ist einfach, aber sehr lecker."
+ },
+ "w0589": {
+  "en": "delicious",
+  "acceptEn": [
+   "tasty"
+  ],
+  "exampleEn": "The cake you baked last night is delicious.",
+  "exampleDe": "Der Kuchen, den du gestern Abend gebacken hast, ist köstlich."
+ },
+ "w0590": {
+  "en": "flavourful",
+  "acceptEn": [
+   "tasty",
+   "appetising"
+  ],
+  "exampleEn": "The stew is rich, flavourful and full of vegetables.",
+  "exampleDe": "Der Eintopf ist reichhaltig, schmackhaft und voller Gemüse."
+ },
+ "w0591": {
+  "en": "raw",
+  "exampleEn": "Do not eat raw chicken or raw eggs.",
+  "exampleDe": "Essen Sie kein rohes Hähnchen und keine rohen Eier."
+ },
+ "w0592": {
+  "en": "cooked",
+  "acceptEn": [
+   "boiled"
+  ],
+  "exampleEn": "The vegetables should be cooked but still a little crunchy.",
+  "exampleDe": "Das Gemüse sollte gekocht, aber noch etwas bissfest sein."
+ },
+ "w0593": {
+  "en": "roast",
+  "acceptEn": [
+   "roasted",
+   "fried"
+  ],
+  "exampleEn": "We had roast beef with potatoes and vegetables.",
+  "exampleDe": "Wir hatten Rinderbraten mit Kartoffeln und Gemüse."
+ },
+ "w0594": {
+  "en": "fried",
+  "acceptEn": [
+   "deep-fried"
+  ],
+  "exampleEn": "He ordered fried fish with chips and lemon.",
+  "exampleDe": "Er bestellte frittierten Fisch mit Pommes frites und Zitrone."
+ },
+ "w0595": {
+  "mergeInto": "w0592"
+ },
+ "w0596": {
+  "en": "grilled",
+  "acceptEn": [
+   "barbecued"
+  ],
+  "exampleEn": "Grilled vegetables with olive oil make a light lunch.",
+  "exampleDe": "Gegrilltes Gemüse mit Olivenöl ergibt ein leichtes Mittagessen."
+ },
+ "w0597": {
+  "en": "oven",
+  "de": "Ofen/Backofen",
+  "exampleEn": "Preheat the oven to two hundred degrees.",
+  "exampleDe": "Heizen Sie den Ofen auf zweihundert Grad vor."
+ },
+ "w0598": {
+  "en": "kitchen",
+  "exampleEn": "The kitchen is small but bright and clean.",
+  "exampleDe": "Die Küche ist klein, aber hell und sauber."
+ },
+ "w0599": {
+  "en": "cook",
+  "exampleEn": "My father likes to cook for the whole family.",
+  "exampleDe": "Mein Vater kocht gern für die ganze Familie."
+ },
+ "w0600": {
+  "en": "eat",
+  "exampleEn": "We usually eat dinner at seven o'clock.",
+  "exampleDe": "Wir essen normalerweise um sieben Uhr zu Abend."
+ },
+ "w0601": {
+  "en": "drink",
+  "exampleEn": "You should drink plenty of water on hot days.",
+  "exampleDe": "An heißen Tagen sollte man viel Wasser trinken."
+ },
+ "w0602": {
+  "en": "try",
+  "acceptEn": [
+   "taste",
+   "sample"
+  ],
+  "exampleEn": "Would you like to try the homemade apple cake?",
+  "exampleDe": "Möchtest du den hausgemachten Apfelkuchen probieren?"
+ },
+ "w0603": {
+  "en": "serve",
+  "exampleEn": "The waiter will serve your drinks in a moment.",
+  "exampleDe": "Der Kellner serviert Ihnen Ihre Getränke gleich."
+ },
+ "w0604": {
+  "en": "order",
+  "exampleEn": "We would like to order two coffees and a cake.",
+  "exampleDe": "Wir möchten gern zwei Tassen Kaffee und ein Stück Kuchen bestellen."
+ },
+ "w0605": {
+  "en": "pay",
+  "exampleEn": "Can I pay by card in this restaurant?",
+  "exampleDe": "Kann ich in diesem Restaurant mit Karte bezahlen?"
+ },
+ "w0606": {
+  "en": "invite",
+  "acceptEn": [
+   "ask round"
+  ],
+  "exampleEn": "They invited us to a barbecue on Saturday.",
+  "exampleDe": "Sie haben uns für Samstag zu einem Grillabend eingeladen."
+ },
+ "w0607": {
+  "en": "fast",
+  "exampleEn": "Some people fast for a day to feel healthier.",
+  "exampleDe": "Manche Menschen fasten einen Tag lang, um sich gesünder zu fühlen."
+ },
+ "w0608": {
+  "en": "water",
+  "exampleEn": "Please bring me a glass of still water.",
+  "exampleDe": "Bitte bringen Sie mir ein Glas stilles Wasser."
+ },
+ "w0609": {
+  "en": "mineral water",
+  "exampleEn": "The restaurant only serves mineral water from local springs.",
+  "exampleDe": "Das Restaurant serviert nur Mineralwasser aus lokalen Quellen."
+ },
+ "w0610": {
+  "en": "sparkling water",
+  "acceptEn": [
+   "fizzy water",
+   "carbonated water"
+  ],
+  "exampleEn": "She prefers sparkling water with a slice of lemon.",
+  "exampleDe": "Sie bevorzugt Sprudelwasser mit einer Scheibe Zitrone."
+ },
+ "w0611": {
+  "en": "juice",
+  "exampleEn": "I ordered a glass of fresh orange juice.",
+  "exampleDe": "Ich bestellte ein Glas frischen Orangensaft."
+ },
+ "w0612": {
+  "mergeInto": "w0611"
+ },
+ "w0613": {
+  "en": "soft drink",
+  "acceptEn": [
+   "fizzy drink",
+   "soda"
+  ],
+  "exampleEn": "The children were allowed one soft drink with lunch.",
+  "exampleDe": "Die Kinder durften zum Mittagessen ein Erfrischungsgetränk trinken."
+ },
+ "w0614": {
+  "en": "cola",
+  "exampleEn": "He drank a cold cola with his pizza.",
+  "exampleDe": "Er trank eine kalte Cola zu seiner Pizza."
+ },
+ "w0615": {
+  "en": "lemonade",
+  "exampleEn": "They sold homemade lemonade at the summer market.",
+  "exampleDe": "Auf dem Sommermarkt verkauften sie selbst gemachte Limonade."
+ },
+ "w0616": {
+  "en": "tea",
+  "exampleEn": "Would you like a cup of tea with milk?",
+  "exampleDe": "Möchten Sie eine Tasse Tee mit Milch?"
+ },
+ "w0617": {
+  "en": "coffee",
+  "exampleEn": "I need a strong coffee before work.",
+  "exampleDe": "Ich brauche vor der Arbeit einen starken Kaffee."
+ },
+ "w0618": {
+  "en": "white coffee",
+  "acceptEn": [
+   "latte",
+   "coffee with milk",
+   "café au lait"
+  ],
+  "exampleEn": "She ordered a white coffee and a croissant.",
+  "exampleDe": "Sie bestellte einen Milchkaffee und ein Croissant."
+ },
+ "w0619": {
+  "en": "cortado",
+  "acceptEn": [
+   "espresso with milk"
+  ],
+  "exampleEn": "He drank a small cortado at the bar.",
+  "exampleDe": "Er trank an der Bar einen kleinen Espresso mit Milch."
+ },
+ "w0620": {
+  "en": "cappuccino",
+  "exampleEn": "We sat outside and drank cappuccino in the sun.",
+  "exampleDe": "Wir saßen draußen und tranken Cappuccino in der Sonne."
+ },
+ "w0621": {
+  "en": "hot chocolate",
+  "acceptEn": [
+   "hot cocoa"
+  ],
+  "exampleEn": "The children warmed their hands around mugs of hot chocolate.",
+  "exampleDe": "Die Kinder wärmten ihre Hände um Tassen mit heißer Schokolade."
+ },
+ "w0622": {
+  "en": "milkshake",
+  "acceptEn": [
+   "shake"
+  ],
+  "exampleEn": "She ordered a strawberry milkshake with extra cream.",
+  "exampleDe": "Sie bestellte einen Erdbeermilchshake mit extra Sahne."
+ },
+ "w0623": {
+  "en": "beer",
+  "exampleEn": "He bought a cold beer at the bar.",
+  "exampleDe": "Er kaufte an der Bar ein kaltes Bier."
+ },
+ "w0624": {
+  "en": "wine",
+  "exampleEn": "A glass of red wine goes well with steak.",
+  "exampleDe": "Ein Glas Rotwein passt gut zu Steak."
+ },
+ "w0625": {
+  "en": "red wine",
+  "exampleEn": "They shared a bottle of red wine with dinner.",
+  "exampleDe": "Sie teilten sich zum Abendessen eine Flasche Rotwein."
+ },
+ "w0626": {
+  "en": "white wine",
+  "exampleEn": "This white wine is dry and very refreshing.",
+  "exampleDe": "Dieser Weißwein ist trocken und sehr erfrischend."
+ },
+ "w0627": {
+  "en": "sparkling wine",
+  "acceptEn": [
+   "fizz"
+  ],
+  "exampleEn": "They opened a bottle of sparkling wine to celebrate.",
+  "exampleDe": "Sie öffneten zur Feier eine Flasche Sekt."
+ },
+ "w0628": {
+  "en": "champagne",
+  "exampleEn": "He bought champagne for their anniversary dinner.",
+  "exampleDe": "Er kaufte Champagner für ihr Jubiläumsessen."
+ },
+ "w0629": {
+  "en": "cider",
+  "acceptEn": [
+   "hard cider"
+  ],
+  "exampleEn": "We drank cold cider in the garden after lunch.",
+  "exampleDe": "Nach dem Mittagessen tranken wir im Garten kalten Apfelwein."
+ },
+ "w0630": {
+  "en": "liqueur",
+  "exampleEn": "She poured a small glass of orange liqueur.",
+  "exampleDe": "Sie goss ein kleines Glas Orangenlikör ein."
+ },
+ "w0631": {
+  "en": "whisky",
+  "acceptEn": [
+   "whiskey"
+  ],
+  "exampleEn": "He drinks his whisky with a little water.",
+  "exampleDe": "Er trinkt seinen Whisky mit ein wenig Wasser."
+ },
+ "w0632": {
+  "en": "gin",
+  "exampleEn": "They mixed gin with tonic and ice.",
+  "exampleDe": "Sie mischten Gin mit Tonic und Eis."
+ },
+ "w0633": {
+  "en": "rum",
+  "exampleEn": "The cake is made with dark rum and raisins.",
+  "exampleDe": "Der Kuchen wird mit dunklem Rum und Rosinen gemacht."
+ },
+ "w0634": {
+  "en": "vodka",
+  "exampleEn": "She ordered a vodka with orange juice.",
+  "exampleDe": "Sie bestellte einen Wodka mit Orangensaft."
+ },
+ "w0635": {
+  "en": "cocktail",
+  "exampleEn": "The bar serves a different cocktail every evening.",
+  "exampleDe": "Die Bar serviert jeden Abend einen anderen Cocktail."
+ },
+ "w0636": {
+  "en": "sangria",
+  "exampleEn": "We shared a jug of sangria on the terrace.",
+  "exampleDe": "Wir teilten uns auf der Terrasse einen Krug Sangria."
+ },
+ "w0637": {
+  "en": "herbal tea",
+  "acceptEn": [
+   "herb tea",
+   "infusion"
+  ],
+  "exampleEn": "She drinks herbal tea before going to bed.",
+  "exampleDe": "Sie trinkt Kräutertee, bevor sie zu Bett geht."
+ },
+ "w0638": {
+  "en": "camomile tea",
+  "acceptEn": [
+   "chamomile tea",
+   "camomile"
+  ],
+  "exampleEn": "A cup of camomile tea helps me relax.",
+  "exampleDe": "Eine Tasse Kamillentee hilft mir zu entspannen."
+ },
+ "w0639": {
+  "en": "linden tea",
+  "acceptEn": [
+   "lime blossom tea",
+   "linden flower tea"
+  ],
+  "exampleEn": "Grandma always made linden tea when I had a cold.",
+  "exampleDe": "Oma machte immer Lindenblütentee, wenn ich erkältet war."
+ },
+ "w0640": {
+  "en": "drink",
+  "acceptEn": [
+   "beverage"
+  ],
+  "exampleEn": "The waitress brought our drinks to the table.",
+  "exampleDe": "Die Kellnerin brachte unsere Getränke an den Tisch."
+ },
+ "w0641": {
+  "en": "bottle",
+  "exampleEn": "Please fill this bottle with cold water.",
+  "exampleDe": "Bitte füllen Sie diese Flasche mit kaltem Wasser."
+ },
+ "w0642": {
+  "en": "glass",
+  "exampleEn": "He poured milk into a tall glass.",
+  "exampleDe": "Er goss Milch in ein hohes Glas."
+ },
+ "w0643": {
+  "en": "wine glass",
+  "exampleEn": "She put the wine glass carefully on the table.",
+  "exampleDe": "Sie stellte das Weinglas vorsichtig auf den Tisch."
+ },
+ "w0644": {
+  "en": "cup",
+  "exampleEn": "She drank her tea from a small cup.",
+  "exampleDe": "Sie trank ihren Tee aus einer kleinen Tasse."
+ },
+ "w0645": {
+  "en": "jug",
+  "acceptEn": [
+   "pitcher"
+  ],
+  "exampleEn": "He filled the jug with water from the tap.",
+  "exampleDe": "Er füllte den Krug mit Wasser aus dem Hahn."
+ },
+ "w0646": {
+  "en": "can",
+  "acceptEn": [
+   "tin"
+  ],
+  "exampleEn": "He opened a can of lemonade and drank it.",
+  "exampleDe": "Er öffnete eine Dose Limonade und trank sie aus."
+ },
+ "w0647": {
+  "en": "straw",
+  "acceptEn": [
+   "drinking straw"
+  ],
+  "exampleEn": "She drank her juice through a paper straw.",
+  "exampleDe": "Sie trank ihren Saft durch einen Strohhalm aus Papier."
+ },
+ "w0648": {
+  "en": "ice",
+  "de": "Eis (gefrorenes Wasser)",
+  "exampleEn": "Could I have some ice in my water, please?",
+  "exampleDe": "Könnte ich bitte etwas Eis in mein Wasser bekommen?"
+ },
+ "w0649": {
+  "en": "house",
+  "exampleEn": "Their house has a large garden and a garage.",
+  "exampleDe": "Ihr Haus hat einen großen Garten und eine Garage."
+ },
+ "w0650": {
+  "en": "home",
+  "exampleEn": "She feels most relaxed at home with her family.",
+  "exampleDe": "Zu Hause bei ihrer Familie fühlt sie sich am wohlsten."
+ },
+ "w0651": {
+  "en": "flat",
+  "acceptEn": [
+   "apartment"
+  ],
+  "exampleEn": "They live in a small flat near the station.",
+  "exampleDe": "Sie wohnen in einer kleinen Wohnung in der Nähe des Bahnhofs."
+ },
+ "w0652": {
+  "mergeInto": "w0651"
+ },
+ "w0653": {
+  "en": "apartment",
+  "acceptEn": [
+   "flat"
+  ],
+  "exampleEn": "They rented a bright apartment on the top floor.",
+  "exampleDe": "Sie mieteten eine helle Wohnung im obersten Stock."
+ },
+ "w0654": {
+  "en": "room",
+  "exampleEn": "My room is small, but the window faces the park.",
+  "exampleDe": "Mein Zimmer ist klein, aber das Fenster geht zum Park."
+ },
+ "w0655": {
+  "en": "bedroom",
+  "exampleEn": "The bedroom is quiet and gets the morning sun.",
+  "exampleDe": "Das Schlafzimmer ist ruhig und bekommt die Morgensonne."
+ },
+ "w0656": {
+  "en": "hall",
+  "acceptEn": [
+   "auditorium"
+  ],
+  "exampleEn": "The meeting will take place in the main hall.",
+  "exampleDe": "Die Besprechung findet im großen Saal statt."
+ },
+ "w0657": {
+  "en": "living room",
+  "acceptEn": [
+   "sitting room",
+   "lounge"
+  ],
+  "exampleEn": "We watched a film together in the living room.",
+  "exampleDe": "Wir sahen uns gemeinsam im Wohnzimmer einen Film an."
+ },
+ "w0658": {
+  "en": "dining room",
+  "exampleEn": "The dining room is next to the kitchen.",
+  "exampleDe": "Das Esszimmer liegt neben der Küche."
+ },
+ "w0659": {
+  "en": "bathroom",
+  "exampleEn": "She cleaned the bathroom and changed the towels.",
+  "exampleDe": "Sie putzte das Bad und wechselte die Handtücher."
+ },
+ "w0660": {
+  "en": "toilet",
+  "de": "WC/Toilette",
+  "acceptEn": [
+   "loo",
+   "restroom",
+   "bathroom"
+  ],
+  "exampleEn": "Excuse me, where is the toilet, please?",
+  "exampleDe": "Entschuldigung, wo ist bitte das WC?"
+ },
+ "w0661": {
+  "en": "hallway",
+  "acceptEn": [
+   "corridor",
+   "hall"
+  ],
+  "exampleEn": "He left his shoes in the hallway by the door.",
+  "exampleDe": "Er ließ seine Schuhe im Flur neben der Tür stehen."
+ },
+ "w0662": {
+  "en": "entrance",
+  "acceptEn": [
+   "entry"
+  ],
+  "exampleEn": "We waited for our guests at the main entrance.",
+  "exampleDe": "Wir warteten am Haupteingang auf unsere Gäste."
+ },
+ "w0663": {
+  "en": "reception room",
+  "exampleEn": "The visitors were asked to wait in the reception room.",
+  "exampleDe": "Die Besucher wurden gebeten, im Empfangsraum zu warten."
+ },
+ "w0664": {
+  "en": "stairs",
+  "acceptEn": [
+   "staircase",
+   "stairway"
+  ],
+  "exampleEn": "She ran down the stairs to answer the door.",
+  "exampleDe": "Sie rannte die Treppe hinunter, um die Tür zu öffnen."
+ },
+ "w0665": {
+  "en": "lift",
+  "acceptEn": [
+   "elevator"
+  ],
+  "exampleEn": "The lift is out of order again today.",
+  "exampleDe": "Der Aufzug ist heute wieder außer Betrieb."
+ },
+ "w0666": {
+  "en": "terrace",
+  "acceptEn": [
+   "patio"
+  ],
+  "exampleEn": "We had breakfast on the terrace overlooking the sea.",
+  "exampleDe": "Wir frühstückten auf der Terrasse mit Blick auf das Meer."
+ },
+ "w0667": {
+  "en": "balcony",
+  "exampleEn": "There are flowers on our small balcony.",
+  "exampleDe": "Auf unserem kleinen Balkon stehen Blumen."
+ },
+ "w0668": {
+  "en": "garden",
+  "exampleEn": "The children are playing football in the garden.",
+  "exampleDe": "Die Kinder spielen im Garten Fußball."
+ },
+ "w0669": {
+  "en": "courtyard",
+  "acceptEn": [
+   "yard"
+  ],
+  "exampleEn": "The old house has a quiet courtyard at the back.",
+  "exampleDe": "Das alte Haus hat einen ruhigen Hof auf der Rückseite."
+ },
+ "w0670": {
+  "en": "garage",
+  "exampleEn": "The car is parked in the garage.",
+  "exampleDe": "Das Auto steht in der Garage."
+ },
+ "w0671": {
+  "en": "basement",
+  "acceptEn": [
+   "cellar"
+  ],
+  "exampleEn": "They keep old boxes and tools in the basement.",
+  "exampleDe": "Sie bewahren alte Kisten und Werkzeuge im Keller auf."
+ },
+ "w0672": {
+  "en": "attic",
+  "acceptEn": [
+   "loft"
+  ],
+  "exampleEn": "We found some old photos in the attic.",
+  "exampleDe": "Wir fanden im Dachgeschoss einige alte Fotos."
+ },
+ "w0673": {
+  "en": "roof",
+  "exampleEn": "The roof of the house needs new tiles.",
+  "exampleDe": "Das Dach des Hauses braucht neue Ziegel."
+ },
+ "w0674": {
+  "en": "ceiling",
+  "exampleEn": "There is a small crack in the ceiling above the lamp.",
+  "exampleDe": "Über der Lampe ist ein kleiner Riss in der Decke."
+ },
+ "w0675": {
+  "en": "wall",
+  "exampleEn": "She hung a large picture on the wall.",
+  "exampleDe": "Sie hängte ein großes Bild an die Wand."
+ },
+ "w0676": {
+  "en": "floor",
+  "exampleEn": "Please put your wet shoes on the floor.",
+  "exampleDe": "Bitte stellen Sie Ihre nassen Schuhe auf den Boden."
+ },
+ "w0677": {
+  "en": "door",
+  "exampleEn": "Someone is knocking at the front door.",
+  "exampleDe": "Jemand klopft an der Haustür."
+ },
+ "w0678": {
+  "en": "window",
+  "exampleEn": "Open the window and let some fresh air in.",
+  "exampleDe": "Öffnen Sie das Fenster und lassen Sie etwas frische Luft herein."
+ },
+ "w0679": {
+  "en": "glass",
+  "de": "Glas (Material)",
+  "exampleEn": "The table is made of strong glass and steel.",
+  "exampleDe": "Der Tisch besteht aus stabilem Glas und Stahl."
+ },
+ "w0680": {
+  "en": "roller shutter",
+  "acceptEn": [
+   "shutter"
+  ],
+  "exampleEn": "He pulled down the roller shutter to keep the room dark.",
+  "exampleDe": "Er ließ den Rollladen herunter, um den Raum dunkel zu halten."
+ },
+ "w0681": {
+  "en": "curtain",
+  "exampleEn": "She opened the curtain and looked out at the rain.",
+  "exampleDe": "Sie öffnete den Vorhang und sah hinaus in den Regen."
+ },
+ "w0682": {
+  "en": "carpet",
+  "acceptEn": [
+   "rug"
+  ],
+  "exampleEn": "The cat is sleeping on the soft carpet in the hall.",
+  "exampleDe": "Die Katze schläft auf dem weichen Teppich im Flur."
+ },
+ "w0683": {
+  "en": "furniture",
+  "exampleEn": "They bought new furniture for their first flat.",
+  "exampleDe": "Sie kauften neue Möbel für ihre erste Wohnung."
+ },
+ "w0684": {
+  "en": "table",
+  "exampleEn": "We sat around the table and talked for hours.",
+  "exampleDe": "Wir saßen um den Tisch und redeten stundenlang."
+ },
+ "w0685": {
+  "en": "chair",
+  "exampleEn": "Please take a chair and sit down.",
+  "exampleDe": "Bitte nehmen Sie sich einen Stuhl und setzen Sie sich."
+ },
+ "w0686": {
+  "en": "sofa",
+  "acceptEn": [
+   "couch"
+  ],
+  "exampleEn": "The cat loves sleeping on the soft sofa.",
+  "exampleDe": "Die Katze schläft gern auf dem weichen Sofa."
+ },
+ "w0687": {
+  "en": "armchair",
+  "acceptEn": [
+   "easy chair"
+  ],
+  "exampleEn": "Grandpa fell asleep in his favourite armchair.",
+  "exampleDe": "Opa schlief in seinem Lieblingssessel ein."
+ },
+ "w0688": {
+  "en": "bed",
+  "exampleEn": "She made her bed before leaving for school.",
+  "exampleDe": "Sie machte ihr Bett, bevor sie zur Schule ging."
+ },
+ "w0689": {
+  "en": "wardrobe",
+  "acceptEn": [
+   "cupboard",
+   "closet"
+  ],
+  "exampleEn": "He hung his new jacket in the wardrobe.",
+  "exampleDe": "Er hängte seine neue Jacke in den Schrank."
+ },
+ "w0690": {
+  "en": "shelf",
+  "acceptEn": [
+   "bookshelf",
+   "shelving unit"
+  ],
+  "exampleEn": "The books are arranged neatly on the shelf.",
+  "exampleDe": "Die Bücher sind ordentlich im Regal angeordnet."
+ },
+ "w0691": {
+  "en": "desk",
+  "exampleEn": "He keeps his laptop and notebooks on the desk.",
+  "exampleDe": "Er bewahrt seinen Laptop und seine Notizbücher auf dem Schreibtisch auf."
+ },
+ "w0692": {
+  "en": "chest of drawers",
+  "acceptEn": [
+   "dresser"
+  ],
+  "exampleEn": "She keeps her socks and shirts in the chest of drawers.",
+  "exampleDe": "Sie bewahrt ihre Socken und Hemden in der Kommode auf."
+ },
+ "w0693": {
+  "en": "mirror",
+  "exampleEn": "She looked at herself in the bathroom mirror.",
+  "exampleDe": "Sie betrachtete sich im Badezimmerspiegel."
+ },
+ "w0694": {
+  "en": "lamp",
+  "exampleEn": "He switched on the lamp beside his bed.",
+  "exampleDe": "Er schaltete die Lampe neben seinem Bett ein."
+ },
+ "w0695": {
+  "en": "light",
+  "exampleEn": "Please turn off the light when you leave the room.",
+  "exampleDe": "Bitte mach das Licht aus, wenn du den Raum verlässt."
+ },
+ "w0696": {
+  "en": "light bulb",
+  "acceptEn": [
+   "bulb"
+  ],
+  "exampleEn": "The light bulb in the kitchen has stopped working.",
+  "exampleDe": "Die Glühbirne in der Küche funktioniert nicht mehr."
+ },
+ "w0697": {
+  "en": "socket",
+  "acceptEn": [
+   "power outlet",
+   "wall socket"
+  ],
+  "exampleEn": "She plugged the charger into the socket by the bed.",
+  "exampleDe": "Sie steckte das Ladegerät in die Steckdose neben dem Bett."
+ },
+ "w0698": {
+  "en": "switch",
+  "exampleEn": "Press the switch to turn on the kitchen light.",
+  "exampleDe": "Drücken Sie den Schalter, um das Küchenlicht einzuschalten."
+ },
+ "w0699": {
+  "en": "cable",
+  "acceptEn": [
+   "wire",
+   "cord"
+  ],
+  "exampleEn": "The cable behind the desk is too short.",
+  "exampleDe": "Das Kabel hinter dem Schreibtisch ist zu kurz."
+ },
+ "w0700": {
+  "en": "aerial",
+  "acceptEn": [
+   "antenna"
+  ],
+  "exampleEn": "The aerial on the roof broke during the storm.",
+  "exampleDe": "Die Antenne auf dem Dach ging während des Sturms kaputt."
+ },
+ "w0701": {
+  "en": "radio",
+  "exampleEn": "She listens to the radio while cooking dinner.",
+  "exampleDe": "Sie hört Radio, während sie das Abendessen kocht."
+ },
+ "w0702": {
+  "en": "television",
+  "acceptEn": [
+   "TV",
+   "television set"
+  ],
+  "exampleEn": "We bought a new television for the living room.",
+  "exampleDe": "Wir haben einen neuen Fernseher für das Wohnzimmer gekauft."
+ },
+ "w0703": {
+  "en": "computer",
+  "exampleEn": "He spends hours working on his computer.",
+  "exampleDe": "Er verbringt Stunden damit, am Computer zu arbeiten."
+ },
+ "w0704": {
+  "en": "printer",
+  "exampleEn": "The printer is out of paper again.",
+  "exampleDe": "Der Drucker hat wieder kein Papier mehr."
+ },
+ "w0705": {
+  "en": "telephone",
+  "acceptEn": [
+   "phone"
+  ],
+  "exampleEn": "The telephone rang while she was cooking.",
+  "exampleDe": "Das Telefon klingelte, während sie kochte."
+ },
+ "w0706": {
+  "en": "mobile phone",
+  "acceptEn": [
+   "mobile",
+   "cell phone"
+  ],
+  "exampleEn": "My mobile phone battery is almost empty.",
+  "exampleDe": "Der Akku meines Handys ist fast leer."
+ },
+ "w0707": {
+  "en": "battery",
+  "exampleEn": "The battery in this torch needs replacing.",
+  "exampleDe": "Die Batterie in dieser Taschenlampe muss ausgewechselt werden."
+ },
+ "w0708": {
+  "en": "key",
+  "exampleEn": "I cannot find my front door key anywhere.",
+  "exampleDe": "Ich finde meinen Haustürschlüssel nirgends."
+ },
+ "w0709": {
+  "en": "lock",
+  "exampleEn": "The lock on the back door is broken.",
+  "exampleDe": "Das Schloss an der Hintertür ist kaputt."
+ },
+ "w0710": {
+  "en": "doorbell",
+  "acceptEn": [
+   "bell"
+  ],
+  "exampleEn": "The doorbell rang while we were having dinner.",
+  "exampleDe": "Die Klingel läutete, während wir zu Abend aßen."
+ },
+ "w0711": {
+  "en": "rubbish",
+  "acceptEn": [
+   "garbage",
+   "trash"
+  ],
+  "exampleEn": "Please put the rubbish in the bin outside.",
+  "exampleDe": "Bitte werfen Sie den Müll in die Tonne draußen."
+ },
+ "w0712": {
+  "en": "bucket",
+  "acceptEn": [
+   "pail"
+  ],
+  "exampleEn": "She filled the bucket with warm water and soap.",
+  "exampleDe": "Sie füllte den Eimer mit warmem Wasser und Seife."
+ },
+ "w0713": {
+  "en": "broom",
+  "exampleEn": "He used the broom to clean the kitchen floor.",
+  "exampleDe": "Er benutzte den Besen, um den Küchenboden zu kehren."
+ },
+ "w0714": {
+  "en": "vacuum cleaner",
+  "acceptEn": [
+   "vacuum",
+   "hoover"
+  ],
+  "exampleEn": "The vacuum cleaner is too heavy for the stairs.",
+  "exampleDe": "Der Staubsauger ist für die Treppe zu schwer."
+ },
+ "w0715": {
+  "en": "iron",
+  "exampleEn": "The iron is still hot, so be careful.",
+  "exampleDe": "Das Bügeleisen ist noch heiß, sei also vorsichtig."
+ },
+ "w0716": {
+  "en": "washing machine",
+  "exampleEn": "Our washing machine is broken, so we go to the launderette.",
+  "exampleDe": "Unsere Waschmaschine ist kaputt, also gehen wir in den Waschsalon."
+ },
+ "w0717": {
+  "en": "tumble dryer",
+  "acceptEn": [
+   "dryer",
+   "clothes dryer"
+  ],
+  "exampleEn": "Put the wet towels in the tumble dryer.",
+  "exampleDe": "Stecken Sie die nassen Handtücher in den Trockner."
+ },
+ "w0718": {
+  "en": "fridge",
+  "acceptEn": [
+   "refrigerator"
+  ],
+  "exampleEn": "There is some cold milk in the fridge.",
+  "exampleDe": "Im Kühlschrank steht etwas kalte Milch."
+ },
+ "w0719": {
+  "en": "freezer",
+  "exampleEn": "We keep frozen vegetables in the freezer.",
+  "exampleDe": "Wir bewahren gefrorenes Gemüse im Gefrierschrank auf."
+ },
+ "w0720": {
+  "mergeInto": "w0597"
+ },
+ "w0721": {
+  "en": "microwave",
+  "exampleEn": "Heat the soup in the microwave for two minutes.",
+  "exampleDe": "Erhitzen Sie die Suppe zwei Minuten lang in der Mikrowelle."
+ },
+ "w0722": {
+  "en": "ceramic hob",
+  "acceptEn": [
+   "glass-ceramic hob",
+   "cooktop"
+  ],
+  "exampleEn": "She wiped the ceramic hob after cooking.",
+  "exampleDe": "Sie wischte den Glaskeramikherd nach dem Kochen ab."
+ },
+ "w0723": {
+  "en": "sink",
+  "acceptEn": [
+   "kitchen sink"
+  ],
+  "exampleEn": "The dirty plates are piled up in the sink.",
+  "exampleDe": "Die schmutzigen Teller stapeln sich in der Spüle."
+ },
+ "w0724": {
+  "en": "tap",
+  "acceptEn": [
+   "faucet"
+  ],
+  "exampleEn": "The tap in the bathroom is dripping again.",
+  "exampleDe": "Der Wasserhahn im Badezimmer tropft schon wieder."
+ },
+ "w0725": {
+  "en": "bathtub",
+  "acceptEn": [
+   "bath",
+   "tub"
+  ],
+  "exampleEn": "She filled the bathtub with warm water.",
+  "exampleDe": "Sie füllte die Badewanne mit warmem Wasser."
+ },
+ "w0726": {
+  "en": "shower",
+  "exampleEn": "I always take a quick shower in the morning.",
+  "exampleDe": "Ich nehme morgens immer eine schnelle Dusche."
+ },
+ "w0727": {
+  "en": "washbasin",
+  "acceptEn": [
+   "sink",
+   "handbasin"
+  ],
+  "exampleEn": "He washed his hands in the small washbasin.",
+  "exampleDe": "Er wusch sich die Hände im kleinen Waschbecken."
+ },
+ "w0728": {
+  "mergeInto": "w0660"
+ },
+ "w0729": {
+  "en": "toilet paper",
+  "acceptEn": [
+   "toilet roll",
+   "loo roll"
+  ],
+  "exampleEn": "We are out of toilet paper again.",
+  "exampleDe": "Wir haben schon wieder kein Toilettenpapier."
+ },
+ "w0730": {
+  "en": "towel",
+  "exampleEn": "She dried her hands on a clean towel.",
+  "exampleDe": "Sie trocknete sich die Hände an einem sauberen Handtuch ab."
+ },
+ "w0731": {
+  "en": "soap",
+  "exampleEn": "Wash your hands with soap and warm water.",
+  "exampleDe": "Waschen Sie sich die Hände mit Seife und warmem Wasser."
+ },
+ "w0732": {
+  "en": "shampoo",
+  "exampleEn": "This shampoo is gentle enough for children.",
+  "exampleDe": "Dieses Shampoo ist sanft genug für Kinder."
+ },
+ "w0733": {
+  "en": "brush",
+  "exampleEn": "Use a brush to clean the mud off your boots.",
+  "exampleDe": "Benutzen Sie eine Bürste, um den Schlamm von Ihren Stiefeln zu entfernen."
+ },
+ "w0734": {
+  "en": "toothpaste",
+  "exampleEn": "We need to buy new toothpaste and toothbrushes.",
+  "exampleDe": "Wir müssen neue Zahnpasta und Zahnbürsten kaufen."
+ },
+ "w0735": {
+  "en": "comb",
+  "exampleEn": "He used a comb to tidy his hair.",
+  "exampleDe": "Er benutzte einen Kamm, um sein Haar zu ordnen."
+ },
+ "w0736": {
+  "en": "hairdryer",
+  "acceptEn": [
+   "hair dryer"
+  ],
+  "exampleEn": "The hairdryer in the hotel bathroom is broken.",
+  "exampleDe": "Der Föhn im Hotelbadezimmer ist kaputt."
+ },
+ "w0737": {
+  "en": "toothbrush",
+  "exampleEn": "I bought a new toothbrush at the supermarket.",
+  "exampleDe": "Ich habe im Supermarkt eine neue Zahnbürste gekauft."
+ },
+ "w0738": {
+  "en": "sponge",
+  "exampleEn": "Wipe the table with a clean sponge.",
+  "exampleDe": "Wischen Sie den Tisch mit einem sauberen Schwamm ab."
+ },
+ "w0739": {
+  "en": "detergent",
+  "acceptEn": [
+   "washing powder",
+   "laundry detergent"
+  ],
+  "exampleEn": "Use a little detergent in the washing machine.",
+  "exampleDe": "Geben Sie etwas Waschmittel in die Waschmaschine."
+ },
+ "w0740": {
+  "en": "clean",
+  "exampleEn": "I need to clean the kitchen this afternoon.",
+  "exampleDe": "Ich muss heute Nachmittag die Küche putzen."
+ },
+ "w0741": {
+  "en": "tidy up",
+  "acceptEn": [
+   "tidy",
+   "clear up"
+  ],
+  "exampleEn": "Please tidy up your room before dinner.",
+  "exampleDe": "Bitte räum dein Zimmer vor dem Abendessen auf."
+ },
+ "w0742": {
+  "en": "decorate",
+  "exampleEn": "They decorated the flat with fresh flowers and candles.",
+  "exampleDe": "Sie dekorierten die Wohnung mit frischen Blumen und Kerzen."
+ },
+ "w0743": {
+  "en": "furnish",
+  "exampleEn": "It costs a lot to furnish a whole flat.",
+  "exampleDe": "Es kostet viel, eine ganze Wohnung zu möblieren."
+ },
+ "w0744": {
+  "en": "rent",
+  "exampleEn": "They decided to rent a small house near the park.",
+  "exampleDe": "Sie beschlossen, ein kleines Haus in Parknähe zu mieten."
+ },
+ "w0745": {
+  "en": "move house",
+  "acceptEn": [
+   "move",
+   "relocate"
+  ],
+  "exampleEn": "We are going to move house at the end of May.",
+  "exampleDe": "Wir werden Ende Mai umziehen."
+ },
+ "w0746": {
+  "en": "live",
+  "exampleEn": "They live in a quiet village in the mountains.",
+  "exampleDe": "Sie leben in einem ruhigen Dorf in den Bergen."
+ },
+ "w0747": {
+  "en": "inhabit",
+  "acceptEn": [
+   "occupy",
+   "live in"
+  ],
+  "exampleEn": "Only a few families inhabit the small island.",
+  "exampleDe": "Nur wenige Familien bewohnen die kleine Insel."
+ },
+ "w0748": {
+  "en": "enter",
+  "acceptEn": [
+   "go in",
+   "come in"
+  ],
+  "exampleEn": "Please knock before you enter the office.",
+  "exampleDe": "Bitte klopfen Sie, bevor Sie das Büro betreten."
+ },
+ "w0749": {
+  "en": "go out",
+  "acceptEn": [
+   "leave",
+   "exit"
+  ],
+  "exampleEn": "She opened the door and went out into the garden.",
+  "exampleDe": "Sie öffnete die Tür und ging hinaus in den Garten."
+ },
+ "w0750": {
+  "en": "go up",
+  "acceptEn": [
+   "climb",
+   "go upstairs"
+  ],
+  "exampleEn": "We went up the stairs to the top floor.",
+  "exampleDe": "Wir gingen die Treppe hinauf bis in den obersten Stock."
+ },
+ "w0751": {
+  "en": "go down",
+  "acceptEn": [
+   "descend",
+   "go downstairs"
+  ],
+  "exampleEn": "He went down the stairs to open the door.",
+  "exampleDe": "Er ging die Treppe hinunter, um die Tür zu öffnen."
+ },
+ "w0752": {
+  "en": "open",
+  "exampleEn": "Could you open the window for a moment?",
+  "exampleDe": "Könntest du das Fenster für einen Moment öffnen?"
+ },
+ "w0753": {
+  "en": "close",
+  "acceptEn": [
+   "shut"
+  ],
+  "exampleEn": "Please close the door quietly when you leave.",
+  "exampleDe": "Bitte schließe die Tür leise, wenn du gehst."
+ },
+ "w0754": {
+  "en": "switch on",
+  "acceptEn": [
+   "turn on"
+  ],
+  "exampleEn": "Could you switch on the light, please?",
+  "exampleDe": "Könntest du bitte das Licht einschalten?"
+ },
+ "w0755": {
+  "en": "switch off",
+  "acceptEn": [
+   "turn off"
+  ],
+  "exampleEn": "Remember to switch off the television before bed.",
+  "exampleDe": "Vergiss nicht, den Fernseher vor dem Schlafengehen auszuschalten."
+ }
+}

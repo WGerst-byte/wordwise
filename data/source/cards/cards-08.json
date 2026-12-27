@@ -1,0 +1,1214 @@
+{
+ "w1725": {
+  "en": "I",
+  "exampleEn": "I live in a small town near the sea.",
+  "exampleDe": "Ich wohne in einer kleinen Stadt am Meer."
+ },
+ "w1726": {
+  "en": "you",
+  "exampleEn": "You are always welcome in our home.",
+  "exampleDe": "Du bist in unserem Zuhause immer willkommen."
+ },
+ "w1727": {
+  "en": "he",
+  "exampleEn": "He works in a bank in the city centre.",
+  "exampleDe": "Er arbeitet in einer Bank im Stadtzentrum."
+ },
+ "w1728": {
+  "en": "she",
+  "exampleEn": "She plays the piano every evening after dinner.",
+  "exampleDe": "Sie spielt jeden Abend nach dem Essen Klavier."
+ },
+ "w1729": {
+  "en": "you",
+  "exampleEn": "Can you wait here for a moment, please?",
+  "exampleDe": "Können Sie bitte einen Moment hier warten?",
+  "de": "Sie (höflich)"
+ },
+ "w1730": {
+  "en": "we",
+  "exampleEn": "We usually go shopping on Saturday mornings.",
+  "exampleDe": "Wir gehen normalerweise samstags einkaufen."
+ },
+ "w1731": {
+  "mergeInto": "w1730"
+ },
+ "w1732": {
+  "en": "you",
+  "exampleEn": "Are you both coming to the party tonight?",
+  "exampleDe": "Kommt ihr heute Abend beide zur Party?"
+ },
+ "w1733": {
+  "mergeInto": "w1732"
+ },
+ "w1734": {
+  "mergeInto": "w1729"
+ },
+ "w1735": {
+  "en": "they",
+  "exampleEn": "They live in a flat above the bakery.",
+  "exampleDe": "Sie wohnen in einer Wohnung über der Bäckerei."
+ },
+ "w1736": {
+  "mergeInto": "w1735"
+ },
+ "w1737": {
+  "en": "me",
+  "exampleEn": "My sister baked a cake for me yesterday.",
+  "exampleDe": "Meine Schwester hat mir gestern einen Kuchen gebacken."
+ },
+ "w1738": {
+  "en": "you",
+  "exampleEn": "I will call you when I get home.",
+  "exampleDe": "Ich rufe dich an, wenn ich nach Hause komme."
+ },
+ "w1739": {
+  "en": "himself",
+  "acceptEn": [
+   "herself",
+   "themselves",
+   "itself"
+  ],
+  "exampleEn": "He cut himself while he was shaving.",
+  "exampleDe": "Er hat sich beim Rasieren geschnitten."
+ },
+ "w1740": {
+  "en": "us",
+  "exampleEn": "Our teacher gave us a lot of homework.",
+  "exampleDe": "Unsere Lehrerin hat uns viele Hausaufgaben aufgegeben."
+ },
+ "w1741": {
+  "en": "you",
+  "acceptEn": [
+   "yourselves"
+  ],
+  "exampleEn": "I will see you at the station at eight.",
+  "exampleDe": "Ich sehe euch um acht am Bahnhof."
+ },
+ "w1742": {
+  "en": "him",
+  "exampleEn": "I saw him at the bus stop this morning.",
+  "exampleDe": "Ich habe ihn heute Morgen an der Bushaltestelle gesehen.",
+  "de": "ihn"
+ },
+ "w1743": {
+  "en": "her",
+  "exampleEn": "I called her twice yesterday afternoon.",
+  "exampleDe": "Ich habe sie gestern Nachmittag zweimal angerufen.",
+  "de": "sie/ihr"
+ },
+ "w1744": {
+  "en": "them",
+  "exampleEn": "The children were tired, so I put them to bed.",
+  "exampleDe": "Die Kinder waren müde, also brachte ich sie ins Bett."
+ },
+ "w1745": {
+  "mergeInto": "w1744"
+ },
+ "w1746": {
+  "en": "him",
+  "exampleEn": "I gave him a book for his birthday.",
+  "exampleDe": "Ich habe ihm zum Geburtstag ein Buch geschenkt.",
+  "de": "ihm"
+ },
+ "w1747": {
+  "en": "them",
+  "exampleEn": "I offered them a cup of tea.",
+  "exampleDe": "Ich bot ihnen eine Tasse Tee an."
+ },
+ "w1748": {
+  "en": "my",
+  "de": "mein/meine",
+  "exampleEn": "My brother lives in a small village in the north.",
+  "exampleDe": "Mein Bruder wohnt in einem kleinen Dorf im Norden."
+ },
+ "w1749": {
+  "mergeInto": "w1748"
+ },
+ "w1750": {
+  "en": "your",
+  "de": "dein/deine",
+  "exampleEn": "Your coat is hanging behind the kitchen door.",
+  "exampleDe": "Dein Mantel hängt hinter der Küchentür."
+ },
+ "w1751": {
+  "mergeInto": "w1750"
+ },
+ "w1752": {
+  "en": "his",
+  "de": "sein/seine",
+  "exampleEn": "His car is parked in front of the house.",
+  "exampleDe": "Sein Auto steht vor dem Haus."
+ },
+ "w1753": {
+  "mergeInto": "w1752"
+ },
+ "w1754": {
+  "en": "our",
+  "de": "unser/unsere",
+  "exampleEn": "Our neighbours have just bought a new dog.",
+  "exampleDe": "Unsere Nachbarn haben sich gerade einen neuen Hund gekauft."
+ },
+ "w1755": {
+  "mergeInto": "w1754"
+ },
+ "w1756": {
+  "mergeInto": "w1754"
+ },
+ "w1757": {
+  "mergeInto": "w1754"
+ },
+ "w1758": {
+  "en": "your",
+  "de": "euer/eure",
+  "exampleEn": "Your teacher is waiting for you in the corridor.",
+  "exampleDe": "Euer Lehrer wartet im Flur auf euch."
+ },
+ "w1759": {
+  "mergeInto": "w1758"
+ },
+ "w1760": {
+  "en": "mine",
+  "de": "meiner/meine/meines",
+  "exampleEn": "Is this cup of tea mine or yours?",
+  "exampleDe": "Ist diese Tasse Tee meine oder deine?"
+ },
+ "w1761": {
+  "mergeInto": "w1760"
+ },
+ "w1762": {
+  "en": "yours",
+  "de": "deiner/deine/deines",
+  "exampleEn": "I think this umbrella is yours, not mine.",
+  "exampleDe": "Ich glaube, dieser Regenschirm ist deiner, nicht meiner."
+ },
+ "w1763": {
+  "mergeInto": "w1762"
+ },
+ "w1764": {
+  "en": "his",
+  "de": "seiner/seine/seines",
+  "exampleEn": "The blue umbrella by the door is his.",
+  "exampleDe": "Der blaue Regenschirm an der Tür ist seiner."
+ },
+ "w1765": {
+  "mergeInto": "w1764"
+ },
+ "w1766": {
+  "en": "this",
+  "de": "dieser/diese/dies",
+  "exampleEn": "This film is really interesting.",
+  "exampleDe": "Dieser Film ist wirklich interessant."
+ },
+ "w1767": {
+  "mergeInto": "w1766"
+ },
+ "w1768": {
+  "mergeInto": "w1766"
+ },
+ "w1769": {
+  "en": "these",
+  "exampleEn": "These shoes are too small for me.",
+  "exampleDe": "Diese Schuhe sind mir zu klein."
+ },
+ "w1770": {
+  "mergeInto": "w1769"
+ },
+ "w1771": {
+  "en": "that",
+  "exampleEn": "That man over there is my old teacher.",
+  "exampleDe": "Jener Mann dort drüben ist mein alter Lehrer."
+ },
+ "w1772": {
+  "en": "that",
+  "exampleEn": "That woman in the red coat is my aunt.",
+  "exampleDe": "Jene Frau im roten Mantel ist meine Tante."
+ },
+ "w1773": {
+  "en": "that",
+  "de": "das/jenes",
+  "exampleEn": "That was a very good idea.",
+  "exampleDe": "Das war eine sehr gute Idee."
+ },
+ "w1774": {
+  "en": "those",
+  "exampleEn": "Those flowers in the garden need more water.",
+  "exampleDe": "Jene Blumen im Garten brauchen mehr Wasser."
+ },
+ "w1775": {
+  "mergeInto": "w1774"
+ },
+ "w1776": {
+  "mergeInto": "w1771"
+ },
+ "w1777": {
+  "mergeInto": "w1772"
+ },
+ "w1778": {
+  "mergeInto": "w1773"
+ },
+ "w1779": {
+  "mergeInto": "w1774"
+ },
+ "w1780": {
+  "mergeInto": "w1774"
+ },
+ "w1781": {
+  "en": "that",
+  "acceptEn": [
+   "who",
+   "which"
+  ],
+  "exampleEn": "I think that this restaurant is a bit too expensive.",
+  "exampleDe": "Ich glaube, dass dieses Restaurant etwas zu teuer ist."
+ },
+ "w1782": {
+  "en": "who",
+  "exampleEn": "Who is that woman in the blue dress?",
+  "exampleDe": "Wer ist die Frau im blauen Kleid?"
+ },
+ "w1783": {
+  "en": "who",
+  "exampleEn": "The people who live next door are very friendly.",
+  "exampleDe": "Die Leute, die nebenan wohnen, sind sehr freundlich."
+ },
+ "w1784": {
+  "en": "which",
+  "de": "welcher/welche",
+  "exampleEn": "Which colour do you like best?",
+  "exampleDe": "Welche Farbe gefällt dir am besten?"
+ },
+ "w1785": {
+  "mergeInto": "w1784"
+ },
+ "w1786": {
+  "en": "whose",
+  "de": "dessen/deren",
+  "exampleEn": "The man whose car was stolen called the police.",
+  "exampleDe": "Der Mann, dessen Auto gestohlen wurde, rief die Polizei."
+ },
+ "w1787": {
+  "mergeInto": "w1786"
+ },
+ "w1788": {
+  "en": "where",
+  "exampleEn": "Where did you put my keys?",
+  "exampleDe": "Wo hast du meine Schlüssel hingelegt?"
+ },
+ "w1789": {
+  "en": "where",
+  "acceptEn": [
+   "where to"
+  ],
+  "exampleEn": "Where are you going on holiday this summer?",
+  "exampleDe": "Wohin fährst du diesen Sommer in den Urlaub?"
+ },
+ "w1790": {
+  "en": "when",
+  "exampleEn": "When I was a child, we lived by the sea.",
+  "exampleDe": "Als ich ein Kind war, wohnten wir am Meer."
+ },
+ "w1791": {
+  "en": "like",
+  "exampleEn": "She sings like a professional singer.",
+  "exampleDe": "Sie singt wie eine professionelle Sängerin."
+ },
+ "w1792": {
+  "en": "how much",
+  "exampleEn": "How much sugar do you take in your tea?",
+  "exampleDe": "Wie viel Zucker nimmst du in deinen Tee?"
+ },
+ "w1793": {
+  "mergeInto": "w1792"
+ },
+ "w1794": {
+  "en": "how many",
+  "exampleEn": "How many people live in your building?",
+  "exampleDe": "Wie viele Menschen wohnen in deinem Haus?"
+ },
+ "w1795": {
+  "mergeInto": "w1794"
+ },
+ "w1796": {
+  "en": "what",
+  "exampleEn": "What did you say to him?",
+  "exampleDe": "Was hast du zu ihm gesagt?"
+ },
+ "w1797": {
+  "mergeInto": "w1782"
+ },
+ "w1798": {
+  "en": "how",
+  "exampleEn": "How do you get to work every day?",
+  "exampleDe": "Wie kommst du jeden Tag zur Arbeit?"
+ },
+ "w1799": {
+  "en": "when",
+  "exampleEn": "When does the next train leave?",
+  "exampleDe": "Wann fährt der nächste Zug ab?"
+ },
+ "w1800": {
+  "mergeInto": "w1788"
+ },
+ "w1801": {
+  "mergeInto": "w1792"
+ },
+ "w1802": {
+  "en": "why",
+  "exampleEn": "Why are you so late this morning?",
+  "exampleDe": "Warum bist du heute Morgen so spät?"
+ },
+ "w1803": {
+  "en": "because",
+  "exampleEn": "I stayed at home because it was raining.",
+  "exampleDe": "Ich blieb zu Hause, weil es regnete."
+ },
+ "w1804": {
+  "en": "so that",
+  "acceptEn": [
+   "so"
+  ],
+  "exampleEn": "Speak louder so that everyone can hear you.",
+  "exampleDe": "Sprich lauter, damit dich alle hören können."
+ },
+ "w1805": {
+  "en": "although",
+  "acceptEn": [
+   "though"
+  ],
+  "exampleEn": "Although it was raining, we went for a walk.",
+  "exampleDe": "Obwohl es regnete, gingen wir spazieren."
+ },
+ "w1806": {
+  "en": "if",
+  "exampleEn": "If you are tired, you should go to bed.",
+  "exampleDe": "Wenn du müde bist, solltest du ins Bett gehen."
+ },
+ "w1807": {
+  "en": "not",
+  "exampleEn": "She is not at home today.",
+  "exampleDe": "Sie ist heute nicht zu Hause."
+ },
+ "w1808": {
+  "en": "but",
+  "exampleEn": "The flat is small but very bright.",
+  "exampleDe": "Die Wohnung ist klein, aber sehr hell."
+ },
+ "w1809": {
+  "en": "but",
+  "exampleEn": "He is not a teacher but a doctor.",
+  "exampleDe": "Er ist kein Lehrer, sondern Arzt."
+ },
+ "w1810": {
+  "mergeInto": "w1808"
+ },
+ "w1811": {
+  "en": "and",
+  "exampleEn": "I bought bread and cheese at the market.",
+  "exampleDe": "Ich habe auf dem Markt Brot und Käse gekauft."
+ },
+ "w1812": {
+  "mergeInto": "w1811"
+ },
+ "w1813": {
+  "en": "or",
+  "exampleEn": "Would you like tea or coffee?",
+  "exampleDe": "Möchtest du Tee oder Kaffee?"
+ },
+ "w1814": {
+  "mergeInto": "w1813"
+ },
+ "w1815": {
+  "en": "nor",
+  "exampleEn": "Neither Tom nor his brother came to the party.",
+  "exampleDe": "Weder Tom noch sein Bruder kamen zur Party.",
+  "de": "noch (weder … noch)"
+ },
+ "w1816": {
+  "en": "hardly",
+  "acceptEn": [
+   "barely"
+  ],
+  "exampleEn": "I could hardly see anything in the dark.",
+  "exampleDe": "Ich konnte in der Dunkelheit kaum etwas sehen."
+ },
+ "w1817": {
+  "en": "as soon as",
+  "acceptEn": [
+   "once"
+  ],
+  "exampleEn": "Please call me as soon as you arrive.",
+  "exampleDe": "Bitte ruf mich an, sobald du ankommst."
+ },
+ "w1818": {
+  "en": "before",
+  "exampleEn": "Wash your hands before you eat.",
+  "exampleDe": "Wasch dir die Hände, bevor du isst."
+ },
+ "w1819": {
+  "en": "after",
+  "exampleEn": "After we finished dinner, we watched a film.",
+  "exampleDe": "Nachdem wir zu Abend gegessen hatten, sahen wir einen Film."
+ },
+ "w1820": {
+  "en": "until",
+  "exampleEn": "Wait here until I come back.",
+  "exampleDe": "Warte hier, bis ich zurückkomme.",
+  "acceptEn": [
+   "till",
+   "to"
+  ]
+ },
+ "w1821": {
+  "en": "since",
+  "exampleEn": "She has lived in London since she was a child.",
+  "exampleDe": "Sie lebt seit ihrer Kindheit in London."
+ },
+ "w1822": {
+  "mergeInto": "w1804"
+ },
+ "w1823": {
+  "en": "so that",
+  "acceptEn": [
+   "so"
+  ],
+  "exampleEn": "He spoke very quietly, so that nobody could hear him.",
+  "exampleDe": "Er sprach sehr leise, sodass ihn niemand hören konnte."
+ },
+ "w1824": {
+  "en": "so",
+  "acceptEn": [
+   "therefore"
+  ],
+  "exampleEn": "The shops were closed, so we went home.",
+  "exampleDe": "Die Geschäfte waren geschlossen, also gingen wir nach Hause."
+ },
+ "w1825": {
+  "en": "therefore",
+  "acceptEn": [
+   "so"
+  ],
+  "exampleEn": "I was tired and therefore went to bed early.",
+  "exampleDe": "Ich war müde und ging deshalb früh ins Bett."
+ },
+ "w1826": {
+  "en": "however",
+  "acceptEn": [
+   "nevertheless"
+  ],
+  "exampleEn": "The plan, however, was much too expensive.",
+  "exampleDe": "Der Plan war jedoch viel zu teuer."
+ },
+ "w1827": {
+  "en": "nevertheless",
+  "acceptEn": [
+   "nonetheless",
+   "however"
+  ],
+  "exampleEn": "Nevertheless, she decided to give him another chance.",
+  "exampleDe": "Nichtsdestotrotz beschloss sie, ihm noch eine Chance zu geben."
+ },
+ "w1828": {
+  "en": "on top",
+  "exampleEn": "The cake has fresh strawberries on top.",
+  "exampleDe": "Der Kuchen hat frische Erdbeeren oben drauf."
+ },
+ "w1829": {
+  "en": "underneath",
+  "acceptEn": [
+   "below",
+   "under"
+  ],
+  "exampleEn": "The table has a small shelf underneath.",
+  "exampleDe": "Der Tisch hat unten ein kleines Regal."
+ },
+ "w1830": {
+  "en": "next to",
+  "acceptEn": [
+   "beside"
+  ],
+  "exampleEn": "Our house is small, and there is a garage next to it.",
+  "exampleDe": "Unser Haus ist klein, und daneben ist eine Garage."
+ },
+ "w1831": {
+  "en": "around",
+  "acceptEn": [
+   "round"
+  ],
+  "exampleEn": "We walked around the old town for an hour.",
+  "exampleDe": "Wir sind eine Stunde um die Altstadt herumgelaufen."
+ },
+ "w1832": {
+  "en": "between",
+  "exampleEn": "The bank is between the bakery and the post office.",
+  "exampleDe": "Die Bank liegt zwischen der Bäckerei und der Post."
+ },
+ "w1833": {
+  "en": "on",
+  "exampleEn": "Your keys are on the kitchen table.",
+  "exampleDe": "Deine Schlüssel liegen auf dem Küchentisch."
+ },
+ "w1834": {
+  "en": "under",
+  "acceptEn": [
+   "below",
+   "beneath"
+  ],
+  "exampleEn": "The dog is sleeping under the table.",
+  "exampleDe": "Der Hund schläft unter dem Tisch."
+ },
+ "w1835": {
+  "en": "in front of",
+  "acceptEn": [
+   "before"
+  ],
+  "exampleEn": "We met in front of the cinema at seven.",
+  "exampleDe": "Wir trafen uns um sieben vor dem Kino."
+ },
+ "w1836": {
+  "en": "behind",
+  "exampleEn": "The garden behind the house is very large.",
+  "exampleDe": "Der Garten hinter dem Haus ist sehr groß."
+ },
+ "w1837": {
+  "en": "towards",
+  "acceptEn": [
+   "toward"
+  ],
+  "exampleEn": "She walked towards the station without saying a word.",
+  "exampleDe": "Sie ging ohne ein Wort in Richtung Bahnhof."
+ },
+ "w1838": {
+  "mergeInto": "w1820"
+ },
+ "w1839": {
+  "en": "from",
+  "exampleEn": "The museum is open from nine to five.",
+  "exampleDe": "Das Museum ist von neun bis fünf geöffnet.",
+  "de": "von"
+ },
+ "w1840": {
+  "en": "by means of",
+  "acceptEn": [
+   "through"
+  ],
+  "exampleEn": "The problem was solved by means of a new method.",
+  "exampleDe": "Das Problem wurde mittels einer neuen Methode gelöst."
+ },
+ "w1841": {
+  "en": "according to",
+  "exampleEn": "According to the weather forecast, it will rain tomorrow.",
+  "exampleDe": "Gemäß der Wettervorhersage wird es morgen regnen."
+ },
+ "w1842": {
+  "en": "without",
+  "exampleEn": "I can't read this letter without my glasses.",
+  "exampleDe": "Ich kann diesen Brief ohne meine Brille nicht lesen."
+ },
+ "w1843": {
+  "en": "with",
+  "exampleEn": "She always drinks her coffee with milk.",
+  "exampleDe": "Sie trinkt ihren Kaffee immer mit Milch."
+ },
+ "w1844": {
+  "en": "against",
+  "exampleEn": "The team played against a much stronger opponent.",
+  "exampleDe": "Die Mannschaft spielte gegen einen viel stärkeren Gegner."
+ },
+ "w1845": {
+  "en": "of",
+  "exampleEn": "The capital of France is Paris.",
+  "exampleDe": "Die Hauptstadt von Frankreich ist Paris."
+ },
+ "w1846": {
+  "en": "in",
+  "exampleEn": "The books are in the cupboard above the sink.",
+  "exampleDe": "Die Bücher sind im Schrank über dem Waschbecken."
+ },
+ "w1847": {
+  "en": "for",
+  "exampleEn": "This present is for my little sister.",
+  "exampleDe": "Dieses Geschenk ist für meine kleine Schwester."
+ },
+ "w1848": {
+  "en": "through",
+  "exampleEn": "The train goes through a long tunnel.",
+  "exampleDe": "Der Zug fährt durch einen langen Tunnel.",
+  "de": "durch"
+ },
+ "w1849": {
+  "en": "to",
+  "exampleEn": "She went to the doctor yesterday.",
+  "exampleDe": "Sie ging gestern zum Arzt."
+ },
+ "w1850": {
+  "en": "to the",
+  "exampleEn": "I am going to the supermarket.",
+  "exampleDe": "Ich gehe zum Supermarkt."
+ },
+ "w1851": {
+  "en": "of the",
+  "exampleEn": "The roof of the old house is leaking.",
+  "exampleDe": "Das Dach des alten Hauses ist undicht."
+ },
+ "w1852": {
+  "en": "the",
+  "de": "der/die",
+  "exampleEn": "The man in the blue coat is my grandfather.",
+  "exampleDe": "Der Mann im blauen Mantel ist mein Großvater."
+ },
+ "w1853": {
+  "mergeInto": "w1852"
+ },
+ "w1854": {
+  "mergeInto": "w1852"
+ },
+ "w1855": {
+  "mergeInto": "w1852"
+ },
+ "w1856": {
+  "en": "a",
+  "de": "ein/eine",
+  "acceptEn": [
+   "an"
+  ],
+  "exampleEn": "I bought a new jacket yesterday.",
+  "exampleDe": "Ich habe mir gestern eine neue Jacke gekauft."
+ },
+ "w1857": {
+  "mergeInto": "w1856"
+ },
+ "w1858": {
+  "mergeInto": "w0081"
+ },
+ "w1859": {
+  "mergeInto": "w0081"
+ },
+ "w1860": {
+  "en": "any",
+  "de": "irgendein/irgendeine",
+  "acceptEn": [
+   "some"
+  ],
+  "exampleEn": "Pick any number between one and ten.",
+  "exampleDe": "Wähle irgendeine Zahl zwischen eins und zehn."
+ },
+ "w1861": {
+  "mergeInto": "w1860"
+ },
+ "w1862": {
+  "en": "no",
+  "exampleEn": "There are no fresh eggs left in the fridge.",
+  "exampleDe": "Im Kühlschrank sind keine frischen Eier mehr."
+ },
+ "w1863": {
+  "en": "whole",
+  "acceptEn": [
+   "all"
+  ],
+  "exampleEn": "She ate the whole cake by herself.",
+  "exampleDe": "Sie hat den ganzen Kuchen allein gegessen."
+ },
+ "w1864": {
+  "en": "all",
+  "exampleEn": "All the students passed the exam.",
+  "exampleDe": "Alle Schüler haben die Prüfung bestanden."
+ },
+ "w1865": {
+  "mergeInto": "w1864"
+ },
+ "w1866": {
+  "mergeInto": "w0068"
+ },
+ "w1867": {
+  "en": "many",
+  "acceptEn": [
+   "a lot of"
+  ],
+  "exampleEn": "Many people were waiting for the bus this morning.",
+  "exampleDe": "Viele Menschen warteten heute Morgen auf den Bus."
+ },
+ "w1868": {
+  "mergeInto": "w1867"
+ },
+ "w1869": {
+  "mergeInto": "w0069"
+ },
+ "w1870": {
+  "en": "few",
+  "exampleEn": "Few students came to the early lecture.",
+  "exampleDe": "Wenige Studenten kamen zur frühen Vorlesung."
+ },
+ "w1871": {
+  "mergeInto": "w1870"
+ },
+ "w1872": {
+  "mergeInto": "w0071"
+ },
+ "w1873": {
+  "mergeInto": "w0080"
+ },
+ "w1874": {
+  "en": "other",
+  "exampleEn": "The other students had already left the classroom.",
+  "exampleDe": "Die anderen Schüler hatten das Klassenzimmer bereits verlassen."
+ },
+ "w1875": {
+  "mergeInto": "w1874"
+ },
+ "w1876": {
+  "mergeInto": "w1874"
+ },
+ "w1877": {
+  "en": "same",
+  "exampleEn": "This is the same woman I saw yesterday.",
+  "exampleDe": "Das ist dieselbe Frau, die ich gestern gesehen habe."
+ },
+ "w1878": {
+  "mergeInto": "w0085"
+ },
+ "w1879": {
+  "en": "anyone",
+  "acceptEn": [
+   "anybody"
+  ],
+  "exampleEn": "Can anyone help me carry this heavy box?",
+  "exampleDe": "Kann mir irgendeiner helfen, diese schwere Kiste zu tragen?"
+ },
+ "w1880": {
+  "en": "whoever",
+  "exampleEn": "Whoever wants to join us should be here by eight.",
+  "exampleDe": "Wer auch immer mitkommen möchte, sollte um acht hier sein."
+ },
+ "w1881": {
+  "en": "wherever",
+  "exampleEn": "Wherever you go, remember to call your mother.",
+  "exampleDe": "Wo auch immer du hingehst, vergiss nicht, deine Mutter anzurufen."
+ },
+ "w1882": {
+  "en": "however",
+  "acceptEn": [
+   "no matter how"
+  ],
+  "exampleEn": "However you decide, I will support you.",
+  "exampleDe": "Wie auch immer du dich entscheidest, ich unterstütze dich."
+ },
+ "w1883": {
+  "en": "whenever",
+  "exampleEn": "You can visit us whenever you like.",
+  "exampleDe": "Du kannst uns besuchen, wann auch immer du möchtest."
+ },
+ "w1884": {
+  "en": "well",
+  "acceptEn": [
+   "now"
+  ],
+  "exampleEn": "Well, I think we should leave now.",
+  "exampleDe": "Nun, ich glaube, wir sollten jetzt gehen."
+ },
+ "w1885": {
+  "en": "then",
+  "exampleEn": "First we had lunch, and then we went for a walk.",
+  "exampleDe": "Zuerst aßen wir zu Mittag, und dann gingen wir spazieren."
+ },
+ "w1886": {
+  "en": "later",
+  "exampleEn": "I will call you later this evening.",
+  "exampleDe": "Ich rufe dich später heute Abend an."
+ },
+ "w1887": {
+  "en": "now",
+  "exampleEn": "We need to leave now, or we'll miss the bus.",
+  "exampleDe": "Wir müssen jetzt gehen, sonst verpassen wir den Bus."
+ },
+ "w1888": {
+  "en": "the day after tomorrow",
+  "exampleEn": "I have an important exam the day after tomorrow.",
+  "exampleDe": "Ich habe übermorgen eine wichtige Prüfung."
+ },
+ "w1889": {
+  "en": "the day before yesterday",
+  "exampleEn": "We met your brother the day before yesterday.",
+  "exampleDe": "Wir haben deinen Bruder vorgestern getroffen."
+ },
+ "w1890": {
+  "en": "last night",
+  "exampleEn": "Did you hear that strange noise last night?",
+  "exampleDe": "Hast du letzte Nacht dieses seltsame Geräusch gehört?"
+ },
+ "w1891": {
+  "en": "this morning",
+  "exampleEn": "I saw your sister at the bakery this morning.",
+  "exampleDe": "Ich habe deine Schwester heute Morgen in der Bäckerei gesehen."
+ },
+ "w1892": {
+  "en": "this afternoon",
+  "exampleEn": "We are having a meeting with the new manager this afternoon.",
+  "exampleDe": "Wir haben heute Nachmittag eine Besprechung mit der neuen Managerin."
+ },
+ "w1893": {
+  "en": "tonight",
+  "exampleEn": "A heavy storm is coming tonight.",
+  "exampleDe": "Heute Nacht kommt ein schweres Gewitter."
+ },
+ "w1894": {
+  "en": "currently",
+  "acceptEn": [
+   "at present",
+   "at the moment"
+  ],
+  "exampleEn": "The museum is currently closed for repairs.",
+  "exampleDe": "Das Museum ist derzeit wegen Renovierungsarbeiten geschlossen."
+ },
+ "w1895": {
+  "en": "in the past",
+  "acceptEn": [
+   "formerly",
+   "before"
+  ],
+  "exampleEn": "In the past, people wrote letters by hand.",
+  "exampleDe": "Früher schrieben die Leute Briefe mit der Hand."
+ },
+ "w1896": {
+  "en": "soon",
+  "acceptEn": [
+   "shortly"
+  ],
+  "exampleEn": "Our new website will be available soon.",
+  "exampleDe": "Unsere neue Website wird demnächst verfügbar sein."
+ },
+ "w1897": {
+  "en": "finally",
+  "exampleEn": "After a long delay, the train finally arrived.",
+  "exampleDe": "Nach langer Verspätung kam der Zug schließlich an."
+ },
+ "w1898": {
+  "en": "first",
+  "acceptEn": [
+   "firstly"
+  ],
+  "exampleEn": "First, we need to buy all the ingredients.",
+  "exampleDe": "Zuerst müssen wir alle Zutaten kaufen."
+ },
+ "w1899": {
+  "en": "lastly",
+  "acceptEn": [
+   "finally"
+  ],
+  "exampleEn": "Lastly, I would like to thank all our guests.",
+  "exampleDe": "Schließlich möchte ich mich bei all unseren Gästen bedanken."
+ },
+ "w1900": {
+  "en": "first of all",
+  "acceptEn": [
+   "firstly"
+  ],
+  "exampleEn": "First of all, we need to check the budget.",
+  "exampleDe": "Erstens müssen wir das Budget prüfen."
+ },
+ "w1901": {
+  "en": "secondly",
+  "acceptEn": [
+   "second"
+  ],
+  "exampleEn": "Secondly, we should think about the cost of the project.",
+  "exampleDe": "Zweitens sollten wir über die Kosten des Projekts nachdenken."
+ },
+ "w1902": {
+  "en": "on the one hand",
+  "exampleEn": "On the one hand, the job is interesting and well paid.",
+  "exampleDe": "Einerseits ist die Arbeit interessant und gut bezahlt."
+ },
+ "w1903": {
+  "en": "on the other hand",
+  "exampleEn": "On the other hand, the rent is much too high.",
+  "exampleDe": "Andererseits ist die Miete viel zu hoch."
+ },
+ "w1904": {
+  "en": "by contrast",
+  "acceptEn": [
+   "on the other hand",
+   "however"
+  ],
+  "exampleEn": "By contrast, the second film was much more exciting.",
+  "exampleDe": "Dagegen war der zweite Film viel spannender."
+ },
+ "w1905": {
+  "en": "for example",
+  "acceptEn": [
+   "for instance"
+  ],
+  "exampleEn": "Some birds, for example penguins, cannot fly at all.",
+  "exampleDe": "Einige Vögel, zum Beispiel Pinguine, können gar nicht fliegen."
+ },
+ "w1906": {
+  "en": "that is",
+  "acceptEn": [
+   "that is to say",
+   "in other words"
+  ],
+  "exampleEn": "He is a butcher, that is, he sells meat.",
+  "exampleDe": "Er ist Metzger, das heißt, er verkauft Fleisch."
+ },
+ "w1907": {
+  "en": "or rather",
+  "acceptEn": [
+   "that is",
+   "I mean"
+  ],
+  "exampleEn": "We will meet at seven, or rather, at half past seven.",
+  "exampleDe": "Wir treffen uns um sieben, beziehungsweise um halb acht."
+ },
+ "w1908": {
+  "en": "in summary",
+  "acceptEn": [
+   "to sum up",
+   "in short"
+  ],
+  "exampleEn": "In summary, the project was a great success.",
+  "exampleDe": "Zusammengefasst war das Projekt ein großer Erfolg."
+ },
+ "w1909": {
+  "en": "in general",
+  "acceptEn": [
+   "generally"
+  ],
+  "exampleEn": "In general, I prefer tea to coffee.",
+  "exampleDe": "Im Allgemeinen trinke ich lieber Tee als Kaffee."
+ },
+ "w1910": {
+  "en": "in particular",
+  "acceptEn": [
+   "particularly",
+   "especially"
+  ],
+  "exampleEn": "The city is known in particular for its beautiful old town.",
+  "exampleDe": "Die Stadt ist insbesondere für ihre schöne Altstadt bekannt."
+ },
+ "w1911": {
+  "en": "above all",
+  "acceptEn": [
+   "especially",
+   "most of all"
+  ],
+  "exampleEn": "Above all, I want to thank my parents for their support.",
+  "exampleDe": "Vor allem möchte ich meinen Eltern für ihre Unterstützung danken."
+ },
+ "w1912": {
+  "en": "mainly",
+  "acceptEn": [
+   "primarily",
+   "chiefly"
+  ],
+  "exampleEn": "The book is mainly about life in a small village.",
+  "exampleDe": "Das Buch handelt hauptsächlich vom Leben in einem kleinen Dorf."
+ },
+ "w1913": {
+  "en": "especially",
+  "acceptEn": [
+   "particularly"
+  ],
+  "exampleEn": "I love Italian food, especially fresh pasta.",
+  "exampleDe": "Ich liebe italienisches Essen, besonders frische Pasta."
+ },
+ "w1914": {
+  "en": "exclusively",
+  "acceptEn": [
+   "only"
+  ],
+  "exampleEn": "The club is exclusively for students of this school.",
+  "exampleDe": "Der Club ist ausschließlich für Schüler dieser Schule."
+ },
+ "w1915": {
+  "en": "simply",
+  "acceptEn": [
+   "just"
+  ],
+  "exampleEn": "You can simply ask the teacher for help.",
+  "exampleDe": "Du kannst einfach die Lehrerin um Hilfe bitten."
+ },
+ "w1916": {
+  "en": "really",
+  "exampleEn": "That film was really boring, wasn't it?",
+  "exampleDe": "Dieser Film war wirklich langweilig, nicht wahr?"
+ },
+ "w1917": {
+  "en": "truly",
+  "acceptEn": [
+   "really"
+  ],
+  "exampleEn": "She is truly one of the kindest people I know.",
+  "exampleDe": "Sie ist wahrhaftig einer der freundlichsten Menschen, die ich kenne."
+ },
+ "w1918": {
+  "en": "certainly",
+  "acceptEn": [
+   "surely",
+   "definitely"
+  ],
+  "exampleEn": "He will certainly come to the party tonight.",
+  "exampleDe": "Er wird gewiss heute Abend zur Party kommen."
+ },
+ "w1919": {
+  "en": "probably",
+  "acceptEn": [
+   "likely"
+  ],
+  "exampleEn": "It will probably rain later this afternoon.",
+  "exampleDe": "Es wird wahrscheinlich später am Nachmittag regnen."
+ },
+ "w1920": {
+  "en": "possibly",
+  "acceptEn": [
+   "perhaps",
+   "maybe"
+  ],
+  "exampleEn": "Possibly the meeting will be moved to Friday.",
+  "exampleDe": "Möglicherweise wird die Besprechung auf Freitag verschoben."
+ },
+ "w1921": {
+  "en": "surely",
+  "acceptEn": [
+   "certainly",
+   "definitely"
+  ],
+  "exampleEn": "She will surely understand why you are so late.",
+  "exampleDe": "Sie wird sicherlich verstehen, warum du so spät bist."
+ },
+ "w1922": {
+  "en": "perhaps",
+  "acceptEn": [
+   "maybe"
+  ],
+  "exampleEn": "Perhaps we should wait a little longer.",
+  "exampleDe": "Vielleicht sollten wir noch ein wenig warten."
+ },
+ "w1923": {
+  "en": "suddenly",
+  "acceptEn": [
+   "all of a sudden"
+  ],
+  "exampleEn": "Suddenly the lights went out and the room was dark.",
+  "exampleDe": "Plötzlich gingen die Lichter aus und der Raum war dunkel."
+ },
+ "w1924": {
+  "en": "little by little",
+  "acceptEn": [
+   "gradually",
+   "step by step"
+  ],
+  "exampleEn": "Little by little, the weather began to get warmer.",
+  "exampleDe": "Nach und nach wurde das Wetter wärmer."
+ },
+ "w1925": {
+  "en": "often",
+  "acceptEn": [
+   "frequently"
+  ],
+  "exampleEn": "We often go for a walk after dinner.",
+  "exampleDe": "Wir gehen oft nach dem Abendessen spazieren."
+ },
+ "w1926": {
+  "en": "from time to time",
+  "acceptEn": [
+   "every now and then",
+   "occasionally"
+  ],
+  "exampleEn": "We visit our grandparents from time to time.",
+  "exampleDe": "Wir besuchen unsere Großeltern von Zeit zu Zeit."
+ },
+ "w1927": {
+  "en": "more and more",
+  "exampleEn": "More and more people are working from home these days.",
+  "exampleDe": "Immer mehr Menschen arbeiten heutzutage von zu Hause."
+ },
+ "w1928": {
+  "en": "less and less",
+  "exampleEn": "She spends less and less time watching television.",
+  "exampleDe": "Sie verbringt immer weniger Zeit mit Fernsehen."
+ },
+ "w1929": {
+  "en": "of course",
+  "acceptEn": [
+   "naturally",
+   "certainly"
+  ],
+  "exampleEn": "Of course you can borrow my umbrella.",
+  "exampleDe": "Natürlich kannst du dir meinen Regenschirm ausleihen."
+ },
+ "w1930": {
+  "en": "without doubt",
+  "acceptEn": [
+   "without a doubt",
+   "undoubtedly"
+  ],
+  "exampleEn": "Without doubt, this is the best film of the year.",
+  "exampleDe": "Ohne Zweifel ist dies der beste Film des Jahres."
+ },
+ "w1931": {
+  "en": "agreed",
+  "acceptEn": [
+   "okay",
+   "all right"
+  ],
+  "exampleEn": "Agreed, let's meet at six outside the cinema.",
+  "exampleDe": "Einverstanden, treffen wir uns um sechs vor dem Kino."
+ },
+ "w1932": {
+  "en": "so",
+  "exampleEn": "Why are you walking so slowly today?",
+  "exampleDe": "Warum gehst du heute so langsam?"
+ },
+ "w1933": {
+  "en": "in this way",
+  "acceptEn": [
+   "this way",
+   "like this"
+  ],
+  "exampleEn": "In this way, we can save both time and money.",
+  "exampleDe": "Auf diese Weise können wir sowohl Zeit als auch Geld sparen."
+ },
+ "w1934": {
+  "en": "in that way",
+  "acceptEn": [
+   "that way",
+   "like that"
+  ],
+  "exampleEn": "In that way, he managed to finish the work on time.",
+  "exampleDe": "Auf jene Weise gelang es ihm, die Arbeit rechtzeitig zu beenden."
+ },
+ "w1935": {
+  "en": "here",
+  "exampleEn": "Come and sit here next to me.",
+  "exampleDe": "Komm und setz dich hier neben mich."
+ },
+ "w1936": {
+  "en": "there",
+  "exampleEn": "Your glasses are right there on the table.",
+  "exampleDe": "Deine Brille liegt direkt da auf dem Tisch."
+ },
+ "w1937": {
+  "en": "there",
+  "exampleEn": "We spent our summer holidays there last year.",
+  "exampleDe": "Wir haben dort letztes Jahr unsere Sommerferien verbracht."
+ },
+ "w1938": {
+  "en": "here",
+  "exampleEn": "Come here and look at this old photo.",
+  "exampleDe": "Komm hierher und sieh dir dieses alte Foto an."
+ },
+ "w1939": {
+  "en": "there",
+  "exampleEn": "Let's go there together next summer.",
+  "exampleDe": "Lass uns nächsten Sommer gemeinsam dorthin fahren."
+ },
+ "w1940": {
+  "en": "in the middle",
+  "acceptEn": [
+   "in the centre",
+   "in the center"
+  ],
+  "exampleEn": "There is a small table in the middle of the room.",
+  "exampleDe": "In der Mitte des Zimmers steht ein kleiner Tisch."
+ }
+}

@@ -1,0 +1,1756 @@
+{
+ "w1462": {
+  "en": "be",
+  "exampleEn": "The keys are on the kitchen table.",
+  "exampleDe": "Die Schlüssel sind auf dem Küchentisch.",
+  "de": "sein/sich befinden"
+ },
+ "w1463": {
+  "mergeInto": "w1462"
+ },
+ "w1464": {
+  "en": "there is",
+  "exampleEn": "There is a small park behind the school.",
+  "exampleDe": "Hinter der Schule gibt es einen kleinen Park.",
+  "acceptEn": [
+   "there are"
+  ],
+  "de": "es geben"
+ },
+ "w1465": {
+  "en": "have",
+  "exampleEn": "We have two cats and a dog.",
+  "exampleDe": "Wir haben zwei Katzen und einen Hund."
+ },
+ "w1466": {
+  "en": "do",
+  "exampleEn": "I always do my homework after dinner.",
+  "exampleDe": "Ich mache immer nach dem Abendessen meine Hausaufgaben."
+ },
+ "w1467": {
+  "en": "say",
+  "exampleEn": "She said goodbye and left the room.",
+  "exampleDe": "Sie sagte auf Wiedersehen und verließ den Raum."
+ },
+ "w1468": {
+  "en": "hear",
+  "exampleEn": "I can hear the birds singing outside.",
+  "exampleDe": "Ich kann die Vögel draußen singen hören."
+ },
+ "w1469": {
+  "en": "listen",
+  "exampleEn": "Please listen carefully to the instructions.",
+  "exampleDe": "Bitte höre den Anweisungen aufmerksam zu.",
+  "acceptEn": [
+   "listen to"
+  ]
+ },
+ "w1470": {
+  "en": "speak",
+  "exampleEn": "I speak English and a little Spanish.",
+  "exampleDe": "Ich spreche Englisch und ein wenig Spanisch.",
+  "acceptEn": [
+   "talk"
+  ]
+ },
+ "w1471": {
+  "en": "be quiet",
+  "exampleEn": "Please be quiet while the baby is sleeping.",
+  "exampleDe": "Bitte sei leise, während das Baby schläft.",
+  "acceptEn": [
+   "keep quiet"
+  ]
+ },
+ "w1472": {
+  "en": "learn",
+  "exampleEn": "Children learn new words very quickly.",
+  "exampleDe": "Kinder lernen neue Wörter sehr schnell."
+ },
+ "w1473": {
+  "en": "teach",
+  "exampleEn": "My grandmother taught me how to make bread.",
+  "exampleDe": "Meine Großmutter lehrte mich, wie man Brot backt."
+ },
+ "w1474": {
+  "en": "study",
+  "exampleEn": "She studies medicine at a university in London.",
+  "exampleDe": "Sie studiert Medizin an einer Universität in London."
+ },
+ "w1475": {
+  "en": "work",
+  "exampleEn": "My father works in a bank in Frankfurt.",
+  "exampleDe": "Mein Vater arbeitet bei einer Bank in Frankfurt."
+ },
+ "w1476": {
+  "en": "rest",
+  "exampleEn": "You should rest after the long journey.",
+  "exampleDe": "Du solltest dich nach der langen Reise ausruhen."
+ },
+ "w1477": {
+  "en": "play",
+  "exampleEn": "The children are playing in the garden.",
+  "exampleDe": "Die Kinder spielen im Garten.",
+  "de": "spielen (Spiel)"
+ },
+ "w1478": {
+  "en": "swim",
+  "exampleEn": "We swim in the lake every summer.",
+  "exampleDe": "Wir schwimmen jeden Sommer im See."
+ },
+ "w1479": {
+  "en": "jump",
+  "exampleEn": "The cat jumped onto the kitchen table.",
+  "exampleDe": "Die Katze sprang auf den Küchentisch."
+ },
+ "w1480": {
+  "en": "sleep",
+  "exampleEn": "The baby sleeps for twelve hours every night.",
+  "exampleDe": "Das Baby schläft jede Nacht zwölf Stunden."
+ },
+ "w1481": {
+  "en": "wake up",
+  "exampleEn": "I usually wake up at seven o'clock.",
+  "exampleDe": "Ich wache normalerweise um sieben Uhr auf.",
+  "acceptEn": [
+   "wake"
+  ]
+ },
+ "w1482": {
+  "en": "get up",
+  "exampleEn": "We get up early on weekdays.",
+  "exampleDe": "Wir stehen an Wochentagen früh auf.",
+  "acceptEn": [
+   "stand up"
+  ]
+ },
+ "w1483": {
+  "en": "seat",
+  "exampleEn": "She seated the little boy next to her.",
+  "exampleDe": "Sie setzte den kleinen Jungen neben sich.",
+  "acceptEn": [
+   "set"
+  ]
+ },
+ "w1484": {
+  "en": "put to bed",
+  "exampleEn": "My mother put the children to bed at eight.",
+  "exampleDe": "Meine Mutter brachte die Kinder um acht ins Bett."
+ },
+ "w1485": {
+  "en": "put",
+  "exampleEn": "Put the milk in the fridge, please.",
+  "exampleDe": "Stell die Milch bitte in den Kühlschrank.",
+  "acceptEn": [
+   "place",
+   "set"
+  ]
+ },
+ "w1486": {
+  "en": "carry",
+  "exampleEn": "He carried the heavy box up the stairs.",
+  "exampleDe": "Er trug die schwere Kiste die Treppe hinauf."
+ },
+ "w1487": {
+  "en": "bring",
+  "exampleEn": "Can you bring me a glass of water?",
+  "exampleDe": "Kannst du mir ein Glas Wasser bringen?"
+ },
+ "w1488": {
+  "en": "must",
+  "exampleEn": "You must finish your homework before dinner.",
+  "exampleDe": "Du musst deine Hausaufgaben vor dem Abendessen fertig machen.",
+  "acceptEn": [
+   "have to"
+  ],
+  "de": "müssen"
+ },
+ "w1489": {
+  "en": "can",
+  "exampleEn": "I can speak a little French.",
+  "exampleDe": "Ich kann ein wenig Französisch sprechen.",
+  "acceptEn": [
+   "be able to"
+  ]
+ },
+ "w1490": {
+  "en": "want",
+  "exampleEn": "Do you want a cup of tea?",
+  "exampleDe": "Willst du eine Tasse Tee?"
+ },
+ "w1491": {
+  "en": "know",
+  "exampleEn": "I don't know his new phone number.",
+  "exampleDe": "Ich weiß seine neue Telefonnummer nicht."
+ },
+ "w1492": {
+  "en": "know",
+  "exampleEn": "I know a great pizza place near here.",
+  "exampleDe": "Ich kenne hier in der Nähe ein tolles Pizza-Restaurant."
+ },
+ "w1493": {
+  "en": "think",
+  "exampleEn": "I think it will rain tomorrow.",
+  "exampleDe": "Ich denke, dass es morgen regnen wird."
+ },
+ "w1494": {
+  "en": "believe",
+  "exampleEn": "I believe she is telling the truth.",
+  "exampleDe": "Ich glaube, sie sagt die Wahrheit.",
+  "acceptEn": [
+   "think"
+  ]
+ },
+ "w1495": {
+  "en": "remember",
+  "exampleEn": "I still remember my first day at school.",
+  "exampleDe": "Ich erinnere mich noch an meinen ersten Schultag.",
+  "acceptEn": [
+   "remind"
+  ]
+ },
+ "w1496": {
+  "en": "forget",
+  "exampleEn": "Don't forget to lock the front door.",
+  "exampleDe": "Vergiss nicht, die Haustür abzuschließen."
+ },
+ "w1497": {
+  "en": "understand",
+  "exampleEn": "I don't understand this exercise at all.",
+  "exampleDe": "Ich verstehe diese Übung überhaupt nicht."
+ },
+ "w1498": {
+  "en": "grasp",
+  "exampleEn": "It took me a while to grasp the idea.",
+  "exampleDe": "Ich brauchte eine Weile, um die Idee zu begreifen.",
+  "acceptEn": [
+   "understand",
+   "comprehend"
+  ]
+ },
+ "w1499": {
+  "en": "ask",
+  "exampleEn": "May I ask you a personal question?",
+  "exampleDe": "Darf ich dir eine persönliche Frage stellen?"
+ },
+ "w1500": {
+  "en": "answer",
+  "exampleEn": "She answered all the questions correctly.",
+  "exampleDe": "Sie beantwortete alle Fragen richtig.",
+  "acceptEn": [
+   "reply",
+   "respond"
+  ]
+ },
+ "w1501": {
+  "mergeInto": "w1500"
+ },
+ "w1502": {
+  "en": "call",
+  "exampleEn": "I'll call you when I get home.",
+  "exampleDe": "Ich rufe dich an, wenn ich zu Hause bin.",
+  "acceptEn": [
+   "phone",
+   "ring"
+  ]
+ },
+ "w1503": {
+  "en": "chat",
+  "exampleEn": "We chatted about our holidays over coffee.",
+  "exampleDe": "Wir plauderten bei Kaffee über unsere Ferien.",
+  "acceptEn": [
+   "have a chat"
+  ]
+ },
+ "w1504": {
+  "en": "discuss",
+  "exampleEn": "We discussed the new plan for an hour.",
+  "exampleDe": "Wir diskutierten eine Stunde lang über den neuen Plan.",
+  "acceptEn": [
+   "debate"
+  ]
+ },
+ "w1505": {
+  "en": "argue",
+  "exampleEn": "The brothers often argue about small things.",
+  "exampleDe": "Die Brüder streiten oft über Kleinigkeiten.",
+  "acceptEn": [
+   "fight",
+   "quarrel"
+  ]
+ },
+ "w1506": {
+  "en": "help",
+  "exampleEn": "Could you help me with these heavy bags?",
+  "exampleDe": "Könntest du mir mit diesen schweren Taschen helfen?"
+ },
+ "w1507": {
+  "en": "look after",
+  "exampleEn": "She looks after her elderly mother at home.",
+  "exampleDe": "Sie pflegt ihre alte Mutter zu Hause.",
+  "acceptEn": [
+   "care for",
+   "take care of"
+  ]
+ },
+ "w1508": {
+  "en": "protect",
+  "exampleEn": "This cream protects your skin from the sun.",
+  "exampleDe": "Diese Creme schützt deine Haut vor der Sonne."
+ },
+ "w1509": {
+  "en": "defend",
+  "exampleEn": "The lawyers defended him in court.",
+  "exampleDe": "Die Anwälte verteidigten ihn vor Gericht."
+ },
+ "w1510": {
+  "en": "attack",
+  "exampleEn": "The dog suddenly attacked the postman.",
+  "exampleDe": "Der Hund griff den Briefträger plötzlich an."
+ },
+ "w1511": {
+  "en": "flee",
+  "exampleEn": "The thief fled when he saw the police car.",
+  "exampleDe": "Der Dieb floh, als er das Polizeiauto sah.",
+  "acceptEn": [
+   "run away",
+   "escape"
+  ]
+ },
+ "w1512": {
+  "en": "escape",
+  "exampleEn": "The prisoner escaped through a small window.",
+  "exampleDe": "Der Gefangene entkam durch ein kleines Fenster.",
+  "acceptEn": [
+   "get away"
+  ]
+ },
+ "w1513": {
+  "en": "look for",
+  "exampleEn": "I am looking for my keys again.",
+  "exampleDe": "Ich suche schon wieder meine Schlüssel.",
+  "acceptEn": [
+   "search for"
+  ]
+ },
+ "w1514": {
+  "en": "find",
+  "exampleEn": "I can't find my glasses anywhere.",
+  "exampleDe": "Ich kann meine Brille nirgends finden."
+ },
+ "w1515": {
+  "en": "lose",
+  "exampleEn": "Don't lose your ticket on the train.",
+  "exampleDe": "Verlier deine Fahrkarte nicht im Zug."
+ },
+ "w1516": {
+  "en": "win",
+  "exampleEn": "Our team won the match yesterday.",
+  "exampleDe": "Unsere Mannschaft hat gestern das Spiel gewonnen."
+ },
+ "w1517": {
+  "en": "achieve",
+  "exampleEn": "She worked hard to achieve her goal.",
+  "exampleDe": "Sie arbeitete hart, um ihr Ziel zu erreichen.",
+  "acceptEn": [
+   "reach"
+  ]
+ },
+ "w1518": {
+  "en": "manage",
+  "exampleEn": "She managed to finish the exam in time.",
+  "exampleDe": "Sie schaffte es, die Prüfung rechtzeitig zu beenden.",
+  "acceptEn": [
+   "make it"
+  ]
+ },
+ "w1519": {
+  "en": "try",
+  "exampleEn": "I will try to call you tonight.",
+  "exampleDe": "Ich werde versuchen, dich heute Abend anzurufen.",
+  "acceptEn": [
+   "attempt"
+  ]
+ },
+ "w1520": {
+  "en": "begin",
+  "exampleEn": "The film begins at eight o'clock.",
+  "exampleDe": "Der Film beginnt um acht Uhr.",
+  "acceptEn": [
+   "start"
+  ],
+  "de": "beginnen/anfangen"
+ },
+ "w1521": {
+  "mergeInto": "w1520"
+ },
+ "w1522": {
+  "en": "finish",
+  "exampleEn": "I finished my homework before dinner.",
+  "exampleDe": "Ich beendete meine Hausaufgaben vor dem Abendessen.",
+  "acceptEn": [
+   "end"
+  ]
+ },
+ "w1523": {
+  "en": "end",
+  "exampleEn": "The party ended at midnight.",
+  "exampleDe": "Die Party endete um Mitternacht.",
+  "acceptEn": [
+   "finish"
+  ]
+ },
+ "w1524": {
+  "en": "continue",
+  "exampleEn": "We will continue the discussion after lunch.",
+  "exampleDe": "Wir werden die Diskussion nach dem Mittagessen fortsetzen.",
+  "acceptEn": [
+   "carry on"
+  ]
+ },
+ "w1525": {
+  "en": "follow",
+  "exampleEn": "Please follow me to the waiting room.",
+  "exampleDe": "Bitte folgen Sie mir in den Wartebereich.",
+  "de": "folgen"
+ },
+ "w1526": {
+  "en": "stop",
+  "exampleEn": "The police stopped the car near the bridge.",
+  "exampleDe": "Die Polizei stoppte das Auto nahe der Brücke."
+ },
+ "w1527": {
+  "en": "change",
+  "exampleEn": "We need to change the date of the meeting.",
+  "exampleDe": "Wir müssen das Datum der Besprechung ändern."
+ },
+ "w1528": {
+  "en": "move",
+  "exampleEn": "Can you move your chair a little?",
+  "exampleDe": "Kannst du deinen Stuhl ein wenig bewegen?"
+ },
+ "w1529": {
+  "en": "turn",
+  "exampleEn": "Turn the handle to the right, please.",
+  "exampleDe": "Dreh den Griff bitte nach rechts.",
+  "acceptEn": [
+   "rotate"
+  ]
+ },
+ "w1530": {
+  "en": "come back",
+  "exampleEn": "She came back from holiday on Sunday.",
+  "exampleDe": "Sie kam am Sonntag aus dem Urlaub zurück.",
+  "acceptEn": [
+   "return"
+  ]
+ },
+ "w1531": {
+  "en": "go past",
+  "exampleEn": "We go past the bakery on our way to school.",
+  "exampleDe": "Wir gehen auf dem Weg zur Schule an der Bäckerei vorbei.",
+  "acceptEn": [
+   "pass by",
+   "pass"
+  ]
+ },
+ "w1532": {
+  "en": "stay",
+  "exampleEn": "We stayed at a small hotel near the beach.",
+  "exampleDe": "Wir blieben in einem kleinen Hotel in Strandnähe.",
+  "acceptEn": [
+   "remain"
+  ]
+ },
+ "w1533": {
+  "en": "die",
+  "exampleEn": "His grandfather died at the age of ninety.",
+  "exampleDe": "Sein Großvater starb im Alter von neunzig Jahren."
+ },
+ "w1534": {
+  "en": "be born",
+  "exampleEn": "I was born in a small town in Bavaria.",
+  "exampleDe": "Ich wurde in einer kleinen Stadt in Bayern geboren."
+ },
+ "w1535": {
+  "en": "grow",
+  "exampleEn": "These flowers grow very quickly in summer.",
+  "exampleDe": "Diese Blumen wachsen im Sommer sehr schnell."
+ },
+ "w1536": {
+  "en": "grow old",
+  "exampleEn": "People grow old faster when they live alone.",
+  "exampleDe": "Menschen altern schneller, wenn sie allein leben.",
+  "acceptEn": [
+   "age"
+  ]
+ },
+ "w1537": {
+  "en": "get married",
+  "exampleEn": "They got married in a small church last year.",
+  "exampleDe": "Sie haben letztes Jahr in einer kleinen Kirche geheiratet.",
+  "acceptEn": [
+   "marry"
+  ]
+ },
+ "w1538": {
+  "en": "get divorced",
+  "exampleEn": "My aunt got divorced after ten years of marriage.",
+  "exampleDe": "Meine Tante ließ sich nach zehn Jahren Ehe scheiden.",
+  "acceptEn": [
+   "divorce"
+  ]
+ },
+ "w1539": {
+  "en": "fall in love",
+  "exampleEn": "She fell in love with a musician from Canada.",
+  "exampleDe": "Sie verliebte sich in einen Musiker aus Kanada."
+ },
+ "w1540": {
+  "en": "love",
+  "exampleEn": "I love my family more than anything.",
+  "exampleDe": "Ich liebe meine Familie mehr als alles andere."
+ },
+ "w1541": {
+  "en": "hate",
+  "exampleEn": "He hates getting up early on Mondays.",
+  "exampleDe": "Er hasst es, montags früh aufzustehen."
+ },
+ "w1542": {
+  "en": "like",
+  "exampleEn": "I really like your new jacket.",
+  "exampleDe": "Deine neue Jacke gefällt mir wirklich gut.",
+  "acceptEn": [
+   "please"
+  ]
+ },
+ "w1543": {
+  "en": "delight",
+  "exampleEn": "The children's performance delighted the whole audience.",
+  "exampleDe": "Die Vorstellung der Kinder begeisterte das ganze Publikum.",
+  "acceptEn": [
+   "thrill"
+  ]
+ },
+ "w1544": {
+  "en": "interest",
+  "exampleEn": "This book might interest you.",
+  "exampleDe": "Dieses Buch könnte dich interessieren."
+ },
+ "w1545": {
+  "en": "disturb",
+  "exampleEn": "Please don't disturb me while I'm working.",
+  "exampleDe": "Bitte störe mich nicht, während ich arbeite.",
+  "acceptEn": [
+   "bother"
+  ]
+ },
+ "w1546": {
+  "en": "hurt",
+  "exampleEn": "My back hurts after the long drive.",
+  "exampleDe": "Mein Rücken tut nach der langen Fahrt weh.",
+  "acceptEn": [
+   "ache"
+  ]
+ },
+ "w1547": {
+  "en": "tire",
+  "exampleEn": "The long walk tired the children.",
+  "exampleDe": "Der lange Spaziergang ermüdete die Kinder.",
+  "acceptEn": [
+   "exhaust",
+   "wear out"
+  ]
+ },
+ "w1548": {
+  "en": "bore",
+  "exampleEn": "The long speech bored everyone in the room.",
+  "exampleDe": "Die lange Rede langweilte alle im Saal."
+ },
+ "w1549": {
+  "en": "entertain",
+  "exampleEn": "He entertained the guests with funny stories.",
+  "exampleDe": "Er unterhielt die Gäste mit lustigen Geschichten.",
+  "acceptEn": [
+   "amuse"
+  ]
+ },
+ "w1550": {
+  "en": "laugh",
+  "exampleEn": "We laughed a lot at his jokes.",
+  "exampleDe": "Wir lachten sehr über seine Witze."
+ },
+ "w1551": {
+  "en": "cry",
+  "exampleEn": "The baby cried all night long.",
+  "exampleDe": "Das Baby weinte die ganze Nacht."
+ },
+ "w1552": {
+  "en": "smile",
+  "exampleEn": "She smiled at me from across the street.",
+  "exampleDe": "Sie lächelte mir von der anderen Straßenseite zu."
+ },
+ "w1553": {
+  "en": "greet",
+  "exampleEn": "She greeted me with a warm smile.",
+  "exampleDe": "Sie begrüßte mich mit einem warmen Lächeln."
+ },
+ "w1554": {
+  "en": "say goodbye",
+  "exampleEn": "We said goodbye to our friends at the station.",
+  "exampleDe": "Wir verabschiedeten uns am Bahnhof von unseren Freunden.",
+  "acceptEn": [
+   "see off"
+  ]
+ },
+ "w1555": {
+  "en": "introduce",
+  "exampleEn": "Let me introduce you to my sister.",
+  "exampleDe": "Darf ich dir meine Schwester vorstellen?",
+  "acceptEn": [
+   "present"
+  ]
+ },
+ "w1556": {
+  "en": "visit",
+  "exampleEn": "We visited our grandparents last weekend.",
+  "exampleDe": "Wir besuchten unsere Großeltern am letzten Wochenende."
+ },
+ "w1557": {
+  "en": "receive",
+  "exampleEn": "The manager received the guests at the entrance.",
+  "exampleDe": "Der Manager empfing die Gäste am Eingang.",
+  "acceptEn": [
+   "welcome"
+  ]
+ },
+ "w1558": {
+  "en": "accept",
+  "exampleEn": "She accepted the job offer immediately.",
+  "exampleDe": "Sie nahm das Jobangebot sofort an."
+ },
+ "w1559": {
+  "en": "reject",
+  "exampleEn": "The bank rejected our loan application.",
+  "exampleDe": "Die Bank lehnte unseren Kreditantrag ab.",
+  "acceptEn": [
+   "refuse",
+   "decline",
+   "turn down"
+  ]
+ },
+ "w1560": {
+  "en": "allow",
+  "exampleEn": "My parents allow me to stay out until ten.",
+  "exampleDe": "Meine Eltern erlauben mir, bis zehn Uhr wegzubleiben.",
+  "acceptEn": [
+   "permit"
+  ]
+ },
+ "w1561": {
+  "en": "forbid",
+  "exampleEn": "My father forbade me to go out alone.",
+  "exampleDe": "Mein Vater verbot mir, allein auszugehen.",
+  "acceptEn": [
+   "ban",
+   "prohibit"
+  ]
+ },
+ "w1562": {
+  "en": "force",
+  "exampleEn": "The bad weather forced us to stay at home.",
+  "exampleDe": "Das schlechte Wetter zwang uns, zu Hause zu bleiben.",
+  "acceptEn": [
+   "make"
+  ]
+ },
+ "w1563": {
+  "en": "let",
+  "exampleEn": "My parents let me stay up late on Fridays.",
+  "exampleDe": "Meine Eltern lassen mich freitags lange aufbleiben.",
+  "acceptEn": [
+   "allow"
+  ]
+ },
+ "w1564": {
+  "en": "lend",
+  "exampleEn": "Could you lend me your pen for a minute?",
+  "exampleDe": "Könntest du mir für eine Minute deinen Stift leihen?",
+  "de": "leihen (verleihen)"
+ },
+ "w1565": {
+  "en": "ask for",
+  "exampleEn": "She asked for a glass of water.",
+  "exampleDe": "Sie bat um ein Glas Wasser.",
+  "acceptEn": [
+   "request"
+  ],
+  "de": "bitten (um)"
+ },
+ "w1566": {
+  "en": "give",
+  "exampleEn": "Can you give me the salt, please?",
+  "exampleDe": "Kannst du mir bitte das Salz geben?"
+ },
+ "w1567": {
+  "en": "send",
+  "exampleEn": "I sent the photos to my sister yesterday.",
+  "exampleDe": "Ich schickte meiner Schwester gestern die Fotos.",
+  "de": "senden/schicken"
+ },
+ "w1568": {
+  "mergeInto": "w1567"
+ },
+ "w1569": {
+  "en": "keep",
+  "exampleEn": "Where do you keep your old letters?",
+  "exampleDe": "Wo bewahrst du deine alten Briefe auf?",
+  "acceptEn": [
+   "store",
+   "save"
+  ]
+ },
+ "w1570": {
+  "en": "preserve",
+  "exampleEn": "We must preserve these old buildings for the future.",
+  "exampleDe": "Wir müssen diese alten Gebäude für die Zukunft erhalten.",
+  "acceptEn": [
+   "maintain",
+   "keep"
+  ],
+  "de": "erhalten (bewahren)"
+ },
+ "w1571": {
+  "en": "throw away",
+  "exampleEn": "Please throw away that empty bottle.",
+  "exampleDe": "Bitte wirf die leere Flasche weg.",
+  "acceptEn": [
+   "throw out",
+   "discard"
+  ]
+ },
+ "w1572": {
+  "en": "break",
+  "exampleEn": "Be careful, or you will break the glass.",
+  "exampleDe": "Sei vorsichtig, sonst zerbrichst du das Glas.",
+  "acceptEn": [
+   "smash"
+  ]
+ },
+ "w1573": {
+  "en": "repair",
+  "exampleEn": "The mechanic repaired our car in two hours.",
+  "exampleDe": "Der Mechaniker reparierte unser Auto in zwei Stunden.",
+  "acceptEn": [
+   "fix"
+  ]
+ },
+ "w1574": {
+  "mergeInto": "w1573"
+ },
+ "w1575": {
+  "en": "build",
+  "exampleEn": "They are building a new school near the park.",
+  "exampleDe": "Sie bauen eine neue Schule in der Nähe des Parks."
+ },
+ "w1576": {
+  "en": "destroy",
+  "exampleEn": "The fire destroyed the whole old barn.",
+  "exampleDe": "Das Feuer zerstörte die ganze alte Scheune."
+ },
+ "w1577": {
+  "en": "create",
+  "exampleEn": "The artist created a beautiful new sculpture.",
+  "exampleDe": "Der Künstler schuf eine wunderschöne neue Skulptur."
+ },
+ "w1578": {
+  "en": "invent",
+  "exampleEn": "Who invented the first telephone?",
+  "exampleDe": "Wer erfand das erste Telefon?"
+ },
+ "w1579": {
+  "en": "design",
+  "exampleEn": "She designed the new website for our company.",
+  "exampleDe": "Sie entwarf die neue Website für unsere Firma."
+ },
+ "w1580": {
+  "en": "print",
+  "exampleEn": "Could you print this page for me?",
+  "exampleDe": "Könntest du diese Seite für mich drucken?"
+ },
+ "w1581": {
+  "en": "copy",
+  "exampleEn": "Please copy the table into your notebook.",
+  "exampleDe": "Bitte kopiere die Tabelle in dein Heft."
+ },
+ "w1582": {
+  "en": "stick",
+  "exampleEn": "Stick the photo in the middle of the page.",
+  "exampleDe": "Klebe das Foto in die Mitte der Seite.",
+  "acceptEn": [
+   "glue",
+   "paste"
+  ]
+ },
+ "w1583": {
+  "en": "cut",
+  "exampleEn": "Cut the vegetables into small pieces.",
+  "exampleDe": "Schneide das Gemüse in kleine Stücke."
+ },
+ "w1584": {
+  "en": "dry",
+  "exampleEn": "The sun dried our clothes in an hour.",
+  "exampleDe": "Die Sonne trocknete unsere Wäsche in einer Stunde."
+ },
+ "w1585": {
+  "en": "sort",
+  "exampleEn": "Please sort the papers by date.",
+  "exampleDe": "Bitte ordne die Papiere nach dem Datum.",
+  "acceptEn": [
+   "arrange",
+   "order"
+  ]
+ },
+ "w1586": {
+  "en": "fill",
+  "exampleEn": "Fill the kettle with cold water, please.",
+  "exampleDe": "Füll den Wasserkocher bitte mit kaltem Wasser."
+ },
+ "w1587": {
+  "en": "empty",
+  "exampleEn": "We emptied the garage on Saturday morning.",
+  "exampleDe": "Wir leerten die Garage am Samstagmorgen."
+ },
+ "w1588": {
+  "en": "connect",
+  "exampleEn": "Connect the printer to your computer first.",
+  "exampleDe": "Verbinde den Drucker zuerst mit deinem Computer.",
+  "acceptEn": [
+   "link",
+   "join"
+  ]
+ },
+ "w1589": {
+  "en": "disconnect",
+  "exampleEn": "Please disconnect the cable before cleaning the computer.",
+  "exampleDe": "Bitte trenne das Kabel, bevor du den Computer reinigst.",
+  "acceptEn": [
+   "separate",
+   "detach"
+  ]
+ },
+ "w1590": {
+  "en": "work",
+  "exampleEn": "The lift is not working today.",
+  "exampleDe": "Der Aufzug funktioniert heute nicht.",
+  "acceptEn": [
+   "function"
+  ]
+ },
+ "w1591": {
+  "en": "fail",
+  "exampleEn": "The brakes failed on the steep hill.",
+  "exampleDe": "Die Bremsen versagten am steilen Hügel.",
+  "acceptEn": [
+   "break down"
+  ]
+ },
+ "w1592": {
+  "en": "measure",
+  "exampleEn": "The tailor measured my arms and shoulders.",
+  "exampleDe": "Der Schneider maß meine Arme und Schultern."
+ },
+ "w1593": {
+  "en": "weigh",
+  "exampleEn": "The suitcase weighs more than twenty kilos.",
+  "exampleDe": "Der Koffer wiegt mehr als zwanzig Kilo."
+ },
+ "w1594": {
+  "en": "count",
+  "exampleEn": "The little boy can count to twenty now.",
+  "exampleDe": "Der kleine Junge kann jetzt bis zwanzig zählen.",
+  "de": "zählen"
+ },
+ "w1595": {
+  "en": "calculate",
+  "exampleEn": "Can you calculate the total price for me?",
+  "exampleDe": "Kannst du den Gesamtpreis für mich berechnen?",
+  "acceptEn": [
+   "work out"
+  ]
+ },
+ "w1596": {
+  "en": "add",
+  "exampleEn": "Add these two numbers and tell me the result.",
+  "exampleDe": "Addiere diese beiden Zahlen und nenne mir das Ergebnis.",
+  "acceptEn": [
+   "add up"
+  ]
+ },
+ "w1597": {
+  "en": "subtract",
+  "exampleEn": "Subtract five from twelve and you get seven.",
+  "exampleDe": "Subtrahiere fünf von zwölf und du erhältst sieben.",
+  "acceptEn": [
+   "take away"
+  ]
+ },
+ "w1598": {
+  "en": "multiply",
+  "exampleEn": "Multiply the length by the width to get the area.",
+  "exampleDe": "Multipliziere die Länge mit der Breite, um die Fläche zu erhalten."
+ },
+ "w1599": {
+  "en": "divide",
+  "exampleEn": "If you divide twelve by three, you get four.",
+  "exampleDe": "Wenn du zwölf durch drei teilst, erhältst du vier.",
+  "de": "teilen (Mathematik)"
+ },
+ "w1600": {
+  "en": "compare",
+  "exampleEn": "Let's compare the prices of the two hotels.",
+  "exampleDe": "Vergleichen wir die Preise der beiden Hotels."
+ },
+ "w1601": {
+  "en": "choose",
+  "exampleEn": "It was hard to choose between the two dresses.",
+  "exampleDe": "Es war schwer, zwischen den beiden Kleidern zu wählen.",
+  "acceptEn": [
+   "select"
+  ]
+ },
+ "w1602": {
+  "en": "pick",
+  "exampleEn": "You can pick any book you like from the shelf.",
+  "exampleDe": "Du kannst dir aus dem Regal jedes Buch aussuchen, das dir gefällt.",
+  "acceptEn": [
+   "choose",
+   "select"
+  ]
+ },
+ "w1603": {
+  "en": "decide",
+  "exampleEn": "We decided to stay at home this weekend.",
+  "exampleDe": "Wir entschieden uns, dieses Wochenende zu Hause zu bleiben."
+ },
+ "w1604": {
+  "en": "solve",
+  "exampleEn": "The students solved the difficult problem together.",
+  "exampleDe": "Die Schüler lösten die schwierige Aufgabe gemeinsam.",
+  "acceptEn": [
+   "resolve"
+  ]
+ },
+ "w1605": {
+  "mergeInto": "w1604"
+ },
+ "w1606": {
+  "en": "explain",
+  "exampleEn": "The teacher explained the rule once more.",
+  "exampleDe": "Die Lehrerin erklärte die Regel noch einmal."
+ },
+ "w1607": {
+  "en": "describe",
+  "exampleEn": "Can you describe the man you saw?",
+  "exampleDe": "Kannst du den Mann beschreiben, den du gesehen hast?"
+ },
+ "w1608": {
+  "en": "tell",
+  "exampleEn": "My grandfather told us stories about his childhood.",
+  "exampleDe": "Mein Großvater erzählte uns Geschichten aus seiner Kindheit.",
+  "acceptEn": [
+   "narrate"
+  ]
+ },
+ "w1609": {
+  "en": "translate",
+  "exampleEn": "Could you translate this email into German?",
+  "exampleDe": "Könntest du diese E-Mail ins Deutsche übersetzen?"
+ },
+ "w1610": {
+  "en": "correct",
+  "exampleEn": "Please correct the mistakes in your exercise.",
+  "exampleDe": "Bitte korrigiere die Fehler in deiner Übung."
+ },
+ "w1611": {
+  "en": "repeat",
+  "exampleEn": "Could you repeat the sentence more slowly?",
+  "exampleDe": "Könntest du den Satz langsamer wiederholen?"
+ },
+ "w1612": {
+  "en": "practise",
+  "exampleEn": "You need to practise your spelling every day.",
+  "exampleDe": "Du musst jeden Tag deine Rechtschreibung üben.",
+  "acceptEn": [
+   "practice"
+  ]
+ },
+ "w1613": {
+  "en": "improve",
+  "exampleEn": "Her English has improved a lot this year.",
+  "exampleDe": "Ihr Englisch hat sich dieses Jahr sehr verbessert."
+ },
+ "w1614": {
+  "en": "worsen",
+  "exampleEn": "His health worsened after the accident.",
+  "exampleDe": "Sein Gesundheitszustand verschlechterte sich nach dem Unfall.",
+  "acceptEn": [
+   "get worse",
+   "make worse"
+  ]
+ },
+ "w1615": {
+  "en": "increase",
+  "exampleEn": "The company increased the price of its products.",
+  "exampleDe": "Das Unternehmen erhöhte den Preis seiner Produkte.",
+  "acceptEn": [
+   "raise"
+  ]
+ },
+ "w1616": {
+  "en": "decrease",
+  "exampleEn": "We need to decrease our costs this year.",
+  "exampleDe": "Wir müssen unsere Kosten dieses Jahr verringern.",
+  "acceptEn": [
+   "reduce",
+   "lower"
+  ]
+ },
+ "w1617": {
+  "en": "reduce",
+  "exampleEn": "The shop reduced its prices by ten percent.",
+  "exampleDe": "Das Geschäft reduzierte seine Preise um zehn Prozent.",
+  "acceptEn": [
+   "cut",
+   "decrease"
+  ]
+ },
+ "w1618": {
+  "en": "maintain",
+  "exampleEn": "It is important to maintain the old traditions.",
+  "exampleDe": "Es ist wichtig, die alten Traditionen zu erhalten.",
+  "acceptEn": [
+   "keep",
+   "preserve"
+  ],
+  "de": "erhalten (aufrechterhalten)"
+ },
+ "w1619": {
+  "en": "hold up",
+  "exampleEn": "The old wall is held up by wooden beams.",
+  "exampleDe": "Die alte Wand wird von Holzbalken gestützt.",
+  "acceptEn": [
+   "support",
+   "prop up"
+  ]
+ },
+ "w1620": {
+  "en": "support",
+  "exampleEn": "Her family supported her during the difficult time.",
+  "exampleDe": "Ihre Familie unterstützte sie in der schwierigen Zeit."
+ },
+ "w1621": {
+  "en": "work together",
+  "exampleEn": "The two departments work together on the new project.",
+  "exampleDe": "Die beiden Abteilungen arbeiten beim neuen Projekt zusammen.",
+  "acceptEn": [
+   "cooperate",
+   "collaborate"
+  ]
+ },
+ "w1622": {
+  "en": "take part",
+  "exampleEn": "More than fifty students took part in the race.",
+  "exampleDe": "Mehr als fünfzig Schüler nahmen an dem Rennen teil.",
+  "acceptEn": [
+   "participate",
+   "join in"
+  ]
+ },
+ "w1623": {
+  "en": "organise",
+  "exampleEn": "She organised the whole trip by herself.",
+  "exampleDe": "Sie organisierte die ganze Reise ganz allein.",
+  "acceptEn": [
+   "organize"
+  ]
+ },
+ "w1624": {
+  "en": "plan",
+  "exampleEn": "We are planning a surprise party for Tom.",
+  "exampleDe": "Wir planen eine Überraschungsparty für Tom."
+ },
+ "w1625": {
+  "en": "prepare",
+  "exampleEn": "I need to prepare for tomorrow's exam.",
+  "exampleDe": "Ich muss mich auf die morgige Prüfung vorbereiten."
+ },
+ "w1626": {
+  "en": "celebrate",
+  "exampleEn": "We celebrated my mother's birthday at a restaurant.",
+  "exampleDe": "Wir feierten den Geburtstag meiner Mutter in einem Restaurant."
+ },
+ "w1627": {
+  "mergeInto": "w1626"
+ },
+ "w1628": {
+  "en": "thank",
+  "exampleEn": "I thanked her for the lovely present.",
+  "exampleDe": "Ich dankte ihr für das schöne Geschenk."
+ },
+ "w1629": {
+  "en": "forgive",
+  "exampleEn": "Please forgive me for being so late.",
+  "exampleDe": "Bitte verzeih mir, dass ich so spät bin.",
+  "acceptEn": [
+   "pardon",
+   "excuse"
+  ]
+ },
+ "w1630": {
+  "en": "excuse",
+  "exampleEn": "Please excuse my late arrival.",
+  "exampleDe": "Bitte entschuldige meine Verspätung.",
+  "acceptEn": [
+   "pardon",
+   "forgive"
+  ]
+ },
+ "w1631": {
+  "en": "promise",
+  "exampleEn": "I promise I will call you tonight.",
+  "exampleDe": "Ich verspreche, dass ich dich heute Abend anrufe."
+ },
+ "w1632": {
+  "en": "fulfil",
+  "exampleEn": "She worked hard to fulfil her dream of becoming a doctor.",
+  "exampleDe": "Sie arbeitete hart, um sich ihren Traum vom Arztberuf zu erfüllen.",
+  "acceptEn": [
+   "fulfill"
+  ]
+ },
+ "w1633": {
+  "en": "lie",
+  "exampleEn": "He lied to his parents about the broken window.",
+  "exampleDe": "Er log seine Eltern wegen des zerbrochenen Fensters an.",
+  "acceptEn": [
+   "tell a lie"
+  ]
+ },
+ "w1634": {
+  "en": "deceive",
+  "exampleEn": "The salesman deceived us about the real price.",
+  "exampleDe": "Der Verkäufer täuschte uns über den wahren Preis.",
+  "acceptEn": [
+   "fool",
+   "trick"
+  ]
+ },
+ "w1635": {
+  "en": "steal",
+  "exampleEn": "Someone stole my bike outside the library.",
+  "exampleDe": "Jemand stahl mein Fahrrad vor der Bibliothek."
+ },
+ "w1636": {
+  "en": "kill",
+  "exampleEn": "The heavy frost killed all our young plants.",
+  "exampleDe": "Der starke Frost tötete alle unsere jungen Pflanzen."
+ },
+ "w1637": {
+  "en": "heal",
+  "exampleEn": "Time heals all wounds, they say.",
+  "exampleDe": "Die Zeit heilt alle Wunden, sagt man."
+ },
+ "w1638": {
+  "en": "recover",
+  "exampleEn": "He slowly recovered after the long illness.",
+  "exampleDe": "Nach der langen Krankheit gesundete er nur langsam.",
+  "acceptEn": [
+   "get well",
+   "heal"
+  ]
+ },
+ "w1639": {
+  "en": "rescue",
+  "exampleEn": "The firemen rescued the family from the burning house.",
+  "exampleDe": "Die Feuerwehrleute retteten die Familie aus dem brennenden Haus.",
+  "acceptEn": [
+   "save"
+  ]
+ },
+ "w1640": {
+  "mergeInto": "w1639"
+ },
+ "w1641": {
+  "en": "accompany",
+  "exampleEn": "Her father accompanied her to the station.",
+  "exampleDe": "Ihr Vater begleitete sie zum Bahnhof.",
+  "acceptEn": [
+   "go with",
+   "escort"
+  ]
+ },
+ "w1642": {
+  "en": "chase",
+  "exampleEn": "The dog chased the cat across the garden.",
+  "exampleDe": "Der Hund verfolgte die Katze durch den Garten.",
+  "acceptEn": [
+   "pursue",
+   "follow"
+  ]
+ },
+ "w1643": {
+  "mergeInto": "w1517"
+ },
+ "w1644": {
+  "en": "overcome",
+  "exampleEn": "She overcame her fear of flying at last.",
+  "exampleDe": "Endlich überwand sie ihre Angst vor dem Fliegen."
+ },
+ "w1645": {
+  "en": "compete",
+  "exampleEn": "Small shops find it hard to compete with supermarkets.",
+  "exampleDe": "Kleine Läden können nur schwer mit Supermärkten konkurrieren."
+ },
+ "w1646": {
+  "en": "draw",
+  "exampleEn": "Our team drew the final on Saturday.",
+  "exampleDe": "Unsere Mannschaft spielte das Finale am Samstag unentschieden.",
+  "acceptEn": [
+   "tie"
+  ]
+ },
+ "w1647": {
+  "en": "bet",
+  "exampleEn": "I bet ten pounds on the red horse.",
+  "exampleDe": "Ich wettete zehn Pfund auf das rote Pferd."
+ },
+ "w1648": {
+  "en": "risk",
+  "exampleEn": "You risk missing the train if you leave now.",
+  "exampleDe": "Du riskierst, den Zug zu verpassen, wenn du jetzt gehst."
+ },
+ "w1649": {
+  "en": "make an effort",
+  "exampleEn": "You must make an effort to improve your English.",
+  "exampleDe": "Du musst dich anstrengen, um dein Englisch zu verbessern.",
+  "acceptEn": [
+   "try hard"
+  ]
+ },
+ "w1650": {
+  "en": "give up",
+  "exampleEn": "Don't give up because you are almost there.",
+  "exampleDe": "Gib nicht auf, denn du hast es fast geschafft.",
+  "acceptEn": [
+   "quit",
+   "surrender"
+  ]
+ },
+ "w1651": {
+  "en": "relax",
+  "exampleEn": "I like to relax with a good book.",
+  "exampleDe": "Ich entspanne mich gern mit einem guten Buch."
+ },
+ "w1652": {
+  "en": "enjoy",
+  "exampleEn": "We really enjoyed our walk in the forest.",
+  "exampleDe": "Wir genossen unseren Spaziergang im Wald sehr."
+ },
+ "w1653": {
+  "en": "have fun",
+  "exampleEn": "We had a lot of fun at the party.",
+  "exampleDe": "Wir haben uns auf der Party sehr amüsiert.",
+  "acceptEn": [
+   "enjoy yourself"
+  ]
+ },
+ "w1654": {
+  "en": "be bored",
+  "exampleEn": "I was bored during the long film.",
+  "exampleDe": "Mir war während des langen Films langweilig.",
+  "acceptEn": [
+   "get bored"
+  ]
+ },
+ "w1655": {
+  "en": "get angry",
+  "exampleEn": "She got angry when he arrived an hour late.",
+  "exampleDe": "Sie ärgerte sich, als er eine Stunde zu spät kam.",
+  "acceptEn": [
+   "get annoyed",
+   "be annoyed"
+  ]
+ },
+ "w1656": {
+  "en": "be happy",
+  "exampleEn": "I am very happy about your good news.",
+  "exampleDe": "Ich freue mich sehr über deine gute Nachricht.",
+  "acceptEn": [
+   "be glad",
+   "be pleased"
+  ]
+ },
+ "w1657": {
+  "en": "be surprised",
+  "exampleEn": "I was surprised to see him at the party.",
+  "exampleDe": "Ich wunderte mich, ihn auf der Party zu sehen.",
+  "acceptEn": [
+   "be amazed"
+  ]
+ },
+ "w1658": {
+  "en": "be startled",
+  "exampleEn": "I was startled by the loud noise.",
+  "exampleDe": "Ich erschrak über das laute Geräusch.",
+  "acceptEn": [
+   "be scared",
+   "be frightened"
+  ]
+ },
+ "w1659": {
+  "en": "worry",
+  "exampleEn": "Don't worry about the exam because you will do fine.",
+  "exampleDe": "Mach dir keine Sorgen um die Prüfung, denn du wirst es gut machen.",
+  "acceptEn": [
+   "be worried"
+  ]
+ },
+ "w1660": {
+  "en": "calm down",
+  "exampleEn": "Take a deep breath and calm down.",
+  "exampleDe": "Atme tief durch und beruhige dich."
+ },
+ "w1661": {
+  "en": "get used to",
+  "exampleEn": "I am still getting used to the new job.",
+  "exampleDe": "Ich gewöhne mich noch an die neue Arbeit.",
+  "acceptEn": [
+   "get accustomed to"
+  ]
+ },
+ "w1662": {
+  "en": "adapt",
+  "exampleEn": "Children adapt quickly to a new school.",
+  "exampleDe": "Kinder passen sich schnell an eine neue Schule an.",
+  "acceptEn": [
+   "adjust"
+  ]
+ },
+ "w1663": {
+  "en": "develop",
+  "exampleEn": "The small village has developed into a busy town.",
+  "exampleDe": "Das kleine Dorf hat sich zu einer geschäftigen Stadt entwickelt.",
+  "acceptEn": [
+   "evolve"
+  ]
+ },
+ "w1664": {
+  "mergeInto": "w1663"
+ },
+ "w1665": {
+  "en": "appear",
+  "exampleEn": "A strange man appeared at the door.",
+  "exampleDe": "Ein fremder Mann erschien an der Tür."
+ },
+ "w1666": {
+  "en": "disappear",
+  "exampleEn": "The sun disappeared behind the clouds.",
+  "exampleDe": "Die Sonne verschwand hinter den Wolken.",
+  "acceptEn": [
+   "vanish"
+  ]
+ },
+ "w1667": {
+  "en": "exist",
+  "exampleEn": "Some people believe that ghosts exist.",
+  "exampleDe": "Manche Menschen glauben, dass Geister existieren."
+ },
+ "w1668": {
+  "en": "happen",
+  "exampleEn": "What happened to your car last night?",
+  "exampleDe": "Was ist gestern Abend mit deinem Auto passiert?",
+  "de": "geschehen/passieren"
+ },
+ "w1669": {
+  "mergeInto": "w1668"
+ },
+ "w1670": {
+  "en": "result",
+  "exampleEn": "The problems resulted from a lack of communication.",
+  "exampleDe": "Die Probleme ergaben sich aus einem Mangel an Kommunikation.",
+  "acceptEn": [
+   "arise"
+  ]
+ },
+ "w1671": {
+  "en": "seem",
+  "exampleEn": "You seem very tired after the long trip.",
+  "exampleDe": "Du scheinst nach der langen Reise sehr müde zu sein.",
+  "acceptEn": [
+   "appear",
+   "look"
+  ]
+ },
+ "w1672": {
+  "en": "mean",
+  "exampleEn": "What does this word mean in German?",
+  "exampleDe": "Was bedeutet dieses Wort auf Deutsch?"
+ },
+ "w1673": {
+  "en": "be worth",
+  "exampleEn": "This old painting is worth a fortune.",
+  "exampleDe": "Dieses alte Gemälde ist ein Vermögen wert."
+ },
+ "w1674": {
+  "en": "cost",
+  "exampleEn": "These shoes cost more than I expected.",
+  "exampleDe": "Diese Schuhe kosten mehr, als ich erwartet hatte."
+ },
+ "w1675": {
+  "en": "last",
+  "exampleEn": "The journey lasts about two hours.",
+  "exampleDe": "Die Fahrt dauert etwa zwei Stunden.",
+  "acceptEn": [
+   "take"
+  ]
+ },
+ "w1676": {
+  "en": "be missing",
+  "exampleEn": "One page is missing from the report.",
+  "exampleDe": "In dem Bericht fehlt eine Seite.",
+  "acceptEn": [
+   "be absent"
+  ]
+ },
+ "w1677": {
+  "en": "be left over",
+  "exampleEn": "Some food was left over after the party.",
+  "exampleDe": "Nach der Party blieb etwas Essen übrig.",
+  "acceptEn": [
+   "remain"
+  ]
+ },
+ "w1678": {
+  "en": "be enough",
+  "exampleEn": "Two hours should be enough for this task.",
+  "exampleDe": "Zwei Stunden sollten für diese Aufgabe genügen.",
+  "acceptEn": [
+   "suffice"
+  ]
+ },
+ "w1679": {
+  "en": "feel like",
+  "exampleEn": "I don't feel like going out tonight.",
+  "exampleDe": "Ich habe heute Abend keine Lust, auszugehen.",
+  "acceptEn": [
+   "fancy"
+  ]
+ },
+ "w1680": {
+  "en": "itch",
+  "exampleEn": "The wool sweater makes my skin itch.",
+  "exampleDe": "Der Wollpullover lässt meine Haut jucken.",
+  "de": "jucken"
+ },
+ "w1681": {
+  "en": "burn",
+  "exampleEn": "The campfire burned brightly all night.",
+  "exampleDe": "Das Lagerfeuer brannte die ganze Nacht hell."
+ },
+ "w1682": {
+  "en": "smell",
+  "exampleEn": "These flowers smell wonderful in the morning.",
+  "exampleDe": "Diese Blumen riechen morgens wunderbar."
+ },
+ "w1683": {
+  "en": "touch",
+  "exampleEn": "Please do not touch the paintings in the museum.",
+  "exampleDe": "Bitte berühren Sie die Gemälde im Museum nicht."
+ },
+ "w1684": {
+  "en": "feel",
+  "exampleEn": "I feel much better after a good sleep.",
+  "exampleDe": "Ich fühle mich nach einem guten Schlaf viel besser."
+ },
+ "w1685": {
+  "en": "notice",
+  "exampleEn": "I didn't notice the new painting on the wall.",
+  "exampleDe": "Ich bemerkte das neue Gemälde an der Wand nicht."
+ },
+ "w1686": {
+  "en": "perceive",
+  "exampleEn": "The human eye can perceive many different colours.",
+  "exampleDe": "Das menschliche Auge kann viele verschiedene Farben wahrnehmen.",
+  "acceptEn": [
+   "sense",
+   "notice"
+  ]
+ },
+ "w1687": {
+  "en": "imagine",
+  "exampleEn": "Imagine a small house by the sea.",
+  "exampleDe": "Stell dir ein kleines Haus am Meer vor."
+ },
+ "w1688": {
+  "en": "dream",
+  "exampleEn": "I often dream about travelling around the world.",
+  "exampleDe": "Ich träume oft davon, um die Welt zu reisen."
+ },
+ "w1689": {
+  "en": "wish",
+  "exampleEn": "I wish you good luck in your new job.",
+  "exampleDe": "Ich wünsche dir viel Glück bei deinem neuen Job."
+ },
+ "w1690": {
+  "en": "hope",
+  "exampleEn": "I hope you feel better soon.",
+  "exampleDe": "Ich hoffe, du fühlst dich bald besser.",
+  "de": "hoffen"
+ },
+ "w1691": {
+  "en": "fear",
+  "exampleEn": "Many people fear speaking in public.",
+  "exampleDe": "Viele Menschen fürchten es, vor anderen zu sprechen.",
+  "acceptEn": [
+   "be afraid of"
+  ]
+ },
+ "w1692": {
+  "en": "doubt",
+  "exampleEn": "I doubt that he will come tonight.",
+  "exampleDe": "Ich zweifle daran, dass er heute Abend kommt."
+ },
+ "w1693": {
+  "en": "trust",
+  "exampleEn": "I trust my best friend completely.",
+  "exampleDe": "Ich vertraue meiner besten Freundin völlig.",
+  "acceptEn": [
+   "rely on"
+  ]
+ },
+ "w1694": {
+  "en": "reflect",
+  "exampleEn": "She reflected on her decision for a long time.",
+  "exampleDe": "Sie dachte lange über ihre Entscheidung nach.",
+  "acceptEn": [
+   "think",
+   "think about"
+  ]
+ },
+ "w1695": {
+  "en": "meditate",
+  "exampleEn": "He meditates for ten minutes every morning.",
+  "exampleDe": "Er meditiert jeden Morgen zehn Minuten."
+ },
+ "w1696": {
+  "en": "memorise",
+  "exampleEn": "The students had to memorise a long poem.",
+  "exampleDe": "Die Schüler mussten ein langes Gedicht auswendig lernen.",
+  "acceptEn": [
+   "memorize",
+   "learn by heart"
+  ]
+ },
+ "w1697": {
+  "en": "investigate",
+  "exampleEn": "The police are investigating the accident.",
+  "exampleDe": "Die Polizei untersucht den Unfall.",
+  "acceptEn": [
+   "examine"
+  ]
+ },
+ "w1698": {
+  "en": "discover",
+  "exampleEn": "We discovered a lovely little café by chance.",
+  "exampleDe": "Wir entdeckten zufällig ein hübsches kleines Café."
+ },
+ "w1699": {
+  "en": "produce",
+  "exampleEn": "This region produces excellent wine and cheese.",
+  "exampleDe": "Diese Region produziert ausgezeichneten Wein und Käse."
+ },
+ "w1700": {
+  "en": "manufacture",
+  "exampleEn": "The company manufactures parts for electric cars.",
+  "exampleDe": "Die Firma stellt Teile für Elektroautos her.",
+  "acceptEn": [
+   "produce",
+   "make"
+  ]
+ },
+ "w1701": {
+  "en": "negotiate",
+  "exampleEn": "They negotiated a new contract with the supplier.",
+  "exampleDe": "Sie verhandelten mit dem Lieferanten über einen neuen Vertrag."
+ },
+ "w1702": {
+  "en": "agree on",
+  "exampleEn": "We agreed on a price for the old car.",
+  "exampleDe": "Wir vereinbarten einen Preis für das alte Auto.",
+  "acceptEn": [
+   "agree",
+   "arrange"
+  ]
+ },
+ "w1703": {
+  "en": "sign",
+  "exampleEn": "Please sign your name at the bottom of the page.",
+  "exampleDe": "Bitte unterschreiben Sie unten auf der Seite."
+ },
+ "w1704": {
+  "en": "hang up",
+  "exampleEn": "Please hang up your coat behind the door.",
+  "exampleDe": "Bitte hänge deinen Mantel hinter der Tür auf.",
+  "acceptEn": [
+   "hang"
+  ]
+ },
+ "w1705": {
+  "en": "take down",
+  "exampleEn": "We took down the old pictures from the wall.",
+  "exampleDe": "Wir hängten die alten Bilder von der Wand ab."
+ },
+ "w1706": {
+  "en": "observe",
+  "exampleEn": "The scientists observed the birds for several weeks.",
+  "exampleDe": "Die Wissenschaftler beobachteten die Vögel mehrere Wochen lang.",
+  "acceptEn": [
+   "watch"
+  ]
+ },
+ "w1707": {
+  "en": "look at",
+  "exampleEn": "She looked at the painting for a long time.",
+  "exampleDe": "Sie betrachtete das Gemälde lange.",
+  "acceptEn": [
+   "contemplate",
+   "view"
+  ]
+ },
+ "w1708": {
+  "en": "guard",
+  "exampleEn": "Two dogs guard the farm at night.",
+  "exampleDe": "Zwei Hunde bewachen nachts die Farm.",
+  "acceptEn": [
+   "watch over"
+  ]
+ },
+ "w1709": {
+  "en": "charge",
+  "exampleEn": "The mechanic charged me eighty pounds for the repair.",
+  "exampleDe": "Der Mechaniker kassierte achtzig Pfund für die Reparatur.",
+  "acceptEn": [
+   "collect"
+  ]
+ },
+ "w1710": {
+  "en": "share",
+  "exampleEn": "The two sisters share a small flat in London.",
+  "exampleDe": "Die beiden Schwestern teilen sich eine kleine Wohnung in London."
+ },
+ "w1711": {
+  "en": "hand out",
+  "exampleEn": "The teacher handed out the new books to the class.",
+  "exampleDe": "Die Lehrerin verteilte die neuen Bücher an die Klasse.",
+  "acceptEn": [
+   "distribute",
+   "share out"
+  ]
+ },
+ "w1712": {
+  "en": "save",
+  "exampleEn": "We are saving money for a trip to Scotland.",
+  "exampleDe": "Wir sparen Geld für eine Reise nach Schottland.",
+  "acceptEn": [
+   "save up"
+  ]
+ },
+ "w1713": {
+  "en": "spend",
+  "exampleEn": "She spends too much money on clothes.",
+  "exampleDe": "Sie gibt zu viel Geld für Kleidung aus."
+ },
+ "w1714": {
+  "en": "invest",
+  "exampleEn": "They invested all their savings in the new business.",
+  "exampleDe": "Sie investierten all ihre Ersparnisse in das neue Geschäft."
+ },
+ "w1715": {
+  "en": "rent",
+  "exampleEn": "They rent a small house near the sea.",
+  "exampleDe": "Sie mieten ein kleines Haus in Meernähe.",
+  "acceptEn": [
+   "hire",
+   "let"
+  ]
+ },
+ "w1716": {
+  "en": "hire",
+  "exampleEn": "The company hired three new engineers last month.",
+  "exampleDe": "Die Firma stellte letzten Monat drei neue Ingenieure ein.",
+  "acceptEn": [
+   "employ",
+   "take on"
+  ]
+ },
+ "w1717": {
+  "en": "dismiss",
+  "exampleEn": "The company dismissed two workers last week.",
+  "exampleDe": "Die Firma entließ letzte Woche zwei Mitarbeiter.",
+  "acceptEn": [
+   "fire",
+   "sack"
+  ]
+ },
+ "w1718": {
+  "en": "retire",
+  "exampleEn": "My father retired at the age of sixty-five.",
+  "exampleDe": "Mein Vater ging mit fünfundsechzig in Rente."
+ },
+ "w1719": {
+  "en": "bring up",
+  "exampleEn": "It is not easy to bring up children well.",
+  "exampleDe": "Es ist nicht leicht, Kinder gut zu erziehen.",
+  "acceptEn": [
+   "raise",
+   "educate"
+  ]
+ },
+ "w1720": {
+  "en": "raise",
+  "exampleEn": "My grandparents raised five children on a small farm.",
+  "exampleDe": "Meine Großeltern zogen fünf Kinder auf einer kleinen Farm groß.",
+  "acceptEn": [
+   "bring up",
+   "rear"
+  ]
+ },
+ "w1721": {
+  "en": "feed",
+  "exampleEn": "She feeds her family on a small budget.",
+  "exampleDe": "Sie ernährt ihre Familie mit einem kleinen Budget.",
+  "acceptEn": [
+   "nourish",
+   "support"
+  ]
+ },
+ "w1722": {
+  "en": "comb",
+  "exampleEn": "She combed her hair before going out.",
+  "exampleDe": "Sie kämmte sich die Haare, bevor sie ausging."
+ },
+ "w1723": {
+  "en": "shave",
+  "exampleEn": "He shaves every morning before breakfast.",
+  "exampleDe": "Er rasiert sich jeden Morgen vor dem Frühstück."
+ },
+ "w1724": {
+  "en": "put on make-up",
+  "exampleEn": "She put on some make-up before the party.",
+  "exampleDe": "Sie schminkte sich vor der Party.",
+  "acceptEn": [
+   "do your make-up",
+   "make up"
+  ]
+ }
+}

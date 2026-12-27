@@ -1,0 +1,1349 @@
+{
+ "w1269": {
+  "en": "bad",
+  "exampleEn": "The weather was so bad that we stayed at home.",
+  "exampleDe": "Das Wetter war so schlecht, dass wir zu Hause blieben.",
+  "acceptEn": [
+   "poor"
+  ]
+ },
+ "w1270": {
+  "en": "big",
+  "exampleEn": "The Smiths live in a big house near the park.",
+  "exampleDe": "Die Smiths wohnen in einem großen Haus in der Nähe des Parks.",
+  "acceptEn": [
+   "large"
+  ]
+ },
+ "w1271": {
+  "en": "small",
+  "exampleEn": "She keeps her jewellery in a small wooden box.",
+  "exampleDe": "Sie bewahrt ihren Schmuck in einer kleinen Holzkiste auf.",
+  "acceptEn": [
+   "little"
+  ]
+ },
+ "w1272": {
+  "en": "tall",
+  "exampleEn": "My brother is very tall for his age.",
+  "exampleDe": "Mein Bruder ist für sein Alter sehr groß."
+ },
+ "w1273": {
+  "en": "low",
+  "exampleEn": "The ceiling in the old house is very low.",
+  "exampleDe": "Die Decke in dem alten Haus ist sehr niedrig.",
+  "de": "niedrig"
+ },
+ "w1274": {
+  "en": "long",
+  "exampleEn": "She has long dark hair and a friendly smile.",
+  "exampleDe": "Sie hat lange dunkle Haare und ein freundliches Lächeln."
+ },
+ "w1275": {
+  "en": "short",
+  "exampleEn": "We had a short break after the second lesson.",
+  "exampleDe": "Nach der zweiten Stunde hatten wir eine kurze Pause."
+ },
+ "w1276": {
+  "en": "wide",
+  "exampleEn": "The river is too wide to swim across here.",
+  "exampleDe": "Der Fluss ist hier zu breit, um hinüberzuschwimmen.",
+  "acceptEn": [
+   "broad"
+  ]
+ },
+ "w1277": {
+  "en": "narrow",
+  "exampleEn": "The street behind the market is very narrow.",
+  "exampleDe": "Die Straße hinter dem Markt ist sehr eng."
+ },
+ "w1278": {
+  "en": "thick",
+  "de": "dick (Gegenstand)",
+  "exampleEn": "The ice on the lake is thick enough to skate on.",
+  "exampleDe": "Das Eis auf dem See ist dick genug, um darauf Schlittschuh zu laufen."
+ },
+ "w1279": {
+  "en": "thin",
+  "exampleEn": "The book has thin pages and a bright red cover.",
+  "exampleDe": "Das Buch hat dünne Seiten und einen leuchtend roten Einband."
+ },
+ "w1280": {
+  "en": "fat",
+  "de": "dick (Person)",
+  "exampleEn": "The fat man decided to lose weight before summer.",
+  "exampleDe": "Der dicke Mann beschloss, vor dem Sommer abzunehmen.",
+  "acceptEn": [
+   "overweight"
+  ]
+ },
+ "w1281": {
+  "en": "skinny",
+  "exampleEn": "The skinny boy ate two large sandwiches for lunch.",
+  "exampleDe": "Der magere Junge aß zwei große Sandwiches zum Mittagessen.",
+  "acceptEn": [
+   "thin",
+   "lean"
+  ]
+ },
+ "w1282": {
+  "en": "fast",
+  "exampleEn": "Tom is a fast runner and usually wins the race.",
+  "exampleDe": "Tom ist ein schneller Läufer und gewinnt das Rennen meistens.",
+  "acceptEn": [
+   "quick"
+  ]
+ },
+ "w1283": {
+  "en": "slow",
+  "exampleEn": "The old computer is very slow and needs replacing.",
+  "exampleDe": "Der alte Computer ist sehr langsam und muss ersetzt werden."
+ },
+ "w1284": {
+  "en": "young",
+  "exampleEn": "The young teacher has a lot of energy and ideas.",
+  "exampleDe": "Die junge Lehrerin hat viel Energie und viele Ideen."
+ },
+ "w1285": {
+  "en": "old",
+  "exampleEn": "They live in an old farmhouse near the river.",
+  "exampleDe": "Sie wohnen in einem alten Bauernhaus in der Nähe des Flusses.",
+  "acceptEn": [
+   "ancient"
+  ]
+ },
+ "w1286": {
+  "en": "pretty",
+  "exampleEn": "Your little daughter has a very pretty smile.",
+  "exampleDe": "Deine kleine Tochter hat ein sehr hübsches Lächeln.",
+  "acceptEn": [
+   "lovely"
+  ]
+ },
+ "w1287": {
+  "en": "ugly",
+  "exampleEn": "The new office building is really ugly.",
+  "exampleDe": "Das neue Bürogebäude ist wirklich hässlich."
+ },
+ "w1288": {
+  "en": "good-looking",
+  "exampleEn": "Her new neighbour is tall and very good-looking.",
+  "exampleDe": "Ihr neuer Nachbar ist groß und sehr gutaussehend.",
+  "acceptEn": [
+   "handsome",
+   "attractive"
+  ]
+ },
+ "w1289": {
+  "mergeInto": "w1288"
+ },
+ "w1290": {
+  "en": "cute",
+  "exampleEn": "The little white rabbit looks really cute.",
+  "exampleDe": "Der kleine weiße Hase sieht wirklich niedlich aus.",
+  "acceptEn": [
+   "sweet"
+  ]
+ },
+ "w1291": {
+  "en": "likeable",
+  "exampleEn": "Our new teacher is very likeable and patient.",
+  "exampleDe": "Unsere neue Lehrerin ist sehr sympathisch und geduldig.",
+  "acceptEn": [
+   "likable",
+   "nice"
+  ]
+ },
+ "w1292": {
+  "en": "unlikeable",
+  "exampleEn": "The hotel manager was rude and completely unlikeable.",
+  "exampleDe": "Der Hotelmanager war unhöflich und völlig unsympathisch.",
+  "acceptEn": [
+   "unlikable",
+   "unpleasant"
+  ]
+ },
+ "w1293": {
+  "en": "friendly",
+  "exampleEn": "The shop assistant gave us a friendly welcome.",
+  "exampleDe": "Die Verkäuferin hat uns freundlich empfangen.",
+  "acceptEn": [
+   "kind",
+   "nice"
+  ]
+ },
+ "w1294": {
+  "en": "cruel",
+  "exampleEn": "It is cruel to leave a dog in a hot car.",
+  "exampleDe": "Es ist grausam, einen Hund in einem heißen Auto zu lassen."
+ },
+ "w1295": {
+  "en": "generous",
+  "exampleEn": "My aunt is generous and often gives us presents.",
+  "exampleDe": "Meine Tante ist großzügig und schenkt uns oft etwas."
+ },
+ "w1296": {
+  "en": "selfish",
+  "exampleEn": "It was selfish of him to take the last piece.",
+  "exampleDe": "Es war egoistisch von ihm, das letzte Stück zu nehmen.",
+  "acceptEn": [
+   "self-centred"
+  ]
+ },
+ "w1297": {
+  "en": "honest",
+  "exampleEn": "Please be honest with me about what happened.",
+  "exampleDe": "Bitte sei ehrlich zu mir darüber, was passiert ist.",
+  "acceptEn": [
+   "truthful"
+  ]
+ },
+ "w1298": {
+  "en": "dishonest",
+  "exampleEn": "He is a dishonest man who never tells the truth.",
+  "exampleDe": "Er ist ein verlogener Mann, der nie die Wahrheit sagt.",
+  "acceptEn": [
+   "untruthful"
+  ]
+ },
+ "w1299": {
+  "en": "brave",
+  "exampleEn": "The brave firefighter carried the child out of the house.",
+  "exampleDe": "Der mutige Feuerwehrmann trug das Kind aus dem Haus.",
+  "acceptEn": [
+   "courageous"
+  ]
+ },
+ "w1300": {
+  "en": "cowardly",
+  "exampleEn": "It was cowardly of him to blame his little brother.",
+  "exampleDe": "Es war feige von ihm, seinem kleinen Bruder die Schuld zu geben."
+ },
+ "w1301": {
+  "en": "quiet",
+  "exampleEn": "The children were very quiet during the long journey.",
+  "exampleDe": "Die Kinder waren während der langen Reise sehr ruhig.",
+  "acceptEn": [
+   "calm"
+  ]
+ },
+ "w1302": {
+  "en": "nervous",
+  "exampleEn": "She felt nervous before her first driving lesson.",
+  "exampleDe": "Sie war nervös vor ihrer ersten Fahrstunde."
+ },
+ "w1303": {
+  "en": "happy",
+  "exampleEn": "The children were happy to see their grandparents again.",
+  "exampleDe": "Die Kinder freuten sich, ihre Großeltern wiederzusehen."
+ },
+ "w1304": {
+  "en": "sad",
+  "exampleEn": "She was sad when her best friend moved away.",
+  "exampleDe": "Sie war traurig, als ihre beste Freundin wegzog.",
+  "acceptEn": [
+   "unhappy"
+  ]
+ },
+ "w1305": {
+  "en": "cheerful",
+  "exampleEn": "The cheerful waiter hummed a song while he worked.",
+  "exampleDe": "Der fröhliche Kellner summte ein Lied, während er arbeitete.",
+  "acceptEn": [
+   "happy",
+   "merry"
+  ]
+ },
+ "w1306": {
+  "en": "content",
+  "exampleEn": "She felt content after a long walk in the park.",
+  "exampleDe": "Nach einem langen Spaziergang im Park fühlte sie sich zufrieden.",
+  "acceptEn": [
+   "satisfied",
+   "happy"
+  ]
+ },
+ "w1307": {
+  "en": "angry",
+  "exampleEn": "My father was angry when he saw the broken window.",
+  "exampleDe": "Mein Vater war wütend, als er das zerbrochene Fenster sah.",
+  "acceptEn": [
+   "furious"
+  ]
+ },
+ "w1308": {
+  "en": "annoyed",
+  "exampleEn": "She was annoyed because the bus was late again.",
+  "exampleDe": "Sie war verärgert, weil der Bus schon wieder Verspätung hatte.",
+  "acceptEn": [
+   "irritated",
+   "angry"
+  ]
+ },
+ "w1309": {
+  "en": "surprised",
+  "exampleEn": "We were surprised by the low price of the tickets.",
+  "exampleDe": "Wir waren über den niedrigen Preis der Tickets überrascht."
+ },
+ "w1310": {
+  "en": "frightened",
+  "exampleEn": "The frightened child held her mother's hand tightly.",
+  "exampleDe": "Das verängstigte Kind hielt die Hand seiner Mutter fest.",
+  "acceptEn": [
+   "scared",
+   "afraid"
+  ]
+ },
+ "w1311": {
+  "en": "hungry",
+  "exampleEn": "I was so hungry that I ate two bowls of soup.",
+  "exampleDe": "Ich war so hungrig, dass ich zwei Schalen Suppe aß."
+ },
+ "w1312": {
+  "en": "thirsty",
+  "exampleEn": "The players were thirsty after the long match in the sun.",
+  "exampleDe": "Die Spieler waren nach dem langen Spiel in der Sonne durstig."
+ },
+ "w1313": {
+  "en": "tidy",
+  "exampleEn": "Her desk is always tidy and well organised.",
+  "exampleDe": "Ihr Schreibtisch ist immer ordentlich und gut organisiert.",
+  "acceptEn": [
+   "neat",
+   "orderly"
+  ]
+ },
+ "w1314": {
+  "en": "untidy",
+  "exampleEn": "The kitchen was untidy after the children's birthday party.",
+  "exampleDe": "Die Küche war nach der Geburtstagsparty der Kinder unordentlich.",
+  "acceptEn": [
+   "messy",
+   "disorderly"
+  ]
+ },
+ "w1315": {
+  "en": "easy",
+  "exampleEn": "This exercise is easy, so I finished it in five minutes.",
+  "exampleDe": "Diese Übung ist einfach, deshalb habe ich sie in fünf Minuten fertig gemacht.",
+  "acceptEn": [
+   "simple"
+  ]
+ },
+ "w1316": {
+  "en": "difficult",
+  "exampleEn": "Some of the questions in the maths test were difficult.",
+  "exampleDe": "Einige Fragen in der Mathearbeit waren schwierig.",
+  "acceptEn": [
+   "hard"
+  ]
+ },
+ "w1317": {
+  "en": "bright",
+  "exampleEn": "The living room is bright because it has two big windows.",
+  "exampleDe": "Das Wohnzimmer ist hell, weil es zwei große Fenster hat.",
+  "acceptEn": [
+   "light"
+  ],
+  "de": "hell"
+ },
+ "w1318": {
+  "mergeInto": "w0179"
+ },
+ "w1319": {
+  "en": "hot",
+  "exampleEn": "Be careful because the soup is still very hot.",
+  "exampleDe": "Sei vorsichtig, denn die Suppe ist noch sehr heiß."
+ },
+ "w1320": {
+  "en": "cold",
+  "exampleEn": "Put on a warm coat because it is cold outside.",
+  "exampleDe": "Zieh eine warme Jacke an, denn es ist kalt draußen."
+ },
+ "w1321": {
+  "en": "mild",
+  "exampleEn": "The weather is mild today, so we can eat outside.",
+  "exampleDe": "Das Wetter ist heute mild, deshalb können wir draußen essen.",
+  "acceptEn": [
+   "temperate"
+  ]
+ },
+ "w1322": {
+  "en": "damp",
+  "exampleEn": "The towels in the basement still feel damp.",
+  "exampleDe": "Die Handtücher im Keller fühlen sich noch feucht an.",
+  "acceptEn": [
+   "humid",
+   "moist"
+  ]
+ },
+ "w1323": {
+  "en": "dry",
+  "exampleEn": "Keep the bathroom floor dry so nobody slips.",
+  "exampleDe": "Halte den Badezimmerboden trocken, damit niemand ausrutscht."
+ },
+ "w1324": {
+  "en": "wet",
+  "exampleEn": "Your shoes are wet from walking in the rain.",
+  "exampleDe": "Deine Schuhe sind nass, weil du im Regen gelaufen bist."
+ },
+ "w1325": {
+  "en": "rainy",
+  "exampleEn": "We stayed indoors on that cold and rainy Sunday.",
+  "exampleDe": "An jenem kalten und regnerischen Sonntag blieben wir drinnen."
+ },
+ "w1326": {
+  "en": "sunny",
+  "exampleEn": "It was a sunny morning, so we had breakfast outside.",
+  "exampleDe": "Es war ein sonniger Morgen, deshalb frühstückten wir draußen."
+ },
+ "w1327": {
+  "en": "cloudy",
+  "exampleEn": "The sky is cloudy and it may rain this afternoon.",
+  "exampleDe": "Der Himmel ist bewölkt und heute Nachmittag regnet es vielleicht.",
+  "acceptEn": [
+   "overcast"
+  ]
+ },
+ "w1328": {
+  "en": "windy",
+  "exampleEn": "It was windy on the beach, so we wore jackets.",
+  "exampleDe": "Am Strand war es windig, deshalb trugen wir Jacken.",
+  "acceptEn": [
+   "breezy"
+  ]
+ },
+ "w1329": {
+  "en": "stormy",
+  "exampleEn": "The stormy weather kept the boats in the harbour all day.",
+  "exampleDe": "Das stürmische Wetter hielt die Boote den ganzen Tag im Hafen."
+ },
+ "w1330": {
+  "en": "expensive",
+  "exampleEn": "That restaurant is too expensive for a quick lunch.",
+  "exampleDe": "Dieses Restaurant ist für ein schnelles Mittagessen zu teuer.",
+  "acceptEn": [
+   "costly"
+  ]
+ },
+ "w1331": {
+  "en": "cheap",
+  "exampleEn": "We found a cheap hotel near the train station.",
+  "exampleDe": "Wir haben ein billiges Hotel in der Nähe des Bahnhofs gefunden.",
+  "acceptEn": [
+   "inexpensive"
+  ]
+ },
+ "w1332": {
+  "en": "free",
+  "exampleEn": "Entry to the museum is free for children under twelve.",
+  "exampleDe": "Der Eintritt ins Museum ist für Kinder unter zwölf Jahren kostenlos.",
+  "acceptEn": [
+   "free of charge"
+  ]
+ },
+ "w1333": {
+  "en": "full",
+  "exampleEn": "The bus was full, so we waited for the next one.",
+  "exampleDe": "Der Bus war voll, also warteten wir auf den nächsten."
+ },
+ "w1334": {
+  "en": "empty",
+  "exampleEn": "The bottle on the shelf is empty.",
+  "exampleDe": "Die Flasche im Regal ist leer."
+ },
+ "w1335": {
+  "en": "open",
+  "exampleEn": "The shop is open until eight o'clock on weekdays.",
+  "exampleDe": "Das Geschäft ist werktags bis acht Uhr geöffnet."
+ },
+ "w1336": {
+  "en": "closed",
+  "exampleEn": "The library is closed on Mondays and public holidays.",
+  "exampleDe": "Die Bibliothek ist montags und an Feiertagen geschlossen.",
+  "acceptEn": [
+   "shut"
+  ]
+ },
+ "w1337": {
+  "en": "near",
+  "exampleEn": "The supermarket is very near, just around the corner.",
+  "exampleDe": "Der Supermarkt ist ganz nah, gleich um die Ecke.",
+  "acceptEn": [
+   "close"
+  ]
+ },
+ "w1338": {
+  "en": "far",
+  "exampleEn": "Our school is not far from the sports centre.",
+  "exampleDe": "Unsere Schule ist nicht weit vom Sportzentrum entfernt.",
+  "acceptEn": [
+   "far away"
+  ]
+ },
+ "w1339": {
+  "en": "nearby",
+  "exampleEn": "We had lunch at a nearby café after the museum.",
+  "exampleDe": "Nach dem Museum aßen wir in einem nahe gelegenen Café zu Mittag.",
+  "acceptEn": [
+   "near",
+   "close"
+  ]
+ },
+ "w1340": {
+  "en": "distant",
+  "exampleEn": "In the distance we saw a distant island.",
+  "exampleDe": "In der Ferne sahen wir eine ferne Insel.",
+  "acceptEn": [
+   "faraway",
+   "far"
+  ]
+ },
+ "w1341": {
+  "en": "inside",
+  "exampleEn": "It was raining, so we stayed inside all afternoon.",
+  "exampleDe": "Es regnete, also blieben wir den ganzen Nachmittag drinnen.",
+  "acceptEn": [
+   "indoors"
+  ]
+ },
+ "w1342": {
+  "en": "outside",
+  "exampleEn": "The old church looks beautiful on the outside.",
+  "exampleDe": "Die alte Kirche sieht von außen wunderschön aus."
+ },
+ "w1343": {
+  "en": "upstairs",
+  "exampleEn": "My bedroom is upstairs, next to the bathroom.",
+  "exampleDe": "Mein Schlafzimmer ist oben, direkt neben dem Badezimmer.",
+  "acceptEn": [
+   "up",
+   "above"
+  ]
+ },
+ "w1344": {
+  "en": "downstairs",
+  "exampleEn": "The guests are waiting downstairs in the hall.",
+  "exampleDe": "Die Gäste warten unten in der Halle.",
+  "acceptEn": [
+   "down",
+   "below"
+  ]
+ },
+ "w1345": {
+  "en": "at the front",
+  "exampleEn": "We sat at the front of the bus to see everything.",
+  "exampleDe": "Wir saßen vorne im Bus, um alles zu sehen.",
+  "acceptEn": [
+   "in front"
+  ]
+ },
+ "w1346": {
+  "en": "at the back",
+  "exampleEn": "Two boys were laughing at the back of the classroom.",
+  "exampleDe": "Zwei Jungen lachten hinten im Klassenzimmer.",
+  "acceptEn": [
+   "in the back"
+  ]
+ },
+ "w1347": {
+  "en": "left",
+  "exampleEn": "She writes with her left hand because she is left-handed.",
+  "exampleDe": "Sie schreibt mit der linken Hand, weil sie Linkshänderin ist."
+ },
+ "w1348": {
+  "en": "right",
+  "exampleEn": "The post office is on the right side of the street.",
+  "exampleDe": "Das Postamt liegt auf der rechten Seite der Straße."
+ },
+ "w1349": {
+  "en": "central",
+  "exampleEn": "Our hotel is in a central location near the station.",
+  "exampleDe": "Unser Hotel liegt zentral in der Nähe des Bahnhofs."
+ },
+ "w1350": {
+  "en": "side",
+  "exampleEn": "We used the side entrance to avoid the crowd.",
+  "exampleDe": "Wir benutzten den seitlichen Eingang, um der Menge auszuweichen.",
+  "acceptEn": [
+   "lateral"
+  ]
+ },
+ "w1351": {
+  "en": "inner",
+  "exampleEn": "His inner voice told him to be careful.",
+  "exampleDe": "Seine innere Stimme sagte ihm, vorsichtig zu sein.",
+  "acceptEn": [
+   "internal",
+   "inward"
+  ]
+ },
+ "w1352": {
+  "en": "outer",
+  "exampleEn": "The outer walls of the house need a new coat of paint.",
+  "exampleDe": "Die äußeren Wände des Hauses brauchen einen neuen Anstrich.",
+  "acceptEn": [
+   "external",
+   "outward"
+  ]
+ },
+ "w1353": {
+  "en": "public",
+  "exampleEn": "Smoking is not allowed in public buildings in this country.",
+  "exampleDe": "In öffentlichen Gebäuden ist das Rauchen in diesem Land nicht erlaubt."
+ },
+ "w1354": {
+  "en": "private",
+  "exampleEn": "This is a private event, so please do not take photos.",
+  "exampleDe": "Das ist eine private Veranstaltung, bitte machen Sie keine Fotos."
+ },
+ "w1355": {
+  "en": "own",
+  "exampleEn": "I finally have my own room after years of sharing.",
+  "exampleDe": "Nach Jahren, in denen ich mir ein Zimmer teilen musste, habe ich endlich mein eigenes Zimmer."
+ },
+ "w1356": {
+  "en": "foreign",
+  "exampleEn": "She felt a little lost in the foreign city.",
+  "exampleDe": "In der fremden Stadt fühlte sie sich ein wenig verloren.",
+  "acceptEn": [
+   "someone else's",
+   "strange",
+   "unfamiliar"
+  ]
+ },
+ "w1357": {
+  "en": "different",
+  "exampleEn": "Our new neighbours are very different from us.",
+  "exampleDe": "Unsere neuen Nachbarn sind ganz anders als wir.",
+  "acceptEn": [
+   "differently"
+  ]
+ },
+ "w1358": {
+  "en": "same",
+  "exampleEn": "These two shirts are exactly the same size.",
+  "exampleDe": "Diese beiden Hemden haben genau die gleiche Größe.",
+  "acceptEn": [
+   "equal"
+  ]
+ },
+ "w1359": {
+  "en": "similar",
+  "exampleEn": "Your handwriting is very similar to your mother's.",
+  "exampleDe": "Deine Handschrift ist deiner Mutter sehr ähnlich.",
+  "acceptEn": [
+   "alike"
+  ]
+ },
+ "w1360": {
+  "en": "different",
+  "exampleEn": "The shop sells different kinds of bread and cakes.",
+  "exampleDe": "Das Geschäft verkauft verschiedene Sorten Brot und Kuchen.",
+  "acceptEn": [
+   "distinct",
+   "various"
+  ]
+ },
+ "w1361": {
+  "en": "only",
+  "exampleEn": "This is the only photo I have of my grandmother.",
+  "exampleDe": "Das ist das einzige Foto, das ich von meiner Großmutter habe.",
+  "acceptEn": [
+   "single",
+   "sole"
+  ]
+ },
+ "w1362": {
+  "en": "whole",
+  "exampleEn": "He ate the whole pizza by himself.",
+  "exampleDe": "Er hat die ganze Pizza allein gegessen.",
+  "acceptEn": [
+   "entire"
+  ]
+ },
+ "w1363": {
+  "en": "enough",
+  "exampleEn": "We have enough food for everyone at the party.",
+  "exampleDe": "Wir haben ausreichend Essen für alle auf der Party.",
+  "acceptEn": [
+   "sufficient"
+  ]
+ },
+ "w1364": {
+  "en": "necessary",
+  "exampleEn": "It is necessary to book your tickets in advance.",
+  "exampleDe": "Es ist notwendig, die Tickets im Voraus zu buchen.",
+  "acceptEn": [
+   "needed"
+  ]
+ },
+ "w1365": {
+  "en": "important",
+  "exampleEn": "It is important to drink enough water in hot weather.",
+  "exampleDe": "Bei heißem Wetter ist es wichtig, genug Wasser zu trinken."
+ },
+ "w1366": {
+  "en": "interesting",
+  "exampleEn": "The museum has an interesting exhibition about ancient Egypt.",
+  "exampleDe": "Das Museum hat eine interessante Ausstellung über das alte Ägypten."
+ },
+ "w1367": {
+  "en": "boring",
+  "exampleEn": "The film was so boring that I fell asleep.",
+  "exampleDe": "Der Film war so langweilig, dass ich eingeschlafen bin.",
+  "acceptEn": [
+   "dull"
+  ]
+ },
+ "w1368": {
+  "en": "funny",
+  "exampleEn": "My uncle told us a funny story about his first job.",
+  "exampleDe": "Mein Onkel erzählte uns eine lustige Geschichte über seinen ersten Job.",
+  "acceptEn": [
+   "amusing"
+  ]
+ },
+ "w1369": {
+  "en": "witty",
+  "exampleEn": "Her witty remark made everyone at the table laugh.",
+  "exampleDe": "Ihre witzige Bemerkung brachte alle am Tisch zum Lachen.",
+  "acceptEn": [
+   "funny",
+   "amusing"
+  ]
+ },
+ "w1370": {
+  "en": "serious",
+  "exampleEn": "His illness is serious, so he must stay in hospital.",
+  "exampleDe": "Seine Krankheit ist ernst, deshalb muss er im Krankenhaus bleiben."
+ },
+ "w1371": {
+  "en": "formal",
+  "exampleEn": "Please write a formal letter to the company manager.",
+  "exampleDe": "Bitte schreiben Sie einen formellen Brief an den Firmenleiter."
+ },
+ "w1372": {
+  "en": "polite",
+  "exampleEn": "The young man was very polite to the older couple.",
+  "exampleDe": "Der junge Mann war sehr höflich zu dem älteren Ehepaar.",
+  "acceptEn": [
+   "courteous",
+   "well-mannered"
+  ]
+ },
+ "w1373": {
+  "en": "rude",
+  "exampleEn": "It is rude to interrupt someone in the middle of a sentence.",
+  "exampleDe": "Es ist unhöflich, jemanden mitten im Satz zu unterbrechen.",
+  "acceptEn": [
+   "impolite",
+   "discourteous"
+  ]
+ },
+ "w1374": {
+  "en": "patient",
+  "exampleEn": "You must be patient when you are learning a new language.",
+  "exampleDe": "Du musst geduldig sein, wenn du eine neue Sprache lernst."
+ },
+ "w1375": {
+  "en": "impatient",
+  "exampleEn": "The driver was impatient because the traffic was moving slowly.",
+  "exampleDe": "Der Fahrer war ungeduldig, weil der Verkehr nur langsam vorankam."
+ },
+ "w1376": {
+  "en": "hard-working",
+  "exampleEn": "She is a hard-working student who never misses a lesson.",
+  "exampleDe": "Sie ist eine fleißige Schülerin, die nie eine Stunde verpasst.",
+  "acceptEn": [
+   "diligent",
+   "industrious"
+  ]
+ },
+ "w1377": {
+  "en": "lazy",
+  "exampleEn": "The lazy cat spent the whole afternoon sleeping in the sun.",
+  "exampleDe": "Die faule Katze verbrachte den ganzen Nachmittag schlafend in der Sonne."
+ },
+ "w1378": {
+  "en": "intelligent",
+  "exampleEn": "She is an intelligent woman who speaks four languages.",
+  "exampleDe": "Sie ist eine intelligente Frau, die vier Sprachen spricht.",
+  "acceptEn": [
+   "clever",
+   "smart"
+  ]
+ },
+ "w1379": {
+  "en": "stupid",
+  "exampleEn": "It was stupid of me to leave my keys at the office.",
+  "exampleDe": "Es war dumm von mir, meine Schlüssel im Büro liegen zu lassen.",
+  "acceptEn": [
+   "foolish",
+   "silly"
+  ]
+ },
+ "w1380": {
+  "en": "clever",
+  "exampleEn": "It was clever of her to save money for a rainy day.",
+  "exampleDe": "Es war klug von ihr, Geld für schlechte Zeiten zurückzulegen.",
+  "acceptEn": [
+   "smart",
+   "wise"
+  ]
+ },
+ "w1381": {
+  "en": "skilful",
+  "exampleEn": "She is very skilful at repairing old clocks and watches.",
+  "exampleDe": "Sie ist sehr geschickt darin, alte Uhren zu reparieren.",
+  "acceptEn": [
+   "skillful",
+   "skilled"
+  ]
+ },
+ "w1382": {
+  "en": "clumsy",
+  "exampleEn": "He is clumsy with tools and often hurts his fingers.",
+  "exampleDe": "Er ist ungeschickt mit Werkzeug und verletzt sich oft die Finger.",
+  "acceptEn": [
+   "awkward"
+  ]
+ },
+ "w1383": {
+  "en": "creative",
+  "exampleEn": "The creative team came up with a new advertising idea.",
+  "exampleDe": "Das kreative Team hatte eine neue Werbeidee.",
+  "acceptEn": [
+   "inventive"
+  ]
+ },
+ "w1384": {
+  "en": "practical",
+  "exampleEn": "A practical guide to healthy eating can help busy families.",
+  "exampleDe": "Ein praktischer Leitfaden für gesunde Ernährung kann vielbeschäftigten Familien helfen.",
+  "acceptEn": [
+   "handy",
+   "useful"
+  ]
+ },
+ "w1385": {
+  "en": "theoretical",
+  "exampleEn": "The course is too theoretical and needs more practical exercises.",
+  "exampleDe": "Der Kurs ist zu theoretisch und braucht mehr praktische Übungen."
+ },
+ "w1386": {
+  "en": "real",
+  "exampleEn": "The police are looking for the real owner of the money.",
+  "exampleDe": "Die Polizei sucht den wahren Besitzer des Geldes.",
+  "acceptEn": [
+   "actual",
+   "genuine"
+  ]
+ },
+ "w1387": {
+  "en": "false",
+  "exampleEn": "The report contains several false statements about the accident.",
+  "exampleDe": "Der Bericht enthält mehrere falsche Aussagen über den Unfall.",
+  "acceptEn": [
+   "wrong",
+   "untrue"
+  ]
+ },
+ "w1388": {
+  "en": "true",
+  "exampleEn": "Is it true that you are moving to London next month?",
+  "exampleDe": "Ist es wahr, dass du nächsten Monat nach London ziehst?"
+ },
+ "w1389": {
+  "en": "possible",
+  "exampleEn": "It is possible to reach the island by boat in summer.",
+  "exampleDe": "Im Sommer kann man die Insel mit dem Boot erreichen."
+ },
+ "w1390": {
+  "en": "impossible",
+  "exampleEn": "It is impossible to finish this work in one day.",
+  "exampleDe": "Es ist unmöglich, diese Arbeit an einem Tag zu erledigen."
+ },
+ "w1391": {
+  "en": "likely",
+  "exampleEn": "Rain is likely this afternoon, so take an umbrella.",
+  "exampleDe": "Heute Nachmittag ist Regen wahrscheinlich, nimm also einen Schirm mit.",
+  "acceptEn": [
+   "probable"
+  ]
+ },
+ "w1392": {
+  "en": "unlikely",
+  "exampleEn": "A sudden change in the weather is unlikely this week.",
+  "exampleDe": "Ein plötzlicher Wetterumschwung ist diese Woche unwahrscheinlich.",
+  "acceptEn": [
+   "improbable"
+  ]
+ },
+ "w1393": {
+  "en": "safe",
+  "exampleEn": "Keep your passport in a safe place while you travel.",
+  "exampleDe": "Bewahre deinen Reisepass an einem sicheren Ort auf, während du reist.",
+  "acceptEn": [
+   "sure",
+   "certain",
+   "secure"
+  ]
+ },
+ "w1394": {
+  "en": "dangerous",
+  "exampleEn": "Swimming in this river can be dangerous for children.",
+  "exampleDe": "Das Schwimmen in diesem Fluss kann für Kinder gefährlich sein.",
+  "acceptEn": [
+   "risky"
+  ]
+ },
+ "w1395": {
+  "en": "useful",
+  "exampleEn": "A pocket dictionary is useful when you travel abroad.",
+  "exampleDe": "Ein Taschenwörterbuch ist nützlich, wenn man ins Ausland reist.",
+  "acceptEn": [
+   "helpful",
+   "handy"
+  ]
+ },
+ "w1396": {
+  "en": "useless",
+  "exampleEn": "My old phone is useless because the battery is broken.",
+  "exampleDe": "Mein altes Handy ist nutzlos, weil der Akku kaputt ist."
+ },
+ "w1397": {
+  "en": "uncomfortable",
+  "exampleEn": "The chairs in the waiting room are hard and uncomfortable.",
+  "exampleDe": "Die Stühle im Wartezimmer sind hart und unbequem."
+ },
+ "w1398": {
+  "en": "light",
+  "de": "leicht (Gewicht)",
+  "exampleEn": "The bag is light enough to carry in one hand.",
+  "exampleDe": "Die Tasche ist leicht genug, um sie mit einer Hand zu tragen.",
+  "acceptEn": [
+   "lightweight"
+  ]
+ },
+ "w1399": {
+  "en": "heavy",
+  "de": "schwer (Gewicht)",
+  "exampleEn": "This box is too heavy for me to carry alone.",
+  "exampleDe": "Diese Kiste ist zu schwer für mich, um sie allein zu tragen."
+ },
+ "w1400": {
+  "en": "hard",
+  "exampleEn": "The bread was so hard that I could not bite it.",
+  "exampleDe": "Das Brot war so hart, dass ich nicht hineinbeißen konnte.",
+  "acceptEn": [
+   "tough"
+  ]
+ },
+ "w1401": {
+  "en": "soft",
+  "exampleEn": "The pillow is soft and comfortable to sleep on.",
+  "exampleDe": "Das Kissen ist weich und bequem zum Schlafen.",
+  "acceptEn": [
+   "tender"
+  ]
+ },
+ "w1402": {
+  "en": "gentle",
+  "exampleEn": "She sang a gentle song to help the baby sleep.",
+  "exampleDe": "Sie sang ein sanftes Lied, um dem Baby beim Einschlafen zu helfen.",
+  "acceptEn": [
+   "soft",
+   "mild"
+  ]
+ },
+ "w1403": {
+  "en": "rough",
+  "exampleEn": "The wall felt rough under my fingers.",
+  "exampleDe": "Die Wand fühlte sich unter meinen Fingern rau an.",
+  "acceptEn": [
+   "coarse"
+  ]
+ },
+ "w1404": {
+  "en": "smooth",
+  "exampleEn": "The table has a smooth wooden surface.",
+  "exampleDe": "Der Tisch hat eine glatte Holzoberfläche."
+ },
+ "w1405": {
+  "mergeInto": "w1403"
+ },
+ "w1406": {
+  "en": "round",
+  "exampleEn": "We sat at a round table in the garden.",
+  "exampleDe": "Wir saßen an einem runden Tisch im Garten.",
+  "acceptEn": [
+   "circular"
+  ]
+ },
+ "w1407": {
+  "en": "square",
+  "exampleEn": "The room has a large square window facing the street.",
+  "exampleDe": "Das Zimmer hat ein großes quadratisches Fenster zur Straße."
+ },
+ "w1408": {
+  "en": "triangular",
+  "exampleEn": "The tent has a triangular shape and a wide entrance.",
+  "exampleDe": "Das Zelt hat eine dreieckige Form und einen breiten Eingang."
+ },
+ "w1409": {
+  "en": "straight",
+  "exampleEn": "Draw a straight line from A to B.",
+  "exampleDe": "Zeichne eine gerade Linie von A nach B."
+ },
+ "w1410": {
+  "en": "curved",
+  "exampleEn": "The old staircase has a curved wooden handrail.",
+  "exampleDe": "Die alte Treppe hat ein gekrümmtes hölzernes Geländer.",
+  "acceptEn": [
+   "bent"
+  ]
+ },
+ "w1411": {
+  "en": "flat",
+  "exampleEn": "Most of the land around the village is flat.",
+  "exampleDe": "Der größte Teil des Landes rund um das Dorf ist flach.",
+  "acceptEn": [
+   "level",
+   "even"
+  ]
+ },
+ "w1412": {
+  "en": "deep",
+  "exampleEn": "The lake is very deep and cold in winter.",
+  "exampleDe": "Der See ist im Winter sehr tief und kalt."
+ },
+ "w1413": {
+  "en": "superficial",
+  "exampleEn": "He only has a superficial knowledge of history.",
+  "exampleDe": "Er hat nur oberflächliche Kenntnisse in Geschichte.",
+  "acceptEn": [
+   "shallow"
+  ]
+ },
+ "w1414": {
+  "en": "frequent",
+  "exampleEn": "Frequent delays make the train service unreliable.",
+  "exampleDe": "Häufige Verspätungen machen den Zugverkehr unzuverlässig.",
+  "acceptEn": [
+   "common"
+  ]
+ },
+ "w1415": {
+  "en": "rare",
+  "exampleEn": "This bird is very rare in our part of the country.",
+  "exampleDe": "Dieser Vogel ist in unserer Gegend sehr selten.",
+  "acceptEn": [
+   "uncommon"
+  ]
+ },
+ "w1416": {
+  "en": "ordinary",
+  "exampleEn": "It was just an ordinary day at school.",
+  "exampleDe": "Es war ein ganz gewöhnlicher Tag in der Schule.",
+  "acceptEn": [
+   "common",
+   "usual"
+  ]
+ },
+ "w1417": {
+  "en": "special",
+  "exampleEn": "Today is a special day for our whole family.",
+  "exampleDe": "Heute ist ein besonderer Tag für unsere ganze Familie.",
+  "acceptEn": [
+   "especially",
+   "particularly"
+  ]
+ },
+ "w1418": {
+  "en": "normal",
+  "exampleEn": "It is normal to feel tired after a long flight.",
+  "exampleDe": "Es ist normal, sich nach einem langen Flug müde zu fühlen.",
+  "acceptEn": [
+   "usual",
+   "ordinary"
+  ]
+ },
+ "w1419": {
+  "en": "strange",
+  "exampleEn": "A strange noise came from the kitchen last night.",
+  "exampleDe": "Letzte Nacht kam ein seltsames Geräusch aus der Küche.",
+  "acceptEn": [
+   "odd",
+   "weird"
+  ]
+ },
+ "w1420": {
+  "en": "national",
+  "exampleEn": "The national team will play its next match in London.",
+  "exampleDe": "Die Nationalmannschaft spielt ihr nächstes Spiel in London."
+ },
+ "w1421": {
+  "en": "international",
+  "exampleEn": "She works for an international company with offices in Europe.",
+  "exampleDe": "Sie arbeitet für ein internationales Unternehmen mit Büros in Europa."
+ },
+ "w1422": {
+  "en": "local",
+  "exampleEn": "We buy our vegetables at the local market every Saturday.",
+  "exampleDe": "Wir kaufen unser Gemüse jeden Samstag auf dem örtlichen Markt."
+ },
+ "w1423": {
+  "en": "global",
+  "exampleEn": "Climate change is a global problem that affects everyone.",
+  "exampleDe": "Der Klimawandel ist ein globales Problem, das alle betrifft.",
+  "acceptEn": [
+   "worldwide"
+  ]
+ },
+ "w1424": {
+  "en": "rural",
+  "exampleEn": "Life in rural areas can be quiet and peaceful.",
+  "exampleDe": "Das Leben in ländlichen Gegenden kann ruhig und friedlich sein."
+ },
+ "w1425": {
+  "en": "urban",
+  "exampleEn": "Air pollution is a serious problem in large urban areas.",
+  "exampleDe": "Die Luftverschmutzung ist in großen städtischen Gebieten ein ernstes Problem."
+ },
+ "w1426": {
+  "en": "maritime",
+  "exampleEn": "The city has a long maritime history and a busy harbour.",
+  "exampleDe": "Die Stadt hat eine lange maritime Geschichte und einen belebten Hafen.",
+  "acceptEn": [
+   "marine"
+  ]
+ },
+ "w1427": {
+  "en": "earthly",
+  "exampleEn": "Many religions believe in a life beyond our earthly existence.",
+  "exampleDe": "Viele Religionen glauben an ein Leben jenseits unserer irdischen Existenz.",
+  "acceptEn": [
+   "terrestrial",
+   "worldly"
+  ]
+ },
+ "w1428": {
+  "en": "airy",
+  "exampleEn": "The large windows make the sitting room bright and airy.",
+  "exampleDe": "Die großen Fenster machen das Wohnzimmer hell und luftig."
+ },
+ "w1429": {
+  "en": "human",
+  "exampleEn": "The human body is made up of many different organs.",
+  "exampleDe": "Der menschliche Körper besteht aus vielen verschiedenen Organen.",
+  "acceptEn": [
+   "humane"
+  ]
+ },
+ "w1430": {
+  "en": "animal",
+  "exampleEn": "He could not control his animal instincts.",
+  "exampleDe": "Er konnte seine tierischen Instinkte nicht kontrollieren.",
+  "acceptEn": [
+   "beastly"
+  ]
+ },
+ "w1431": {
+  "en": "plant-based",
+  "exampleEn": "More and more people choose plant-based milk for their coffee.",
+  "exampleDe": "Immer mehr Menschen wählen pflanzliche Milch für ihren Kaffee.",
+  "acceptEn": [
+   "plant"
+  ]
+ },
+ "w1432": {
+  "en": "natural",
+  "exampleEn": "This juice contains only natural ingredients and no added sugar.",
+  "exampleDe": "Dieser Saft enthält nur natürliche Zutaten und keinen zugesetzten Zucker."
+ },
+ "w1433": {
+  "en": "artificial",
+  "exampleEn": "These flowers look real, but they are made of artificial material.",
+  "exampleDe": "Diese Blumen sehen echt aus, aber sie bestehen aus künstlichem Material.",
+  "acceptEn": [
+   "man-made",
+   "fake"
+  ]
+ },
+ "w1434": {
+  "en": "ecological",
+  "exampleEn": "The farm uses ecological methods and avoids harmful chemicals.",
+  "exampleDe": "Der Hof verwendet ökologische Methoden und vermeidet schädliche Chemikalien.",
+  "acceptEn": [
+   "organic",
+   "eco-friendly"
+  ]
+ },
+ "w1435": {
+  "en": "sustainable",
+  "exampleEn": "We should buy sustainable products that do not harm the environment.",
+  "exampleDe": "Wir sollten nachhaltige Produkte kaufen, die der Umwelt nicht schaden."
+ },
+ "w1436": {
+  "en": "economic",
+  "exampleEn": "Tourism plays an important economic role in this region.",
+  "exampleDe": "Der Tourismus spielt in dieser Region eine wichtige wirtschaftliche Rolle."
+ },
+ "w1437": {
+  "en": "social",
+  "exampleEn": "Social media has changed the way young people communicate.",
+  "exampleDe": "Soziale Medien haben die Art und Weise verändert, wie junge Menschen kommunizieren."
+ },
+ "w1438": {
+  "en": "cultural",
+  "exampleEn": "The city has a rich cultural life with many theatres and museums.",
+  "exampleDe": "Die Stadt hat ein reiches kulturelles Leben mit vielen Theatern und Museen."
+ },
+ "w1439": {
+  "en": "political",
+  "exampleEn": "The two parties have very different political views.",
+  "exampleDe": "Die beiden Parteien haben sehr unterschiedliche politische Ansichten."
+ },
+ "w1440": {
+  "en": "religious",
+  "exampleEn": "Her family is very religious and goes to church every Sunday.",
+  "exampleDe": "Ihre Familie ist sehr religiös und geht jeden Sonntag in die Kirche."
+ },
+ "w1441": {
+  "en": "legal",
+  "exampleEn": "Is it legal to park your car on this street at night?",
+  "exampleDe": "Ist es legal, sein Auto nachts in dieser Straße zu parken?",
+  "acceptEn": [
+   "lawful"
+  ]
+ },
+ "w1442": {
+  "en": "illegal",
+  "exampleEn": "It is illegal to sell these medicines without a licence.",
+  "exampleDe": "Es ist illegal, diese Medikamente ohne Lizenz zu verkaufen.",
+  "acceptEn": [
+   "unlawful"
+  ]
+ },
+ "w1443": {
+  "en": "fair",
+  "exampleEn": "It is not fair that she has to work every weekend.",
+  "exampleDe": "Es ist nicht gerecht, dass sie jedes Wochenende arbeiten muss.",
+  "acceptEn": [
+   "just"
+  ]
+ },
+ "w1444": {
+  "en": "unfair",
+  "exampleEn": "The new rules seem unfair to the younger workers.",
+  "exampleDe": "Die neuen Regeln erscheinen den jüngeren Mitarbeitern ungerecht.",
+  "acceptEn": [
+   "unjust"
+  ]
+ },
+ "w1445": {
+  "en": "free",
+  "exampleEn": "After ten years in prison, he was finally free.",
+  "exampleDe": "Nach zehn Jahren im Gefängnis war er endlich frei."
+ },
+ "w1446": {
+  "en": "busy",
+  "exampleEn": "I am too busy to meet you for lunch today.",
+  "exampleDe": "Ich bin heute zu beschäftigt, um mit dir Mittag zu essen."
+ },
+ "w1447": {
+  "en": "available",
+  "exampleEn": "Tickets for the concert are still available at the box office.",
+  "exampleDe": "Tickets für das Konzert sind noch an der Abendkasse erhältlich."
+ },
+ "w1448": {
+  "en": "absent",
+  "exampleEn": "Three students were absent from class because of illness.",
+  "exampleDe": "Drei Schüler fehlten wegen Krankheit im Unterricht."
+ },
+ "w1449": {
+  "en": "present",
+  "exampleEn": "All the members were present at the meeting yesterday.",
+  "exampleDe": "Alle Mitglieder waren gestern bei der Besprechung anwesend."
+ },
+ "w1450": {
+  "en": "alive",
+  "exampleEn": "The fish was still alive, so we put it back.",
+  "exampleDe": "Der Fisch war noch lebendig, also setzten wir ihn zurück.",
+  "acceptEn": [
+   "living"
+  ]
+ },
+ "w1451": {
+  "en": "dead",
+  "exampleEn": "The old tree in the garden has been dead for years.",
+  "exampleDe": "Der alte Baum im Garten ist seit Jahren tot."
+ },
+ "w1452": {
+  "en": "born",
+  "exampleEn": "She was born in a small town near the coast.",
+  "exampleDe": "Sie wurde in einer kleinen Stadt nahe der Küste geboren."
+ },
+ "w1453": {
+  "en": "married",
+  "exampleEn": "My parents have been married for almost thirty years.",
+  "exampleDe": "Meine Eltern sind seit fast dreißig Jahren verheiratet."
+ },
+ "w1454": {
+  "en": "single",
+  "exampleEn": "She is single and lives alone in a small flat.",
+  "exampleDe": "Sie ist ledig und wohnt allein in einer kleinen Wohnung.",
+  "acceptEn": [
+   "unmarried"
+  ]
+ },
+ "w1455": {
+  "en": "divorced",
+  "exampleEn": "After ten years of marriage, they got divorced last year.",
+  "exampleDe": "Nach zehn Jahren Ehe ließen sie sich letztes Jahr scheiden."
+ },
+ "w1456": {
+  "en": "widowed",
+  "exampleEn": "She has been widowed for three years and lives alone.",
+  "exampleDe": "Sie ist seit drei Jahren verwitwet und lebt allein."
+ },
+ "w1457": {
+  "en": "retired",
+  "exampleEn": "My father is retired and enjoys long walks by the sea.",
+  "exampleDe": "Mein Vater ist im Ruhestand und genießt lange Spaziergänge am Meer.",
+  "acceptEn": [
+   "in retirement"
+  ]
+ },
+ "w1458": {
+  "en": "adult",
+  "exampleEn": "The film is only suitable for adult audiences.",
+  "exampleDe": "Der Film ist nur für ein erwachsenes Publikum geeignet.",
+  "acceptEn": [
+   "grown-up"
+  ]
+ },
+ "w1459": {
+  "en": "childlike",
+  "exampleEn": "She looked at the puppy with childlike joy.",
+  "exampleDe": "Sie betrachtete den Welpen mit kindlicher Freude."
+ },
+ "w1460": {
+  "en": "youthful",
+  "exampleEn": "Despite his age, he still has a youthful enthusiasm for life.",
+  "exampleDe": "Trotz seines Alters hat er noch eine jugendliche Begeisterung für das Leben.",
+  "acceptEn": [
+   "juvenile",
+   "teenage"
+  ]
+ },
+ "w1461": {
+  "en": "elderly",
+  "exampleEn": "My elderly neighbour lives alone and loves company.",
+  "exampleDe": "Meine alte Nachbarin lebt allein und hat gern Gesellschaft.",
+  "acceptEn": [
+   "old"
+  ]
+ }
+}

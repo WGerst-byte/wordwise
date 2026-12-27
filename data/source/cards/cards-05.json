@@ -1,0 +1,1439 @@
+{
+ "w1037": {
+  "en": "academy",
+  "exampleEn": "She studied acting at a famous academy in London.",
+  "exampleDe": "Sie studierte Schauspiel an einer berühmten Akademie in London."
+ },
+ "w1038": {
+  "en": "class",
+  "exampleEn": "Our class has twenty students this year.",
+  "exampleDe": "Unsere Klasse hat dieses Jahr zwanzig Schüler."
+ },
+ "w1039": {
+  "en": "classroom",
+  "exampleEn": "The classroom is bright and has a large window.",
+  "exampleDe": "Das Klassenzimmer ist hell und hat ein großes Fenster."
+ },
+ "w1040": {
+  "en": "course",
+  "exampleEn": "I am taking an online course in photography.",
+  "exampleDe": "Ich mache einen Onlinekurs in Fotografie."
+ },
+ "w1041": {
+  "en": "school subject",
+  "acceptEn": [
+   "subject"
+  ],
+  "exampleEn": "Maths is my favourite school subject.",
+  "exampleDe": "Mathematik ist mein Lieblingsschulfach."
+ },
+ "w1042": {
+  "en": "subject",
+  "exampleEn": "History is the subject I enjoy most.",
+  "exampleDe": "Geschichte ist das Fach, das mir am meisten gefällt."
+ },
+ "w1043": {
+  "en": "lesson",
+  "exampleEn": "Today's lesson is about the weather.",
+  "exampleDe": "Die heutige Lektion handelt vom Wetter."
+ },
+ "w1044": {
+  "en": "homework",
+  "exampleEn": "I always do my homework before dinner.",
+  "exampleDe": "Ich mache meine Hausaufgaben immer vor dem Abendessen."
+ },
+ "w1045": {
+  "en": "exam",
+  "acceptEn": [
+   "examination"
+  ],
+  "exampleEn": "She passed the maths exam with a good grade.",
+  "exampleDe": "Sie bestand die Matheprüfung mit einer guten Note."
+ },
+ "w1046": {
+  "en": "test",
+  "acceptEn": [
+   "quiz"
+  ],
+  "exampleEn": "We have a short test on Friday morning.",
+  "exampleDe": "Wir haben am Freitagmorgen einen kurzen Test."
+ },
+ "w1047": {
+  "en": "grade",
+  "acceptEn": [
+   "mark"
+  ],
+  "exampleEn": "He was happy with his grade in English.",
+  "exampleDe": "Er war zufrieden mit seiner Note in Englisch."
+ },
+ "w1048": {
+  "en": "assessment",
+  "acceptEn": [
+   "evaluation"
+  ],
+  "exampleEn": "The teacher's assessment of the project was very positive.",
+  "exampleDe": "Die Bewertung des Projekts durch die Lehrerin war sehr positiv."
+ },
+ "w1049": {
+  "en": "degree",
+  "acceptEn": [
+   "qualification"
+  ],
+  "exampleEn": "After she finished her degree, she moved to Berlin.",
+  "exampleDe": "Nach ihrem Abschluss zog sie nach Berlin."
+ },
+ "w1050": {
+  "en": "diploma",
+  "exampleEn": "He received his diploma at the end of the course.",
+  "exampleDe": "Er erhielt sein Diplom am Ende des Kurses."
+ },
+ "w1051": {
+  "en": "career",
+  "de": "Beruf/Laufbahn",
+  "exampleEn": "She wants to start a career in medicine.",
+  "exampleDe": "Sie möchte eine Laufbahn in der Medizin beginnen."
+ },
+ "w1052": {
+  "en": "studies",
+  "exampleEn": "Her studies take up most of her free time.",
+  "exampleDe": "Ihr Studium nimmt den Großteil ihrer Freizeit ein."
+ },
+ "w1053": {
+  "en": "learning",
+  "exampleEn": "Learning a new language takes time and practice.",
+  "exampleDe": "Eine neue Sprache zu lernen braucht Zeit und Übung."
+ },
+ "w1054": {
+  "en": "teaching",
+  "acceptEn": [
+   "instruction",
+   "lessons"
+  ],
+  "exampleEn": "The teaching at this school is very good.",
+  "exampleDe": "Der Unterricht an dieser Schule ist sehr gut."
+ },
+ "w1055": {
+  "en": "education",
+  "exampleEn": "Every child should have access to good education.",
+  "exampleDe": "Jedes Kind sollte Zugang zu guter Bildung haben."
+ },
+ "w1056": {
+  "mergeInto": "w0248"
+ },
+ "w1057": {
+  "mergeInto": "w0250"
+ },
+ "w1058": {
+  "en": "headteacher",
+  "de": "Direktor/in",
+  "acceptEn": [
+   "principal",
+   "headmaster",
+   "headmistress"
+  ],
+  "exampleEn": "The headteacher spoke to all the parents yesterday.",
+  "exampleDe": "Der Direktor sprach gestern mit allen Eltern."
+ },
+ "w1059": {
+  "mergeInto": "w1058"
+ },
+ "w1060": {
+  "en": "school office",
+  "acceptEn": [
+   "secretariat",
+   "secretary's office"
+  ],
+  "exampleEn": "You can collect the forms from the school office.",
+  "exampleDe": "Sie können die Formulare im Sekretariat abholen."
+ },
+ "w1061": {
+  "en": "laboratory",
+  "acceptEn": [
+   "lab"
+  ],
+  "exampleEn": "We did a chemistry experiment in the laboratory.",
+  "exampleDe": "Wir machten ein Chemieexperiment im Labor."
+ },
+ "w1062": {
+  "en": "book",
+  "exampleEn": "This book is about a brave young explorer.",
+  "exampleDe": "Dieses Buch handelt von einem mutigen jungen Entdecker."
+ },
+ "w1063": {
+  "en": "exercise book",
+  "acceptEn": [
+   "notebook"
+  ],
+  "exampleEn": "Write the new words in your exercise book.",
+  "exampleDe": "Schreibe die neuen Wörter in dein Heft."
+ },
+ "w1064": {
+  "en": "notebook",
+  "exampleEn": "She wrote the shopping list in a small notebook.",
+  "exampleDe": "Sie schrieb die Einkaufsliste in ein kleines Notizbuch."
+ },
+ "w1065": {
+  "en": "paper",
+  "exampleEn": "We need some paper to make the posters.",
+  "exampleDe": "Wir brauchen etwas Papier, um die Poster zu basteln."
+ },
+ "w1066": {
+  "en": "pencil",
+  "exampleEn": "Can I borrow your pencil for a moment?",
+  "exampleDe": "Kann ich mir für einen Moment deinen Bleistift ausleihen?"
+ },
+ "w1067": {
+  "en": "ballpoint pen",
+  "acceptEn": [
+   "biro"
+  ],
+  "exampleEn": "Please sign the form with a ballpoint pen.",
+  "exampleDe": "Bitte unterschreiben Sie das Formular mit einem Kugelschreiber."
+ },
+ "w1068": {
+  "en": "pen",
+  "acceptEn": [
+   "fountain pen"
+  ],
+  "exampleEn": "He dipped the pen into the ink and began to write.",
+  "exampleDe": "Er tauchte die Feder in die Tinte und begann zu schreiben."
+ },
+ "w1069": {
+  "en": "rubber",
+  "acceptEn": [
+   "eraser"
+  ],
+  "exampleEn": "Use a rubber to remove the wrong letter.",
+  "exampleDe": "Benutze einen Radiergummi, um den falschen Buchstaben zu entfernen."
+ },
+ "w1070": {
+  "en": "ruler",
+  "exampleEn": "The ruler helps me draw a straight line.",
+  "exampleDe": "Das Lineal hilft mir, eine gerade Linie zu ziehen."
+ },
+ "w1071": {
+  "en": "scissors",
+  "exampleEn": "These scissors are too sharp for small children.",
+  "exampleDe": "Diese Schere ist zu scharf für kleine Kinder."
+ },
+ "w1072": {
+  "en": "glue",
+  "exampleEn": "We need glue to stick the photos onto the poster.",
+  "exampleDe": "Wir brauchen Kleber, um die Fotos auf das Poster zu kleben."
+ },
+ "w1073": {
+  "en": "pencil case",
+  "exampleEn": "My pencil case is full of coloured pens.",
+  "exampleDe": "Mein Federmäppchen ist voll mit bunten Stiften."
+ },
+ "w1074": {
+  "en": "blackboard",
+  "acceptEn": [
+   "board"
+  ],
+  "exampleEn": "The teacher wrote the new words on the blackboard.",
+  "exampleDe": "Die Lehrerin schrieb die neuen Wörter an die Tafel."
+ },
+ "w1075": {
+  "en": "chalk",
+  "exampleEn": "The children drew a picture with chalk on the pavement.",
+  "exampleDe": "Die Kinder malten mit Kreide ein Bild auf den Gehweg."
+ },
+ "w1076": {
+  "en": "felt-tip pen",
+  "acceptEn": [
+   "marker",
+   "felt pen"
+  ],
+  "exampleEn": "She drew the poster with a bright red felt-tip pen.",
+  "exampleDe": "Sie malte das Poster mit einem knallroten Filzstift."
+ },
+ "w1077": {
+  "en": "dictionary",
+  "exampleEn": "Look the new word up in your dictionary.",
+  "exampleDe": "Schlag das neue Wort in deinem Wörterbuch nach."
+ },
+ "w1078": {
+  "en": "grammar",
+  "exampleEn": "English grammar is easier than I expected.",
+  "exampleDe": "Englische Grammatik ist einfacher, als ich erwartet hatte."
+ },
+ "w1079": {
+  "en": "vocabulary",
+  "exampleEn": "Reading every day helps you build a bigger vocabulary.",
+  "exampleDe": "Jeden Tag zu lesen hilft dir, einen größeren Wortschatz aufzubauen."
+ },
+ "w1080": {
+  "en": "reading",
+  "exampleEn": "Reading before bed helps me fall asleep.",
+  "exampleDe": "Lesen vor dem Schlafengehen hilft mir, einzuschlafen."
+ },
+ "w1081": {
+  "en": "writing",
+  "exampleEn": "Good writing needs practice and clear ideas.",
+  "exampleDe": "Gutes Schreiben braucht Übung und klare Gedanken."
+ },
+ "w1082": {
+  "en": "spelling",
+  "exampleEn": "Check your spelling before you hand in the essay.",
+  "exampleDe": "Prüfe deine Rechtschreibung, bevor du den Aufsatz abgibst."
+ },
+ "w1083": {
+  "en": "mathematics",
+  "acceptEn": [
+   "maths",
+   "math"
+  ],
+  "exampleEn": "Mathematics is my favourite subject at school.",
+  "exampleDe": "Mathematik ist mein Lieblingsfach in der Schule."
+ },
+ "w1084": {
+  "en": "science",
+  "acceptEn": [
+   "natural sciences"
+  ],
+  "exampleEn": "She teaches science at a local secondary school.",
+  "exampleDe": "Sie unterrichtet Naturwissenschaften an einer örtlichen weiterführenden Schule."
+ },
+ "w1085": {
+  "en": "history",
+  "exampleEn": "In history we learned about the Roman Empire.",
+  "exampleDe": "In Geschichte haben wir über das Römische Reich gelernt."
+ },
+ "w1086": {
+  "en": "geography",
+  "exampleEn": "Geography teaches us about countries and rivers.",
+  "exampleDe": "Geografie lehrt uns etwas über Länder und Flüsse."
+ },
+ "w1087": {
+  "en": "philosophy",
+  "exampleEn": "She is reading a book about ancient philosophy.",
+  "exampleDe": "Sie liest ein Buch über antike Philosophie."
+ },
+ "w1088": {
+  "en": "art",
+  "exampleEn": "Art and music are my favourite subjects.",
+  "exampleDe": "Kunst und Musik sind meine Lieblingsfächer."
+ },
+ "w1089": {
+  "en": "music",
+  "exampleEn": "We listened to music in the car.",
+  "exampleDe": "Wir hörten im Auto Musik."
+ },
+ "w1090": {
+  "en": "physical education",
+  "acceptEn": [
+   "PE",
+   "P.E."
+  ],
+  "exampleEn": "We have physical education in the gym on Fridays.",
+  "exampleDe": "Wir haben freitags Sportunterricht in der Turnhalle."
+ },
+ "w1091": {
+  "en": "language",
+  "exampleEn": "English is a language spoken all over the world.",
+  "exampleDe": "Englisch ist eine Sprache, die auf der ganzen Welt gesprochen wird."
+ },
+ "w1092": {
+  "mergeInto": "w1091"
+ },
+ "w1093": {
+  "en": "English",
+  "exampleEn": "I practise English with my friends every day.",
+  "exampleDe": "Ich übe jeden Tag Englisch mit meinen Freunden."
+ },
+ "w1094": {
+  "en": "Spanish",
+  "exampleEn": "Spanish is spoken in many parts of the world.",
+  "exampleDe": "Spanisch wird in vielen Teilen der Welt gesprochen."
+ },
+ "w1095": {
+  "en": "French",
+  "exampleEn": "She learned French during her holiday in Paris.",
+  "exampleDe": "Sie lernte Französisch während ihres Urlaubs in Paris."
+ },
+ "w1096": {
+  "en": "German",
+  "exampleEn": "My cousin speaks German and Italian fluently.",
+  "exampleDe": "Mein Cousin spricht fließend Deutsch und Italienisch."
+ },
+ "w1097": {
+  "en": "Italian",
+  "exampleEn": "They are going to study Italian in Rome.",
+  "exampleDe": "Sie werden Italienisch in Rom studieren."
+ },
+ "w1098": {
+  "en": "Portuguese",
+  "exampleEn": "Many people in Brazil speak Portuguese.",
+  "exampleDe": "Viele Menschen in Brasilien sprechen Portugiesisch."
+ },
+ "w1099": {
+  "en": "Russian",
+  "exampleEn": "He is learning Russian because of his job.",
+  "exampleDe": "Er lernt Russisch wegen seiner Arbeit."
+ },
+ "w1100": {
+  "en": "Chinese",
+  "exampleEn": "Chinese is a difficult language for many learners.",
+  "exampleDe": "Chinesisch ist für viele Lernende eine schwierige Sprache."
+ },
+ "w1101": {
+  "en": "Japanese",
+  "exampleEn": "Japanese films are popular among young people.",
+  "exampleDe": "Japanische Filme sind bei jungen Leuten beliebt."
+ },
+ "w1102": {
+  "en": "Arabic",
+  "exampleEn": "She studied Arabic at university for two years.",
+  "exampleDe": "Sie studierte zwei Jahre lang Arabisch an der Universität."
+ },
+ "w1103": {
+  "en": "work",
+  "acceptEn": [
+   "job"
+  ],
+  "exampleEn": "My work starts at eight every morning.",
+  "exampleDe": "Meine Arbeit beginnt jeden Morgen um acht."
+ },
+ "w1104": {
+  "en": "employment",
+  "exampleEn": "He is looking for employment in a big city.",
+  "exampleDe": "Er sucht eine Beschäftigung in einer großen Stadt."
+ },
+ "w1105": {
+  "en": "profession",
+  "acceptEn": [
+   "occupation",
+   "job"
+  ],
+  "exampleEn": "Nursing is a caring profession that helps many people.",
+  "exampleDe": "Die Krankenpflege ist ein fürsorglicher Beruf, der vielen Menschen hilft."
+ },
+ "w1106": {
+  "mergeInto": "w1105"
+ },
+ "w1107": {
+  "en": "company",
+  "acceptEn": [
+   "business",
+   "firm"
+  ],
+  "exampleEn": "He works for a large company in Munich.",
+  "exampleDe": "Er arbeitet für ein großes Unternehmen in München."
+ },
+ "w1108": {
+  "en": "office",
+  "exampleEn": "Her office is on the fourth floor.",
+  "exampleDe": "Ihr Büro befindet sich im vierten Stock."
+ },
+ "w1109": {
+  "en": "factory",
+  "exampleEn": "My uncle works in a factory near the river.",
+  "exampleDe": "Mein Onkel arbeitet in einer Fabrik am Fluss."
+ },
+ "w1110": {
+  "en": "business",
+  "exampleEn": "He runs a small business from home.",
+  "exampleDe": "Er führt ein kleines Geschäft von zu Hause aus."
+ },
+ "w1111": {
+  "en": "trade",
+  "acceptEn": [
+   "commerce"
+  ],
+  "exampleEn": "Trade between the two countries has grown.",
+  "exampleDe": "Der Handel zwischen den beiden Ländern ist gewachsen."
+ },
+ "w1112": {
+  "en": "industry",
+  "exampleEn": "The car industry is important for this city.",
+  "exampleDe": "Die Autoindustrie ist wichtig für diese Stadt."
+ },
+ "w1113": {
+  "en": "service",
+  "exampleEn": "The company offers a cleaning service for offices.",
+  "exampleDe": "Das Unternehmen bietet einen Reinigungsservice für Büros an."
+ },
+ "w1114": {
+  "en": "position",
+  "acceptEn": [
+   "job",
+   "post"
+  ],
+  "exampleEn": "She applied for a position at a local bank.",
+  "exampleDe": "Sie bewarb sich um eine Stelle bei einer örtlichen Bank."
+ },
+ "w1115": {
+  "en": "public office",
+  "acceptEn": [
+   "office"
+  ],
+  "exampleEn": "He was elected to public office last year.",
+  "exampleDe": "Er wurde letztes Jahr in ein öffentliches Amt gewählt."
+ },
+ "w1116": {
+  "en": "contract",
+  "exampleEn": "Please read the contract before you sign it.",
+  "exampleDe": "Bitte lies den Vertrag, bevor du ihn unterschreibst."
+ },
+ "w1117": {
+  "en": "salary",
+  "exampleEn": "Her new job offers a much better salary.",
+  "exampleDe": "Ihre neue Stelle bietet ein viel besseres Gehalt."
+ },
+ "w1118": {
+  "en": "wage",
+  "acceptEn": [
+   "pay"
+  ],
+  "exampleEn": "He earns a good wage as a mechanic.",
+  "exampleDe": "Er verdient als Mechaniker einen guten Lohn."
+ },
+ "w1119": {
+  "en": "payslip",
+  "exampleEn": "You can find your net pay on your payslip.",
+  "exampleDe": "Dein Nettogehalt findest du auf deiner Gehaltsabrechnung."
+ },
+ "w1120": {
+  "en": "timetable",
+  "acceptEn": [
+   "schedule"
+  ],
+  "exampleEn": "The new timetable starts on Monday morning.",
+  "exampleDe": "Der neue Zeitplan beginnt am Montagmorgen."
+ },
+ "w1121": {
+  "en": "working day",
+  "acceptEn": [
+   "workday"
+  ],
+  "exampleEn": "An eight-hour working day can be very tiring.",
+  "exampleDe": "Ein achtstündiger Arbeitstag kann sehr anstrengend sein."
+ },
+ "w1122": {
+  "en": "holiday",
+  "acceptEn": [
+   "vacation"
+  ],
+  "exampleEn": "We are going to Spain for our summer holiday.",
+  "exampleDe": "Wir fahren für unseren Sommerurlaub nach Spanien."
+ },
+ "w1123": {
+  "en": "permission",
+  "exampleEn": "You need permission to leave the classroom.",
+  "exampleDe": "Du brauchst eine Erlaubnis, um das Klassenzimmer zu verlassen."
+ },
+ "w1124": {
+  "en": "pension",
+  "exampleEn": "He receives a small pension from his old company.",
+  "exampleDe": "Er bekommt eine kleine Rente von seiner alten Firma."
+ },
+ "w1125": {
+  "en": "unemployment",
+  "exampleEn": "Unemployment rose again last month.",
+  "exampleDe": "Die Arbeitslosigkeit ist letzten Monat erneut gestiegen."
+ },
+ "w1126": {
+  "mergeInto": "w1125"
+ },
+ "w1127": {
+  "en": "interview",
+  "exampleEn": "I have an interview for a new job tomorrow.",
+  "exampleDe": "Ich habe morgen ein Interview für eine neue Stelle."
+ },
+ "w1128": {
+  "en": "CV",
+  "acceptEn": [
+   "résumé",
+   "resume",
+   "curriculum vitae"
+  ],
+  "exampleEn": "Please send your CV with your application.",
+  "exampleDe": "Bitte senden Sie Ihren Lebenslauf mit Ihrer Bewerbung."
+ },
+ "w1129": {
+  "en": "experience",
+  "exampleEn": "This job requires two years of experience.",
+  "exampleDe": "Diese Stelle erfordert zwei Jahre Erfahrung."
+ },
+ "w1130": {
+  "en": "training",
+  "acceptEn": [
+   "education",
+   "vocational training"
+  ],
+  "exampleEn": "His training as a chef took three years.",
+  "exampleDe": "Seine Ausbildung zum Koch dauerte drei Jahre."
+ },
+ "w1131": {
+  "en": "practice",
+  "acceptEn": [
+   "practical experience"
+  ],
+  "exampleEn": "Theory and practice go hand in hand here.",
+  "exampleDe": "Theorie und Praxis gehen hier Hand in Hand."
+ },
+ "w1132": {
+  "en": "meeting",
+  "exampleEn": "We have a team meeting every Monday morning.",
+  "exampleDe": "Wir haben jeden Montagmorgen eine Besprechung."
+ },
+ "w1133": {
+  "en": "project",
+  "exampleEn": "Our class is working on a science project.",
+  "exampleDe": "Unsere Klasse arbeitet an einem Wissenschaftsprojekt."
+ },
+ "w1134": {
+  "en": "task",
+  "acceptEn": [
+   "assignment"
+  ],
+  "exampleEn": "Your first task is to answer three questions.",
+  "exampleDe": "Deine erste Aufgabe ist es, drei Fragen zu beantworten."
+ },
+ "w1135": {
+  "en": "report",
+  "exampleEn": "She wrote a report about the school trip.",
+  "exampleDe": "Sie schrieb einen Bericht über den Schulausflug."
+ },
+ "w1136": {
+  "en": "document",
+  "exampleEn": "Please save the document before you close it.",
+  "exampleDe": "Bitte speichere das Dokument, bevor du es schließt."
+ },
+ "w1137": {
+  "en": "signature",
+  "exampleEn": "The contract is only valid with your signature.",
+  "exampleDe": "Der Vertrag ist nur mit deiner Unterschrift gültig."
+ },
+ "w1138": {
+  "en": "post",
+  "acceptEn": [
+   "mail"
+  ],
+  "exampleEn": "I sent the documents by post yesterday.",
+  "exampleDe": "Ich habe die Unterlagen gestern per Post geschickt."
+ },
+ "w1139": {
+  "en": "call",
+  "acceptEn": [
+   "phone call"
+  ],
+  "exampleEn": "I got a call from the school this morning.",
+  "exampleDe": "Ich habe heute Morgen einen Anruf von der Schule bekommen."
+ },
+ "w1140": {
+  "en": "internet",
+  "exampleEn": "We use the internet to find information for our project.",
+  "exampleDe": "Wir nutzen das Internet, um Informationen für unser Projekt zu finden."
+ },
+ "w1141": {
+  "en": "web",
+  "exampleEn": "I found the recipe on a cooking web page.",
+  "exampleDe": "Ich habe das Rezept auf einer Koch-Webseite gefunden."
+ },
+ "w1142": {
+  "en": "email",
+  "acceptEn": [
+   "e-mail"
+  ],
+  "exampleEn": "I sent her an email with the photos attached.",
+  "exampleDe": "Ich habe ihr eine E-Mail mit den Fotos im Anhang geschickt."
+ },
+ "w1143": {
+  "en": "password",
+  "exampleEn": "I forgot my password for the school website.",
+  "exampleDe": "Ich habe mein Passwort für die Schulwebseite vergessen."
+ },
+ "w1144": {
+  "en": "user",
+  "exampleEn": "Every user needs a personal account.",
+  "exampleDe": "Jeder Benutzer braucht ein persönliches Konto."
+ },
+ "w1145": {
+  "en": "file",
+  "exampleEn": "The file is saved on your desktop.",
+  "exampleDe": "Die Datei ist auf deinem Desktop gespeichert."
+ },
+ "w1146": {
+  "en": "folder",
+  "acceptEn": [
+   "binder"
+  ],
+  "exampleEn": "All your photos are in one folder.",
+  "exampleDe": "Alle deine Fotos sind in einem Ordner."
+ },
+ "w1147": {
+  "en": "scanner",
+  "exampleEn": "The scanner in the office is broken again.",
+  "exampleDe": "Der Scanner im Büro ist schon wieder kaputt."
+ },
+ "w1148": {
+  "en": "photocopy",
+  "acceptEn": [
+   "copy"
+  ],
+  "exampleEn": "Please make a photocopy of this page.",
+  "exampleDe": "Bitte mach eine Fotokopie von dieser Seite."
+ },
+ "w1149": {
+  "en": "invoice",
+  "acceptEn": [
+   "bill"
+  ],
+  "exampleEn": "The company sent an invoice for the new printer.",
+  "exampleDe": "Die Firma schickte eine Rechnung für den neuen Drucker."
+ },
+ "w1150": {
+  "en": "receipt",
+  "exampleEn": "Keep the receipt in case you return the shoes.",
+  "exampleDe": "Bewahre die Quittung auf, falls du die Schuhe zurückgibst."
+ },
+ "w1151": {
+  "en": "budget",
+  "exampleEn": "Our team has a small budget for this project.",
+  "exampleDe": "Unser Team hat ein kleines Budget für dieses Projekt."
+ },
+ "w1152": {
+  "en": "supplier",
+  "acceptEn": [
+   "provider"
+  ],
+  "exampleEn": "We found a cheaper supplier for office furniture.",
+  "exampleDe": "Wir haben einen günstigeren Lieferanten für Büromöbel gefunden."
+ },
+ "w1153": {
+  "mergeInto": "w0242"
+ },
+ "w1154": {
+  "en": "team",
+  "exampleEn": "Our team meets every Wednesday afternoon.",
+  "exampleDe": "Unser Team trifft sich jeden Mittwochnachmittag."
+ },
+ "w1155": {
+  "en": "leadership",
+  "acceptEn": [
+   "management"
+  ],
+  "exampleEn": "Good leadership is important for a happy team.",
+  "exampleDe": "Gute Führung ist wichtig für ein zufriedenes Team."
+ },
+ "w1156": {
+  "en": "responsibility",
+  "exampleEn": "Looking after the keys is your responsibility.",
+  "exampleDe": "Auf die Schlüssel aufzupassen ist deine Verantwortung."
+ },
+ "w1157": {
+  "en": "creativity",
+  "exampleEn": "The art class encourages creativity in every child.",
+  "exampleDe": "Der Kunstunterricht fördert die Kreativität jedes Kindes."
+ },
+ "w1158": {
+  "en": "efficiency",
+  "exampleEn": "The new machine has improved our efficiency.",
+  "exampleDe": "Die neue Maschine hat unsere Effizienz verbessert."
+ },
+ "w1159": {
+  "en": "quality",
+  "exampleEn": "The quality of the food was excellent.",
+  "exampleDe": "Die Qualität des Essens war ausgezeichnet."
+ },
+ "w1160": {
+  "en": "productivity",
+  "exampleEn": "Short breaks can increase productivity at work.",
+  "exampleDe": "Kurze Pausen können die Produktivität bei der Arbeit steigern."
+ },
+ "w1161": {
+  "en": "free time",
+  "acceptEn": [
+   "leisure"
+  ],
+  "exampleEn": "I spend my free time playing football with friends.",
+  "exampleDe": "In meiner Freizeit spiele ich gern mit Freunden Fußball."
+ },
+ "w1162": {
+  "mergeInto": "w1161"
+ },
+ "w1163": {
+  "en": "hobby",
+  "exampleEn": "Photography is my favourite hobby at the weekend.",
+  "exampleDe": "Fotografie ist mein liebstes Hobby am Wochenende."
+ },
+ "w1164": {
+  "en": "sport",
+  "acceptEn": [
+   "sports"
+  ],
+  "exampleEn": "Sport is a great way to stay healthy.",
+  "exampleDe": "Sport ist eine großartige Möglichkeit, gesund zu bleiben."
+ },
+ "w1165": {
+  "en": "football",
+  "acceptEn": [
+   "soccer"
+  ],
+  "exampleEn": "We play football in the park after school.",
+  "exampleDe": "Wir spielen nach der Schule im Park Fußball."
+ },
+ "w1166": {
+  "en": "basketball",
+  "exampleEn": "He plays basketball for the school team.",
+  "exampleDe": "Er spielt Basketball für die Schulmannschaft."
+ },
+ "w1167": {
+  "en": "tennis",
+  "exampleEn": "We booked a tennis court for Saturday morning.",
+  "exampleDe": "Wir haben einen Tennisplatz für Samstagmorgen gebucht."
+ },
+ "w1168": {
+  "en": "padel",
+  "acceptEn": [
+   "paddle tennis"
+  ],
+  "exampleEn": "We booked a court to play padel on Saturday.",
+  "exampleDe": "Wir haben einen Platz gebucht, um am Samstag Padel zu spielen."
+ },
+ "w1169": {
+  "en": "swimming",
+  "exampleEn": "Swimming is good exercise for the whole body.",
+  "exampleDe": "Schwimmen ist gute Bewegung für den ganzen Körper."
+ },
+ "w1170": {
+  "en": "cycling",
+  "acceptEn": [
+   "biking"
+  ],
+  "exampleEn": "Cycling to work is good for your health.",
+  "exampleDe": "Radfahren zur Arbeit ist gut für die Gesundheit."
+ },
+ "w1171": {
+  "en": "running",
+  "acceptEn": [
+   "jogging"
+  ],
+  "exampleEn": "He goes running in the park every morning.",
+  "exampleDe": "Er geht jeden Morgen im Park laufen."
+ },
+ "w1172": {
+  "en": "hiking",
+  "acceptEn": [
+   "walking"
+  ],
+  "exampleEn": "Hiking in the mountains is our favourite weekend activity.",
+  "exampleDe": "Wandern in den Bergen ist unsere liebste Wochenendbeschäftigung."
+ },
+ "w1173": {
+  "en": "mountaineering",
+  "acceptEn": [
+   "mountain climbing"
+  ],
+  "exampleEn": "Mountaineering can be dangerous without the right equipment.",
+  "exampleDe": "Bergsteigen kann ohne die richtige Ausrüstung gefährlich sein."
+ },
+ "w1174": {
+  "en": "ski",
+  "exampleEn": "My left ski got stuck in the deep snow.",
+  "exampleDe": "Mein linker Ski blieb im tiefen Schnee stecken."
+ },
+ "w1175": {
+  "en": "surfing",
+  "exampleEn": "Surfing is popular on this part of the coast.",
+  "exampleDe": "Surfen ist an diesem Teil der Küste beliebt."
+ },
+ "w1176": {
+  "en": "sailing",
+  "exampleEn": "We went sailing on the lake last Sunday.",
+  "exampleDe": "Wir waren letzten Sonntag auf dem See segeln."
+ },
+ "w1177": {
+  "en": "fishing",
+  "acceptEn": [
+   "angling"
+  ],
+  "exampleEn": "Fishing is his favourite way to relax.",
+  "exampleDe": "Angeln ist seine liebste Art, sich zu entspannen."
+ },
+ "w1178": {
+  "en": "hunting",
+  "exampleEn": "Hunting is only allowed here with a licence.",
+  "exampleDe": "Jagd ist hier nur mit einer Lizenz erlaubt."
+ },
+ "w1179": {
+  "en": "chess",
+  "exampleEn": "My father taught me chess when I was seven.",
+  "exampleDe": "Mein Vater brachte mir Schach bei, als ich sieben war."
+ },
+ "w1180": {
+  "en": "cards",
+  "acceptEn": [
+   "playing cards"
+  ],
+  "exampleEn": "We played cards until midnight on Saturday.",
+  "exampleDe": "Wir haben am Samstag bis Mitternacht Karten gespielt."
+ },
+ "w1181": {
+  "en": "game",
+  "exampleEn": "This board game is fun for the whole family.",
+  "exampleDe": "Dieses Brettspiel macht der ganzen Familie Spaß."
+ },
+ "w1182": {
+  "en": "toy",
+  "exampleEn": "The little boy took his favourite toy to bed.",
+  "exampleDe": "Der kleine Junge nahm sein Lieblingsspielzeug mit ins Bett."
+ },
+ "w1183": {
+  "en": "doll",
+  "exampleEn": "The little girl carried her favourite doll everywhere.",
+  "exampleDe": "Das kleine Mädchen trug ihre Lieblingspuppe überall mit sich herum."
+ },
+ "w1184": {
+  "en": "ball",
+  "exampleEn": "The children kicked the ball across the field.",
+  "exampleDe": "Die Kinder kickten den Ball über das Feld."
+ },
+ "w1185": {
+  "mergeInto": "w1184"
+ },
+ "w1186": {
+  "en": "racket",
+  "acceptEn": [
+   "racquet"
+  ],
+  "exampleEn": "She bought a new tennis racket for the tournament.",
+  "exampleDe": "Sie kaufte einen neuen Tennisschläger für das Turnier."
+ },
+ "w1187": {
+  "en": "skates",
+  "acceptEn": [
+   "ice skates",
+   "roller skates"
+  ],
+  "exampleEn": "He put on his skates and stepped onto the ice.",
+  "exampleDe": "Er zog seine Schlittschuhe an und betrat das Eis."
+ },
+ "w1188": {
+  "en": "film",
+  "acceptEn": [
+   "movie"
+  ],
+  "exampleEn": "We watched a funny film at the cinema last night.",
+  "exampleDe": "Wir haben gestern Abend einen lustigen Film im Kino gesehen."
+ },
+ "w1189": {
+  "en": "series",
+  "acceptEn": [
+   "show",
+   "TV series"
+  ],
+  "exampleEn": "This new series is very popular with young people.",
+  "exampleDe": "Diese neue Serie ist bei jungen Leuten sehr beliebt."
+ },
+ "w1190": {
+  "en": "documentary",
+  "acceptEn": [
+   "documentary film"
+  ],
+  "exampleEn": "We watched a documentary about wild animals in Africa.",
+  "exampleDe": "Wir haben eine Dokumentation über wilde Tiere in Afrika gesehen."
+ },
+ "w1191": {
+  "en": "news",
+  "acceptEn": [
+   "news item",
+   "news story",
+   "piece of news"
+  ],
+  "exampleEn": "The news about the storm spread quickly through the town.",
+  "exampleDe": "Die Nachricht über den Sturm verbreitete sich schnell in der Stadt."
+ },
+ "w1192": {
+  "en": "newspaper",
+  "acceptEn": [
+   "paper"
+  ],
+  "exampleEn": "My father reads the newspaper every morning at breakfast.",
+  "exampleDe": "Mein Vater liest jeden Morgen beim Frühstück die Zeitung."
+ },
+ "w1193": {
+  "en": "magazine",
+  "acceptEn": [
+   "journal"
+  ],
+  "exampleEn": "She bought a fashion magazine at the station.",
+  "exampleDe": "Sie kaufte am Bahnhof eine Modezeitschrift."
+ },
+ "w1194": {
+  "en": "novel",
+  "exampleEn": "He is writing a novel about a young detective.",
+  "exampleDe": "Er schreibt einen Roman über einen jungen Detektiv."
+ },
+ "w1195": {
+  "en": "story",
+  "acceptEn": [
+   "short story",
+   "tale"
+  ],
+  "exampleEn": "The book contains a short story about a brave girl.",
+  "exampleDe": "Das Buch enthält eine Erzählung über ein mutiges Mädchen."
+ },
+ "w1196": {
+  "en": "poetry",
+  "acceptEn": [
+   "poems"
+  ],
+  "exampleEn": "She writes poetry in her free time.",
+  "exampleDe": "Sie schreibt in ihrer Freizeit Poesie."
+ },
+ "w1197": {
+  "en": "work",
+  "exampleEn": "The museum displays an important work by the artist.",
+  "exampleDe": "Das Museum zeigt ein wichtiges Werk des Künstlers."
+ },
+ "w1198": {
+  "en": "musical",
+  "exampleEn": "We saw a wonderful musical in London last summer.",
+  "exampleDe": "Wir haben letzten Sommer in London ein wunderbares Musical gesehen."
+ },
+ "w1199": {
+  "en": "concert",
+  "exampleEn": "The concert in the park starts at seven.",
+  "exampleDe": "Das Konzert im Park beginnt um sieben."
+ },
+ "w1200": {
+  "en": "song",
+  "exampleEn": "This song reminds me of my school days.",
+  "exampleDe": "Dieses Lied erinnert mich an meine Schulzeit."
+ },
+ "w1201": {
+  "en": "singer",
+  "exampleEn": "The singer received loud applause from the audience.",
+  "exampleDe": "Die Sängerin erhielt lauten Applaus vom Publikum."
+ },
+ "w1202": {
+  "en": "group",
+  "exampleEn": "A group of students waited outside the museum.",
+  "exampleDe": "Eine Gruppe von Schülern wartete vor dem Museum."
+ },
+ "w1203": {
+  "en": "band",
+  "exampleEn": "My brother plays the drums in a rock band.",
+  "exampleDe": "Mein Bruder spielt Schlagzeug in einer Rockband."
+ },
+ "w1204": {
+  "en": "instrument",
+  "acceptEn": [
+   "musical instrument"
+  ],
+  "exampleEn": "Can you play a musical instrument?",
+  "exampleDe": "Kannst du ein Instrument spielen?"
+ },
+ "w1205": {
+  "en": "guitar",
+  "exampleEn": "He practises the guitar for an hour every evening.",
+  "exampleDe": "Er übt jeden Abend eine Stunde Gitarre."
+ },
+ "w1206": {
+  "en": "piano",
+  "exampleEn": "She played the piano at the school concert.",
+  "exampleDe": "Sie spielte beim Schulkonzert Klavier."
+ },
+ "w1207": {
+  "en": "violin",
+  "acceptEn": [
+   "fiddle"
+  ],
+  "exampleEn": "She has played the violin since she was six.",
+  "exampleDe": "Sie spielt Geige, seit sie sechs Jahre alt ist."
+ },
+ "w1208": {
+  "en": "drums",
+  "acceptEn": [
+   "drum kit",
+   "drum set"
+  ],
+  "exampleEn": "He started playing the drums at the age of ten.",
+  "exampleDe": "Er begann mit zehn Jahren Schlagzeug zu spielen."
+ },
+ "w1209": {
+  "en": "flute",
+  "exampleEn": "The children learned to play the flute at school.",
+  "exampleDe": "Die Kinder lernten in der Schule Flöte zu spielen."
+ },
+ "w1210": {
+  "en": "saxophone",
+  "acceptEn": [
+   "sax"
+  ],
+  "exampleEn": "He plays the saxophone in a jazz band.",
+  "exampleDe": "Er spielt Saxofon in einer Jazzband."
+ },
+ "w1211": {
+  "en": "trumpet",
+  "exampleEn": "The trumpet is a loud brass instrument.",
+  "exampleDe": "Die Trompete ist ein lautes Blechblasinstrument."
+ },
+ "w1212": {
+  "en": "dance",
+  "exampleEn": "The school dance took place in the gym.",
+  "exampleDe": "Der Schultanz fand in der Turnhalle statt."
+ },
+ "w1213": {
+  "en": "dance",
+  "exampleEn": "Everyone began to dance when the music started.",
+  "exampleDe": "Alle begannen zu tanzen, als die Musik einsetzte."
+ },
+ "w1214": {
+  "en": "sing",
+  "exampleEn": "The children sing a song before the lesson starts.",
+  "exampleDe": "Die Kinder singen ein Lied, bevor die Stunde beginnt."
+ },
+ "w1215": {
+  "en": "play",
+  "exampleEn": "Can you play the guitar?",
+  "exampleDe": "Kannst du Gitarre spielen?",
+  "de": "spielen (Instrument)"
+ },
+ "w1216": {
+  "en": "listen",
+  "acceptEn": [
+   "hear"
+  ],
+  "exampleEn": "I listen to music while I do my homework.",
+  "exampleDe": "Ich höre Musik, während ich meine Hausaufgaben mache."
+ },
+ "w1217": {
+  "en": "see",
+  "exampleEn": "We can see the mountains from our window.",
+  "exampleDe": "Wir können die Berge von unserem Fenster aus sehen."
+ },
+ "w1218": {
+  "en": "look at",
+  "acceptEn": [
+   "watch"
+  ],
+  "exampleEn": "Look at the beautiful sunset over the lake.",
+  "exampleDe": "Schau dir den schönen Sonnenuntergang über dem See an."
+ },
+ "w1219": {
+  "en": "read",
+  "exampleEn": "I read a chapter of my book every night.",
+  "exampleDe": "Ich lese jeden Abend ein Kapitel meines Buches."
+ },
+ "w1220": {
+  "en": "write",
+  "exampleEn": "Please write your name at the top of the page.",
+  "exampleDe": "Bitte schreibe deinen Namen oben auf die Seite."
+ },
+ "w1221": {
+  "en": "draw",
+  "acceptEn": [
+   "sketch"
+  ],
+  "exampleEn": "She likes to draw animals and flowers.",
+  "exampleDe": "Sie zeichnet gern Tiere und Blumen."
+ },
+ "w1222": {
+  "en": "paint",
+  "exampleEn": "The children painted a picture of their house.",
+  "exampleDe": "Die Kinder malten ein Bild von ihrem Haus."
+ },
+ "w1223": {
+  "en": "photograph",
+  "acceptEn": [
+   "take a photo of",
+   "take a picture of"
+  ],
+  "exampleEn": "He photographed the old bridge at sunset.",
+  "exampleDe": "Er fotografierte die alte Brücke bei Sonnenuntergang."
+ },
+ "w1224": {
+  "en": "record",
+  "exampleEn": "They recorded the concert for a radio programme.",
+  "exampleDe": "Sie nahmen das Konzert für eine Radiosendung auf."
+ },
+ "w1225": {
+  "en": "knit",
+  "exampleEn": "My grandmother likes to knit warm socks in winter.",
+  "exampleDe": "Meine Großmutter strickt im Winter gern warme Socken."
+ },
+ "w1226": {
+  "en": "gardening",
+  "exampleEn": "Gardening is a relaxing hobby for many older people.",
+  "exampleDe": "Gartenarbeit ist für viele ältere Menschen ein entspannendes Hobby."
+ },
+ "w1227": {
+  "en": "DIY",
+  "acceptEn": [
+   "do-it-yourself"
+  ],
+  "exampleEn": "DIY is a popular hobby for homeowners.",
+  "exampleDe": "Heimwerken ist ein beliebtes Hobby für Hausbesitzer."
+ },
+ "w1228": {
+  "en": "collect",
+  "acceptEn": [
+   "gather"
+  ],
+  "exampleEn": "My brother collects stamps from all over the world.",
+  "exampleDe": "Mein Bruder sammelt Briefmarken aus aller Welt."
+ },
+ "w1229": {
+  "en": "collection",
+  "exampleEn": "He keeps his stamp collection in a thick album.",
+  "exampleDe": "Er bewahrt seine Briefmarkensammlung in einem dicken Album auf."
+ },
+ "w1230": {
+  "en": "exhibition",
+  "acceptEn": [
+   "display",
+   "show"
+  ],
+  "exampleEn": "The museum is showing an exhibition of modern art.",
+  "exampleDe": "Das Museum zeigt eine Ausstellung moderner Kunst."
+ },
+ "w1231": {
+  "en": "gallery",
+  "acceptEn": [
+   "art gallery"
+  ],
+  "exampleEn": "We visited a small gallery near the market square.",
+  "exampleDe": "Wir besuchten eine kleine Galerie am Marktplatz."
+ },
+ "w1232": {
+  "en": "painting",
+  "exampleEn": "Painting has always been her favourite form of art.",
+  "exampleDe": "Malerei war schon immer ihre liebste Kunstform."
+ },
+ "w1233": {
+  "en": "sculpture",
+  "exampleEn": "The sculpture in the park is made of stone.",
+  "exampleDe": "Die Skulptur im Park ist aus Stein."
+ },
+ "w1234": {
+  "en": "photography",
+  "exampleEn": "She is studying photography at art college.",
+  "exampleDe": "Sie studiert Fotografie an der Kunsthochschule."
+ },
+ "w1235": {
+  "en": "design",
+  "exampleEn": "The design of the new library is impressive.",
+  "exampleDe": "Das Design der neuen Bibliothek ist beeindruckend."
+ },
+ "w1236": {
+  "en": "fashion",
+  "exampleEn": "Fashion changes from season to season.",
+  "exampleDe": "Die Mode ändert sich von Saison zu Saison."
+ },
+ "w1237": {
+  "en": "festival",
+  "acceptEn": [
+   "party",
+   "celebration"
+  ],
+  "exampleEn": "The whole village meets for the summer festival.",
+  "exampleDe": "Das ganze Dorf trifft sich zum Sommerfest."
+ },
+ "w1238": {
+  "en": "celebration",
+  "acceptEn": [
+   "party"
+  ],
+  "exampleEn": "Her birthday celebration lasted until late at night.",
+  "exampleDe": "Ihre Geburtstagsfeier dauerte bis spät in die Nacht."
+ },
+ "w1239": {
+  "en": "birthday",
+  "exampleEn": "My birthday is on the first day of May.",
+  "exampleDe": "Mein Geburtstag ist am ersten Mai."
+ },
+ "w1240": {
+  "en": "wedding",
+  "exampleEn": "They invited two hundred guests to their wedding.",
+  "exampleDe": "Sie luden zweihundert Gäste zu ihrer Hochzeit ein."
+ },
+ "w1241": {
+  "en": "anniversary",
+  "exampleEn": "The company is celebrating its fiftieth anniversary this year.",
+  "exampleDe": "Die Firma feiert dieses Jahr ihr fünfzigjähriges Jubiläum."
+ },
+ "w1242": {
+  "en": "Christmas",
+  "exampleEn": "We visit our grandparents every year at Christmas.",
+  "exampleDe": "Wir besuchen unsere Großeltern jedes Jahr an Weihnachten."
+ },
+ "w1243": {
+  "en": "New Year",
+  "acceptEn": [
+   "New Year's Day"
+  ],
+  "exampleEn": "We always spend New Year with our closest friends.",
+  "exampleDe": "Wir verbringen Neujahr immer mit unseren engsten Freunden."
+ },
+ "w1244": {
+  "en": "Easter",
+  "exampleEn": "Many families go on holiday together at Easter.",
+  "exampleDe": "Viele Familien fahren an Ostern gemeinsam in den Urlaub."
+ },
+ "w1245": {
+  "en": "carnival",
+  "exampleEn": "The city holds a big carnival every February.",
+  "exampleDe": "Die Stadt veranstaltet jedes Jahr im Februar einen großen Karneval."
+ },
+ "w1246": {
+  "en": "trip",
+  "acceptEn": [
+   "excursion",
+   "outing"
+  ],
+  "exampleEn": "Our class went on a trip to the science museum.",
+  "exampleDe": "Unsere Klasse machte einen Ausflug ins Wissenschaftsmuseum."
+ },
+ "w1247": {
+  "en": "picnic",
+  "exampleEn": "We had a picnic by the lake on Sunday afternoon.",
+  "exampleDe": "Wir machten am Sonntagnachmittag ein Picknick am See."
+ },
+ "w1248": {
+  "en": "camping",
+  "exampleEn": "Camping by the sea is cheap and fun.",
+  "exampleDe": "Camping am Meer ist günstig und macht Spaß."
+ },
+ "w1249": {
+  "en": "zoo",
+  "exampleEn": "The children saw lions and elephants at the zoo.",
+  "exampleDe": "Die Kinder sahen Löwen und Elefanten im Zoo."
+ },
+ "w1250": {
+  "en": "aquarium",
+  "exampleEn": "We watched colourful fish swimming in the aquarium.",
+  "exampleDe": "Wir beobachteten bunte Fische, die im Aquarium schwammen."
+ },
+ "w1251": {
+  "en": "fair",
+  "acceptEn": [
+   "funfair",
+   "trade fair"
+  ],
+  "exampleEn": "The annual fair attracts visitors from all over the region.",
+  "exampleDe": "Der jährliche Jahrmarkt zieht Besucher aus der ganzen Region an."
+ },
+ "w1252": {
+  "en": "circus",
+  "exampleEn": "The children loved the clowns at the circus.",
+  "exampleDe": "Die Kinder liebten die Clowns im Zirkus."
+ },
+ "w1253": {
+  "en": "theme park",
+  "acceptEn": [
+   "amusement park"
+  ],
+  "exampleEn": "We spent the whole day at a theme park.",
+  "exampleDe": "Wir verbrachten den ganzen Tag in einem Freizeitpark."
+ },
+ "w1254": {
+  "en": "video game",
+  "acceptEn": [
+   "computer game"
+  ],
+  "exampleEn": "He plays his favourite video game every evening.",
+  "exampleDe": "Er spielt jeden Abend sein liebstes Videospiel."
+ },
+ "w1255": {
+  "en": "console",
+  "acceptEn": [
+   "games console"
+  ],
+  "exampleEn": "The new games console is too expensive for me.",
+  "exampleDe": "Die neue Konsole ist mir zu teuer."
+ },
+ "w1256": {
+  "en": "app",
+  "acceptEn": [
+   "application"
+  ],
+  "exampleEn": "I downloaded an app to learn new words.",
+  "exampleDe": "Ich habe eine App heruntergeladen, um neue Wörter zu lernen."
+ },
+ "w1257": {
+  "en": "social network",
+  "acceptEn": [
+   "social media"
+  ],
+  "exampleEn": "Many young people share their photos on a social network.",
+  "exampleDe": "Viele junge Leute teilen ihre Fotos in einem sozialen Netzwerk."
+ },
+ "w1258": {
+  "en": "message",
+  "exampleEn": "I sent him a message to say I was late.",
+  "exampleDe": "Ich habe ihm eine Nachricht geschickt, dass ich mich verspäte."
+ },
+ "w1259": {
+  "en": "photo",
+  "acceptEn": [
+   "photograph",
+   "picture"
+  ],
+  "exampleEn": "This is a photo of my family at the beach.",
+  "exampleDe": "Das ist ein Foto meiner Familie am Strand."
+ },
+ "w1260": {
+  "en": "selfie",
+  "exampleEn": "We took a selfie in front of the Eiffel Tower.",
+  "exampleDe": "Wir machten ein Selfie vor dem Eiffelturm."
+ },
+ "w1261": {
+  "en": "video",
+  "acceptEn": [
+   "clip"
+  ],
+  "exampleEn": "He recorded a short video of the concert.",
+  "exampleDe": "Er nahm ein kurzes Video des Konzerts auf."
+ },
+ "w1262": {
+  "en": "streaming",
+  "exampleEn": "Streaming has changed the way people watch films.",
+  "exampleDe": "Streaming hat verändert, wie Menschen Filme schauen."
+ },
+ "w1263": {
+  "en": "podcast",
+  "exampleEn": "I listen to a podcast about history on my way to work.",
+  "exampleDe": "Ich höre auf dem Weg zur Arbeit einen Podcast über Geschichte."
+ },
+ "w1264": {
+  "en": "television",
+  "acceptEn": [
+   "TV"
+  ],
+  "exampleEn": "We usually watch television for an hour after dinner.",
+  "exampleDe": "Wir sehen nach dem Abendessen meistens eine Stunde fern."
+ },
+ "w1265": {
+  "en": "press",
+  "exampleEn": "The story was reported in the local press.",
+  "exampleDe": "Die Geschichte wurde in der lokalen Presse berichtet."
+ },
+ "w1266": {
+  "en": "advertising",
+  "exampleEn": "The company spends a lot of money on advertising.",
+  "exampleDe": "Das Unternehmen gibt viel Geld für Werbung aus."
+ },
+ "w1267": {
+  "en": "advertisement",
+  "acceptEn": [
+   "advert",
+   "ad",
+   "notice"
+  ],
+  "exampleEn": "We saw an advertisement for a new restaurant in the newspaper.",
+  "exampleDe": "Wir sahen eine Anzeige für ein neues Restaurant in der Zeitung."
+ },
+ "w1268": {
+  "en": "report",
+  "acceptEn": [
+   "feature",
+   "reportage"
+  ],
+  "exampleEn": "She wrote a report about life on a remote island.",
+  "exampleDe": "Sie schrieb eine Reportage über das Leben auf einer abgelegenen Insel."
+ }
+}

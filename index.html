@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Wordwise – Englisch, das bleibt.</title>
+    <meta name="description" content="Wordwise ist deine offlinefähige Englisch-Lernapp: 1.817 Grundwörter, intelligente Wiederholungen, eigene Wortlisten und Fortschritt – ohne Konto, ohne Tracking, ohne Netzwerkzwang.">
+    <meta name="theme-color" content="#F5EFE4">
+    <meta name="color-scheme" content="light dark">
+    <meta name="application-name" content="Wordwise">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Wordwise">
+    <meta name="format-detection" content="telephone=no">
+
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="./assets/fonts/fonts.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+    <div id="app" class="app-shell" aria-busy="true">
+      <div class="boot-screen" role="status" aria-live="polite">
+        <div class="boot-mark" aria-hidden="true">W</div>
+        <p class="boot-title">wordwise</p>
+        <p class="boot-note">Englisch, das bleibt.</p>
+      </div>
+    </div>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-relevant="additions"></div>
+    <div id="modal-root"></div>
+    <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <noscript>
+      <div class="noscript-card">
+        <h1>Wordwise braucht JavaScript</h1>
+        <p>Diese Lernapp läuft vollständig in deinem Browser. Bitte aktiviere JavaScript, um deinen Wortschatz zu lernen. Es werden keine Daten an einen Server gesendet.</p>
+      </div>
+    </noscript>
+  </body>
+</html>

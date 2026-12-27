@@ -1,0 +1,221 @@
+{
+  "mnemonics": {
+    "breakfast|Frühstück": "breakfast = break + fast: Das Frühstück bricht das Fasten der Nacht.",
+    "business|Geschäft": "business = busy + ness (y wird zu i) – wer busy ist, hat ein Geschäft.",
+    "necessary|notwendig": "necessary: one c, two s – ein c, zwei s.",
+    "address|Adresse": "address = ad + dress – zwei d, zwei s.",
+    "colleague|Kollege/Kollegin": "colleague = col + league – Kollegen bilden eine Liga.",
+    "believe|glauben": "believe enthält 'lie' – glaub keiner Lüge.",
+    "receive|empfangen": "receive: i before e, except after c – nach dem c steht ei.",
+    "because|weil": "because: be + cause – die Ursache (cause) ist der Grund.",
+    "chocolate|Schokolade": "chocolate = cho + cola + te – in der Mitte steckt 'cola'.",
+    "comfortable|bequem": "comfortable = comfort + able – erst 'comfort', dann '-able'.",
+    "vegetables|Gemüse": "In vegetables steckt 'tables' – Gemüse kommt auf den Tisch.",
+    "friend|Freund/in": "friend endet auf 'end' – ein Freund bleibt bis zum Ende.",
+    "useful|nützlich": "useful = use + ful – am Ende nur ein l.",
+    "hungry|hungrig": "hungry = hunger + y – das e fällt weg.",
+    "sun|Sonne": "Aus sun wird sunny – das n wird verdoppelt.",
+    "tomato|Tomate": "tomato: Plural tomatoes (wie potatoes) – mit e vor dem s.",
+    "leaf|Blatt": "leaf: Plural leaves – aus f wird ves.",
+    "sheep|Schaf": "sheep: Einzahl und Mehrzahl sind gleich – ein sheep, viele sheep.",
+    "listen|zuhören": "listen: Das t bleibt stumm – wie in 'castle'.",
+    "castle|Burg": "castle: Das t bleibt stumm – es klingt wie 'Kassel'.",
+    "island|Insel": "island: Das s bleibt stumm – 'land' ist zu hören.",
+    "foreign|fremd": "foreign: Das g bleibt stumm – wie in 'sign'.",
+    "honest|ehrlich": "honest: Das h bleibt stumm – wie in 'hour'.",
+    "answer|antworten": "answer: Das w bleibt stumm.",
+    "half|Hälfte": "half: Das l bleibt stumm – wie in 'walk'.",
+    "walk|gehen": "walk: Das l bleibt stumm.",
+    "whole|ganz": "whole: Das w bleibt stumm – es klingt wie 'hole'.",
+    "know|wissen": "know: Das k bleibt stumm – es klingt wie 'no'.",
+    "knee|Knie": "knee: Das k bleibt stumm – wie in 'know'.",
+    "sign|unterschreiben": "sign: Das g bleibt stumm – es klingt wie 'sine'.",
+    "autumn|Herbst": "autumn: Das n am Ende bleibt stumm – in den USA sagt man 'fall'.",
+    "enough|genug": "enough: Das 'gh' spricht man wie f.",
+    "laugh|lachen": "laugh: Das 'gh' am Ende spricht man wie f.",
+    "biscuit|Keks": "biscuit: Das 'ui' klingt wie ein kurzes i – 'biskit'."
+  },
+  "notes": {
+    "fast|schnell": "fast = schnell. Fasten heißt to fast; das deutsche 'fast' (= beinahe) heißt almost.",
+    "receipt|Quittung": "receipt = Quittung (das p bleibt stumm), nicht 'Rezept'. Rezept beim Arzt = prescription.",
+    "rent|mieten": "rent = mieten, nicht 'Rente'. Die Rente heißt pension.",
+    "rent|vermieten/mieten": "rent = vermieten oder mieten – nicht 'Rente'. 'In Rente gehen' heißt to retire.",
+    "gym|Fitnessstudio": "gym = Fitnessstudio, nicht 'Gymnasium'. Das Gymnasium heißt grammar school.",
+    "fabric|Stoff": "fabric = Stoff/Gewebe, nicht 'Fabrik'. Die Fabrik heißt factory.",
+    "map|Karte": "map = (Land-)Karte/Stadtplan, nicht 'Mappe'. Eine Mappe heißt folder.",
+    "spend|ausgeben": "spend = ausgeben (Geld oder Zeit), nicht 'spenden'. Spenden heißt to donate.",
+    "brave|mutig": "brave = mutig, nicht 'brav'. 'Brav' heißt well-behaved (oder good).",
+    "bean|Bohne": "bean = Bohne, nicht 'Bein'. Das Bein heißt leg.",
+    "peach|Pfirsich": "peach = Pfirsich, nicht 'Pech'. Pech heißt bad luck.",
+    "also|auch": "also = auch, nicht das deutsche 'also'. Deutsches 'also' heißt so oder therefore.",
+    "art|Kunst": "art = Kunst, nicht 'Art'. Die Art heißt way, kind oder sort.",
+    "rock|Fels": "rock = Fels (auch Rockmusik), nicht 'Rock' als Kleidungsstück. Der Rock heißt skirt.",
+    "trainers|Turnschuhe": "trainers (brit.) = Turnschuhe (US: sneakers) – nicht mit 'Trainer' verwechseln. Der Trainer heißt coach.",
+    "biscuit|Keks": "biscuit (brit.) = Keks, nicht 'Biskuit'. Biskuitkuchen heißt sponge cake.",
+    "chips|Pommes frites": "chips (brit.) = Pommes frites, nicht die deutschen 'Chips'. Die heißen crisps.",
+    "prescription|Rezept (Arzt)": "Rezept beim Arzt = prescription, nicht recipe; recipe ist das Kochrezept. Die Quittung heißt receipt.",
+    "hope|hoffen": "hope = hoffen; wait = warten. Das spanische esperar deckt beides ab – im Englischen sind es zwei Verben.",
+    "news|Nachricht": "news ist unzählbar und steht mit Singular: The news is good. Eine einzelne Nachricht = a piece of news.",
+    "furniture|Möbel": "furniture ist unzählbar: ein Möbelstück = a piece of furniture (nicht 'a furniture').",
+    "hair|Haar": "hair ist meist unzählbar: ihr Haar = her hair; ein einzelnes Haar = a hair."
+  },
+  "falseFriends": [
+    "fast|schnell",
+    "receipt|Quittung",
+    "rent|mieten",
+    "rent|vermieten/mieten",
+    "gym|Fitnessstudio",
+    "fabric|Stoff",
+    "map|Karte",
+    "spend|ausgeben",
+    "brave|mutig",
+    "bean|Bohne",
+    "peach|Pfirsich",
+    "also|auch",
+    "art|Kunst",
+    "rock|Fels",
+    "trainers|Turnschuhe",
+    "biscuit|Keks",
+    "chips|Pommes frites"
+  ],
+  "confusables": {
+    "accept|annehmen": [
+      "except|außer"
+    ],
+    "also|auch": [
+      "so|also"
+    ],
+    "coach|Trainer/in": [
+      "trainers|Turnschuhe"
+    ],
+    "desert|Wüste": [
+      "dessert|Nachtisch"
+    ],
+    "dessert|Nachtisch": [
+      "desert|Wüste"
+    ],
+    "except|außer": [
+      "accept|annehmen"
+    ],
+    "flour|Mehl": [
+      "flower|Blume"
+    ],
+    "flower|Blume": [
+      "flour|Mehl"
+    ],
+    "for|für": [
+      "four|vier"
+    ],
+    "four|vier": [
+      "for|für"
+    ],
+    "grammar school|Gymnasium": [
+      "gym|Fitnessstudio"
+    ],
+    "gym|Fitnessstudio": [
+      "grammar school|Gymnasium"
+    ],
+    "hear|hören": [
+      "here|hier",
+      "listen|zuhören"
+    ],
+    "here|hier": [
+      "hear|hören"
+    ],
+    "hour|Stunde": [
+      "our|unser/unsere"
+    ],
+    "listen|zuhören": [
+      "hear|hören"
+    ],
+    "look after|pflegen": [
+      "look at|anschauen",
+      "look for|suchen"
+    ],
+    "look at|anschauen": [
+      "look after|pflegen",
+      "look for|suchen",
+      "see|sehen"
+    ],
+    "look for|suchen": [
+      "look after|pflegen",
+      "look at|anschauen"
+    ],
+    "muscle|Muskel": [
+      "mussel|Miesmuschel"
+    ],
+    "mussel|Miesmuschel": [
+      "muscle|Muskel"
+    ],
+    "our|unser/unsere": [
+      "hour|Stunde"
+    ],
+    "pair|Paar": [
+      "pear|Birne"
+    ],
+    "pear|Birne": [
+      "pair|Paar"
+    ],
+    "practice|Praxis": [
+      "practise|üben"
+    ],
+    "practise|üben": [
+      "practice|Praxis"
+    ],
+    "read|lesen": [
+      "red|rot"
+    ],
+    "red|rot": [
+      "read|lesen"
+    ],
+    "right|rechts": [
+      "write|schreiben"
+    ],
+    "say|sagen": [
+      "tell|erzählen"
+    ],
+    "sea|Meer": [
+      "see|sehen"
+    ],
+    "see|sehen": [
+      "look at|anschauen",
+      "sea|Meer"
+    ],
+    "son|Sohn": [
+      "sun|Sonne"
+    ],
+    "so|also": [
+      "also|auch"
+    ],
+    "sun|Sonne": [
+      "son|Sohn"
+    ],
+    "tell|erzählen": [
+      "say|sagen"
+    ],
+    "to|zu": [
+      "two|zwei"
+    ],
+    "trainers|Turnschuhe": [
+      "coach|Trainer/in"
+    ],
+    "two|zwei": [
+      "to|zu"
+    ],
+    "way|Weg": [
+      "weigh|wiegen"
+    ],
+    "weak|schwach": [
+      "week|Woche"
+    ],
+    "week|Woche": [
+      "weak|schwach"
+    ],
+    "weigh|wiegen": [
+      "way|Weg"
+    ],
+    "write|schreiben": [
+      "right|rechts"
+    ]
+  }
+}

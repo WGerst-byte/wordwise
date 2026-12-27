@@ -1,0 +1,1750 @@
+{
+ "w0756": {
+  "en": "city",
+  "exampleEn": "The city is very busy during the Christmas season.",
+  "exampleDe": "Während der Weihnachtszeit ist die Stadt sehr belebt."
+ },
+ "w0757": {
+  "en": "village",
+  "exampleEn": "My grandparents live in a quiet village by the sea.",
+  "exampleDe": "Meine Großeltern leben in einem ruhigen Dorf am Meer."
+ },
+ "w0758": {
+  "en": "small village",
+  "acceptEn": [
+   "hamlet"
+  ],
+  "exampleEn": "We stayed in a small village high up in the mountains.",
+  "exampleDe": "Wir übernachteten in einem kleinen Dorf hoch oben in den Bergen."
+ },
+ "w0759": {
+  "en": "neighbourhood",
+  "acceptEn": [
+   "neighborhood",
+   "quarter",
+   "district"
+  ],
+  "exampleEn": "The bakery is in a friendly neighbourhood near the park.",
+  "exampleDe": "Die Bäckerei liegt in einem freundlichen Viertel in der Nähe des Parks."
+ },
+ "w0760": {
+  "en": "street",
+  "exampleEn": "Our street is very quiet on Sunday mornings.",
+  "exampleDe": "Sonntagmorgens ist unsere Straße sehr ruhig."
+ },
+ "w0761": {
+  "en": "avenue",
+  "acceptEn": [
+   "boulevard"
+  ],
+  "exampleEn": "Tall trees line both sides of the avenue.",
+  "exampleDe": "Hohe Bäume säumen beide Seiten der Allee."
+ },
+ "w0762": {
+  "en": "square",
+  "acceptEn": [
+   "town square",
+   "plaza"
+  ],
+  "exampleEn": "We met in the square in front of the town hall.",
+  "exampleDe": "Wir trafen uns auf dem Platz vor dem Rathaus."
+ },
+ "w0763": {
+  "en": "park",
+  "exampleEn": "The children are playing football in the park.",
+  "exampleDe": "Die Kinder spielen im Park Fußball."
+ },
+ "w0764": {
+  "en": "market",
+  "exampleEn": "We buy fresh vegetables at the market every Saturday.",
+  "exampleDe": "Wir kaufen jeden Samstag frisches Gemüse auf dem Markt."
+ },
+ "w0765": {
+  "en": "supermarket",
+  "exampleEn": "I need to stop at the supermarket on my way home.",
+  "exampleDe": "Ich muss auf dem Heimweg noch im Supermarkt einkaufen."
+ },
+ "w0766": {
+  "en": "shop",
+  "acceptEn": [
+   "store"
+  ],
+  "exampleEn": "The shop on the corner sells bread and milk.",
+  "exampleDe": "Das Geschäft an der Ecke verkauft Brot und Milch."
+ },
+ "w0767": {
+  "en": "shopping centre",
+  "acceptEn": [
+   "shopping center",
+   "mall"
+  ],
+  "exampleEn": "The new shopping centre has a cinema and twenty shops.",
+  "exampleDe": "Das neue Einkaufszentrum hat ein Kino und zwanzig Geschäfte."
+ },
+ "w0768": {
+  "en": "pharmacy",
+  "acceptEn": [
+   "chemist",
+   "chemist's",
+   "drugstore"
+  ],
+  "exampleEn": "The pharmacy on the main road is open until eight.",
+  "exampleDe": "Die Apotheke an der Hauptstraße ist bis acht Uhr geöffnet."
+ },
+ "w0769": {
+  "en": "school",
+  "exampleEn": "My little sister starts school in September.",
+  "exampleDe": "Meine kleine Schwester kommt im September in die Schule."
+ },
+ "w0770": {
+  "mergeInto": "w0769"
+ },
+ "w0771": {
+  "en": "grammar school",
+  "acceptEn": [
+   "high school",
+   "secondary school"
+  ],
+  "exampleEn": "He goes to a grammar school in the north of the city.",
+  "exampleDe": "Er geht auf ein Gymnasium im Norden der Stadt."
+ },
+ "w0772": {
+  "en": "university",
+  "exampleEn": "She wants to study medicine at a university in Scotland.",
+  "exampleDe": "Sie möchte an einer Universität in Schottland Medizin studieren."
+ },
+ "w0773": {
+  "en": "library",
+  "exampleEn": "I borrowed three books from the library yesterday.",
+  "exampleDe": "Ich habe mir gestern drei Bücher aus der Bibliothek ausgeliehen."
+ },
+ "w0774": {
+  "en": "museum",
+  "exampleEn": "The museum is free for children under twelve.",
+  "exampleDe": "Das Museum ist für Kinder unter zwölf Jahren kostenlos."
+ },
+ "w0775": {
+  "en": "theatre",
+  "acceptEn": [
+   "theater"
+  ],
+  "exampleEn": "We watched a brilliant play at the theatre last night.",
+  "exampleDe": "Wir haben uns gestern Abend im Theater ein großartiges Stück angesehen."
+ },
+ "w0776": {
+  "en": "cinema",
+  "acceptEn": [
+   "movie theatre",
+   "movie theater",
+   "the movies"
+  ],
+  "exampleEn": "Let's go to the cinema on Friday evening.",
+  "exampleDe": "Lass uns am Freitagabend ins Kino gehen."
+ },
+ "w0777": {
+  "en": "restaurant",
+  "exampleEn": "This Italian restaurant serves the best pizza in town.",
+  "exampleDe": "Dieses italienische Restaurant serviert die beste Pizza der Stadt."
+ },
+ "w0778": {
+  "en": "bar",
+  "exampleEn": "They had a drink at a small bar near the hotel.",
+  "exampleDe": "Sie tranken etwas in einer kleinen Bar in der Nähe des Hotels."
+ },
+ "w0779": {
+  "en": "café",
+  "acceptEn": [
+   "cafe",
+   "coffee shop"
+  ],
+  "exampleEn": "We had coffee and cake at a cosy café.",
+  "exampleDe": "Wir tranken Kaffee und aßen Kuchen in einem gemütlichen Café."
+ },
+ "w0780": {
+  "en": "hotel",
+  "exampleEn": "Our hotel is just five minutes from the beach.",
+  "exampleDe": "Unser Hotel ist nur fünf Minuten vom Strand entfernt."
+ },
+ "w0781": {
+  "en": "hostel",
+  "acceptEn": [
+   "youth hostel"
+  ],
+  "exampleEn": "We slept in a cheap hostel during our trip to Edinburgh.",
+  "exampleDe": "Während unserer Reise nach Edinburgh schliefen wir in einer billigen Herberge."
+ },
+ "w0782": {
+  "en": "station",
+  "acceptEn": [
+   "railway station",
+   "train station"
+  ],
+  "exampleEn": "I will meet you outside the station at noon.",
+  "exampleDe": "Ich treffe dich mittags vor dem Bahnhof."
+ },
+ "w0783": {
+  "en": "airport",
+  "exampleEn": "We arrived at the airport two hours before our flight.",
+  "exampleDe": "Wir kamen zwei Stunden vor unserem Flug am Flughafen an."
+ },
+ "w0784": {
+  "en": "port",
+  "acceptEn": [
+   "harbour",
+   "harbor"
+  ],
+  "exampleEn": "The ship left the port early this morning.",
+  "exampleDe": "Das Schiff verließ den Hafen heute früh."
+ },
+ "w0785": {
+  "en": "bus stop",
+  "acceptEn": [
+   "stop",
+   "tram stop"
+  ],
+  "exampleEn": "The next bus stop is right outside the hospital.",
+  "exampleDe": "Die nächste Haltestelle ist direkt vor dem Krankenhaus."
+ },
+ "w0786": {
+  "en": "underground",
+  "acceptEn": [
+   "Tube",
+   "subway",
+   "metro"
+  ],
+  "exampleEn": "We took the underground from the station to the museum.",
+  "exampleDe": "Wir nahmen die U-Bahn vom Bahnhof zum Museum."
+ },
+ "w0787": {
+  "en": "bus",
+  "exampleEn": "The number twelve bus goes directly to the city centre.",
+  "exampleDe": "Der Bus der Linie zwölf fährt direkt ins Stadtzentrum."
+ },
+ "w0788": {
+  "en": "train",
+  "exampleEn": "Our train leaves from platform four at half past nine.",
+  "exampleDe": "Unser Zug fährt um halb zehn von Gleis vier ab."
+ },
+ "w0789": {
+  "en": "tram",
+  "acceptEn": [
+   "streetcar",
+   "trolley"
+  ],
+  "exampleEn": "You can take the tram to the old town in ten minutes.",
+  "exampleDe": "Du kannst in zehn Minuten mit der Straßenbahn in die Altstadt fahren."
+ },
+ "w0790": {
+  "en": "taxi",
+  "exampleEn": "Let's take a taxi to the station because it's raining.",
+  "exampleDe": "Lass uns ein Taxi zum Bahnhof nehmen, weil es regnet."
+ },
+ "w0791": {
+  "en": "car",
+  "acceptEn": [
+   "automobile"
+  ],
+  "exampleEn": "We usually go to work by car.",
+  "exampleDe": "Wir fahren normalerweise mit dem Auto zur Arbeit."
+ },
+ "w0792": {
+  "en": "motorbike",
+  "acceptEn": [
+   "motorcycle"
+  ],
+  "exampleEn": "My uncle rides his motorbike to work in summer.",
+  "exampleDe": "Mein Onkel fährt im Sommer mit dem Motorrad zur Arbeit."
+ },
+ "w0793": {
+  "en": "bicycle",
+  "acceptEn": [
+   "bike"
+  ],
+  "exampleEn": "My bicycle has a flat tyre, so I walked today.",
+  "exampleDe": "Mein Fahrrad hat einen platten Reifen, deshalb bin ich heute gelaufen."
+ },
+ "w0794": {
+  "en": "scooter",
+  "acceptEn": [
+   "kick scooter"
+  ],
+  "exampleEn": "The children rode their scooters to the playground.",
+  "exampleDe": "Die Kinder fuhren mit ihren Rollern zum Spielplatz."
+ },
+ "w0795": {
+  "en": "lorry",
+  "acceptEn": [
+   "truck"
+  ],
+  "exampleEn": "A big lorry blocked the narrow road for an hour.",
+  "exampleDe": "Ein großer Lastwagen blockierte die enge Straße eine Stunde lang."
+ },
+ "w0796": {
+  "en": "van",
+  "acceptEn": [
+   "delivery van"
+  ],
+  "exampleEn": "The delivery van stopped right in front of our house.",
+  "exampleDe": "Der Lieferwagen hielt direkt vor unserem Haus."
+ },
+ "w0797": {
+  "en": "ship",
+  "exampleEn": "The ship sailed slowly along the coast towards the island.",
+  "exampleDe": "Das Schiff segelte langsam entlang der Küste in Richtung Insel."
+ },
+ "w0798": {
+  "en": "plane",
+  "acceptEn": [
+   "aeroplane",
+   "airplane",
+   "aircraft"
+  ],
+  "exampleEn": "Our plane landed just before the storm began.",
+  "exampleDe": "Unser Flugzeug landete kurz bevor der Sturm begann."
+ },
+ "w0799": {
+  "en": "helicopter",
+  "exampleEn": "A helicopter flew low over the river and the bridge.",
+  "exampleDe": "Ein Hubschrauber flog tief über den Fluss und die Brücke."
+ },
+ "w0800": {
+  "en": "country road",
+  "acceptEn": [
+   "rural road"
+  ],
+  "exampleEn": "We drove along a quiet country road through the hills.",
+  "exampleDe": "Wir fuhren eine ruhige Landstraße durch die Hügel."
+ },
+ "w0801": {
+  "en": "motorway",
+  "acceptEn": [
+   "freeway",
+   "highway"
+  ],
+  "exampleEn": "The motorway was busy, so the journey took much longer.",
+  "exampleDe": "Die Autobahn war voll, deshalb dauerte die Fahrt viel länger."
+ },
+ "w0802": {
+  "en": "way",
+  "acceptEn": [
+   "path",
+   "route"
+  ],
+  "exampleEn": "The way to the station goes past the old church.",
+  "exampleDe": "Der Weg zum Bahnhof führt an der alten Kirche vorbei."
+ },
+ "w0803": {
+  "en": "path",
+  "acceptEn": [
+   "trail",
+   "footpath"
+  ],
+  "exampleEn": "A narrow path leads through the forest to the lake.",
+  "exampleDe": "Ein schmaler Pfad führt durch den Wald zum See."
+ },
+ "w0804": {
+  "en": "bridge",
+  "exampleEn": "We walked across the old stone bridge at sunset.",
+  "exampleDe": "Wir gingen bei Sonnenuntergang über die alte Steinbrücke."
+ },
+ "w0805": {
+  "en": "tunnel",
+  "exampleEn": "The train entered a long tunnel under the mountain.",
+  "exampleDe": "Der Zug fuhr in einen langen Tunnel unter dem Berg."
+ },
+ "w0806": {
+  "en": "traffic light",
+  "acceptEn": [
+   "traffic lights"
+  ],
+  "exampleEn": "Turn left at the traffic light near the bank.",
+  "exampleDe": "Biege an der Ampel neben der Bank links ab."
+ },
+ "w0807": {
+  "en": "sign",
+  "exampleEn": "The sign at the entrance says the museum is closed.",
+  "exampleDe": "Das Schild am Eingang besagt, dass das Museum geschlossen ist."
+ },
+ "w0808": {
+  "en": "pavement",
+  "acceptEn": [
+   "sidewalk"
+  ],
+  "exampleEn": "Please walk on the pavement, not in the road.",
+  "exampleDe": "Bitte gehen Sie auf dem Bürgersteig und nicht auf der Straße."
+ },
+ "w0809": {
+  "en": "car park",
+  "acceptEn": [
+   "parking lot",
+   "parking"
+  ],
+  "exampleEn": "The car park behind the supermarket is usually full.",
+  "exampleDe": "Der Parkplatz hinter dem Supermarkt ist meistens voll."
+ },
+ "w0810": {
+  "en": "petrol station",
+  "acceptEn": [
+   "gas station",
+   "filling station"
+  ],
+  "exampleEn": "We stopped at a petrol station to fill up the car.",
+  "exampleDe": "Wir hielten an einer Tankstelle, um das Auto vollzutanken."
+ },
+ "w0811": {
+  "en": "garage",
+  "acceptEn": [
+   "workshop",
+   "repair shop"
+  ],
+  "exampleEn": "My car is at the garage for repairs this week.",
+  "exampleDe": "Mein Auto ist diese Woche zur Reparatur in der Werkstatt."
+ },
+ "w0812": {
+  "en": "bank",
+  "exampleEn": "I need to go to the bank to change some money.",
+  "exampleDe": "Ich muss zur Bank gehen, um Geld zu wechseln."
+ },
+ "w0813": {
+  "en": "cash machine",
+  "acceptEn": [
+   "ATM",
+   "cashpoint",
+   "cash dispenser"
+  ],
+  "exampleEn": "There is a cash machine just around the corner.",
+  "exampleDe": "Gleich um die Ecke gibt es einen Geldautomaten."
+ },
+ "w0814": {
+  "en": "post office",
+  "acceptEn": [
+   "post"
+  ],
+  "exampleEn": "I sent the parcel at the post office this morning.",
+  "exampleDe": "Ich habe das Paket heute Morgen bei der Post aufgegeben."
+ },
+ "w0815": {
+  "en": "town hall",
+  "acceptEn": [
+   "city hall"
+  ],
+  "exampleEn": "The town hall is the oldest building in the square.",
+  "exampleDe": "Das Rathaus ist das älteste Gebäude am Platz."
+ },
+ "w0816": {
+  "en": "church",
+  "exampleEn": "The little church stands on a hill above the village.",
+  "exampleDe": "Die kleine Kirche steht auf einem Hügel über dem Dorf."
+ },
+ "w0817": {
+  "en": "mosque",
+  "exampleEn": "The mosque has a beautiful garden and a tall minaret.",
+  "exampleDe": "Die Moschee hat einen wunderschönen Garten und ein hohes Minarett."
+ },
+ "w0818": {
+  "en": "synagogue",
+  "exampleEn": "The old synagogue is now a museum and a concert hall.",
+  "exampleDe": "Die alte Synagoge ist heute ein Museum und ein Konzertsaal."
+ },
+ "w0819": {
+  "en": "cemetery",
+  "acceptEn": [
+   "graveyard"
+  ],
+  "exampleEn": "The cemetery lies behind the church at the end of the village.",
+  "exampleDe": "Der Friedhof liegt hinter der Kirche am Ende des Dorfes."
+ },
+ "w0820": {
+  "en": "stadium",
+  "exampleEn": "Forty thousand fans filled the stadium for the final match.",
+  "exampleDe": "Vierzigtausend Fans füllten das Stadion zum Endspiel."
+ },
+ "w0821": {
+  "en": "swimming pool",
+  "acceptEn": [
+   "pool",
+   "lido"
+  ],
+  "exampleEn": "The swimming pool is closed for repairs until Monday.",
+  "exampleDe": "Das Schwimmbad ist bis Montag wegen Reparaturen geschlossen."
+ },
+ "w0822": {
+  "en": "gym",
+  "acceptEn": [
+   "fitness centre",
+   "fitness center"
+  ],
+  "exampleEn": "I go to the gym three times a week.",
+  "exampleDe": "Ich gehe dreimal pro Woche ins Fitnessstudio."
+ },
+ "w0823": {
+  "en": "playground",
+  "acceptEn": [
+   "play park"
+  ],
+  "exampleEn": "The new playground has a big slide and two swings.",
+  "exampleDe": "Der neue Spielplatz hat eine große Rutsche und zwei Schaukeln."
+ },
+ "w0824": {
+  "en": "fountain",
+  "exampleEn": "Tourists throw coins into the fountain in the main square.",
+  "exampleDe": "Touristen werfen Münzen in den Brunnen auf dem Hauptplatz."
+ },
+ "w0825": {
+  "en": "monument",
+  "acceptEn": [
+   "memorial"
+  ],
+  "exampleEn": "A tall monument stands in the middle of the park.",
+  "exampleDe": "Ein hohes Denkmal steht in der Mitte des Parks."
+ },
+ "w0826": {
+  "en": "castle",
+  "exampleEn": "The medieval castle overlooks the river and the whole town.",
+  "exampleDe": "Die mittelalterliche Burg überblickt den Fluss und die ganze Stadt."
+ },
+ "w0827": {
+  "en": "city wall",
+  "acceptEn": [
+   "town wall"
+  ],
+  "exampleEn": "Part of the old city wall is still standing today.",
+  "exampleDe": "Ein Teil der alten Stadtmauer steht noch heute."
+ },
+ "w0828": {
+  "en": "tower",
+  "exampleEn": "From the top of the tower you can see the sea.",
+  "exampleDe": "Von der Spitze des Turms aus kann man das Meer sehen."
+ },
+ "w0829": {
+  "en": "lighthouse",
+  "exampleEn": "The lighthouse on the cliff is visible from far away.",
+  "exampleDe": "Der Leuchtturm auf der Klippe ist schon von Weitem zu sehen."
+ },
+ "w0830": {
+  "en": "beach",
+  "exampleEn": "We spent the whole day on the beach in the sun.",
+  "exampleDe": "Wir verbrachten den ganzen Tag in der Sonne am Strand."
+ },
+ "w0831": {
+  "en": "promenade",
+  "acceptEn": [
+   "seafront",
+   "beach promenade"
+  ],
+  "exampleEn": "We went for a walk along the promenade after dinner.",
+  "exampleDe": "Nach dem Abendessen machten wir einen Spaziergang entlang der Strandpromenade."
+ },
+ "w0832": {
+  "en": "river",
+  "exampleEn": "The river flows through the city from east to west.",
+  "exampleDe": "Der Fluss fließt von Ost nach West durch die Stadt."
+ },
+ "w0833": {
+  "en": "lake",
+  "exampleEn": "We rented a small boat and rowed across the lake.",
+  "exampleDe": "Wir mieteten ein kleines Boot und ruderten über den See."
+ },
+ "w0834": {
+  "en": "mountain",
+  "exampleEn": "We climbed the highest mountain in the region.",
+  "exampleDe": "Wir bestiegen den höchsten Berg der Region."
+ },
+ "w0835": {
+  "en": "hill",
+  "exampleEn": "The old windmill stands on a steep hill.",
+  "exampleDe": "Die alte Windmühle steht auf einem steilen Hügel."
+ },
+ "w0836": {
+  "en": "valley",
+  "exampleEn": "A small village lies at the bottom of the valley.",
+  "exampleDe": "Ein kleines Dorf liegt am Grund des Tals."
+ },
+ "w0837": {
+  "en": "forest",
+  "acceptEn": [
+   "wood",
+   "woods"
+  ],
+  "exampleEn": "We picked mushrooms in the forest behind the farm.",
+  "exampleDe": "Wir sammelten Pilze im Wald hinter dem Bauernhof."
+ },
+ "w0838": {
+  "en": "countryside",
+  "acceptEn": [
+   "country"
+  ],
+  "exampleEn": "We spent the weekend in the countryside with my grandparents.",
+  "exampleDe": "Wir verbrachten das Wochenende bei meinen Großeltern auf dem Land."
+ },
+ "w0839": {
+  "en": "farm",
+  "exampleEn": "My aunt keeps goats and chickens on her farm.",
+  "exampleDe": "Meine Tante hält Ziegen und Hühner auf ihrem Bauernhof."
+ },
+ "w0840": {
+  "en": "industrial estate",
+  "acceptEn": [
+   "industrial park",
+   "business park"
+  ],
+  "exampleEn": "The new factory was built on an industrial estate near the motorway.",
+  "exampleDe": "Die neue Fabrik wurde in einem Gewerbegebiet nahe der Autobahn gebaut."
+ },
+ "w0841": {
+  "en": "border",
+  "acceptEn": [
+   "frontier"
+  ],
+  "exampleEn": "You need your passport to cross the border into Switzerland.",
+  "exampleDe": "Sie brauchen Ihren Reisepass, um die Grenze in die Schweiz zu überqueren."
+ },
+ "w0842": {
+  "en": "customs",
+  "exampleEn": "It took us twenty minutes to get through customs.",
+  "exampleDe": "Es dauerte zwanzig Minuten, bis wir durch den Zoll waren."
+ },
+ "w0843": {
+  "en": "address",
+  "exampleEn": "Please write your name and address on this form.",
+  "exampleDe": "Bitte schreiben Sie Ihren Namen und Ihre Adresse auf dieses Formular."
+ },
+ "w0844": {
+  "en": "map",
+  "exampleEn": "Can you show me the station on this map?",
+  "exampleDe": "Kannst du mir den Bahnhof auf dieser Karte zeigen?"
+ },
+ "w0845": {
+  "en": "plan",
+  "acceptEn": [
+   "map",
+   "street map"
+  ],
+  "exampleEn": "The plan shows all the bus routes in the city.",
+  "exampleDe": "Der Plan zeigt alle Buslinien der Stadt."
+ },
+ "w0846": {
+  "en": "ticket",
+  "acceptEn": [
+   "travel ticket",
+   "train ticket"
+  ],
+  "exampleEn": "You can buy your train ticket at the machine.",
+  "exampleDe": "Du kannst deine Fahrkarte am Automaten kaufen."
+ },
+ "w0847": {
+  "en": "card",
+  "exampleEn": "Can I pay by card or only in cash?",
+  "exampleDe": "Kann ich mit Karte zahlen oder nur bar?"
+ },
+ "w0848": {
+  "en": "transport",
+  "acceptEn": [
+   "transportation",
+   "traffic"
+  ],
+  "exampleEn": "Public transport in this city is cheap and reliable.",
+  "exampleDe": "Der öffentliche Verkehr in dieser Stadt ist günstig und zuverlässig."
+ },
+ "w0849": {
+  "en": "trip",
+  "acceptEn": [
+   "journey"
+  ],
+  "exampleEn": "Our trip to Scotland was short but wonderful.",
+  "exampleDe": "Unsere Reise nach Schottland war kurz, aber wunderbar."
+ },
+ "w0850": {
+  "en": "travel",
+  "exampleEn": "I love to travel by train whenever I have time.",
+  "exampleDe": "Ich reise gern mit dem Zug, wann immer ich Zeit habe."
+ },
+ "w0851": {
+  "en": "drive",
+  "exampleEn": "My father drives me to school every morning.",
+  "exampleDe": "Mein Vater fährt mich jeden Morgen zur Schule."
+ },
+ "w0852": {
+  "en": "park",
+  "exampleEn": "You cannot park your car in front of the entrance.",
+  "exampleDe": "Du darfst dein Auto nicht vor dem Eingang parken."
+ },
+ "w0853": {
+  "en": "walk",
+  "exampleEn": "We usually walk to the bakery on Sunday mornings.",
+  "exampleDe": "Sonntagmorgens gehen wir meistens zu Fuß zur Bäckerei."
+ },
+ "w0854": {
+  "en": "run",
+  "acceptEn": [
+   "jog"
+  ],
+  "exampleEn": "I try to run in the park three times a week.",
+  "exampleDe": "Ich versuche, dreimal in der Woche im Park zu laufen."
+ },
+ "w0855": {
+  "en": "wait",
+  "exampleEn": "Please wait here until the bus arrives.",
+  "exampleDe": "Bitte warten Sie hier, bis der Bus kommt."
+ },
+ "w0856": {
+  "en": "arrive",
+  "exampleEn": "The train will arrive at platform three in ten minutes.",
+  "exampleDe": "Der Zug kommt in zehn Minuten auf Gleis drei an."
+ },
+ "w0857": {
+  "en": "go out",
+  "acceptEn": [
+   "head out"
+  ],
+  "exampleEn": "We are going out for dinner tonight to celebrate.",
+  "exampleDe": "Wir gehen heute Abend zum Essen aus, um zu feiern."
+ },
+ "w0858": {
+  "en": "depart",
+  "acceptEn": [
+   "leave",
+   "set off",
+   "set out"
+  ],
+  "exampleEn": "We depart for Italy on Friday morning.",
+  "exampleDe": "Wir reisen am Freitagmorgen nach Italien ab."
+ },
+ "w0859": {
+  "en": "return",
+  "acceptEn": [
+   "come back",
+   "go back",
+   "get back"
+  ],
+  "exampleEn": "She will return from her holiday next week.",
+  "exampleDe": "Sie wird nächste Woche aus ihrem Urlaub zurückkehren."
+ },
+ "w0860": {
+  "en": "go",
+  "exampleEn": "I go to the gym every Tuesday and Thursday.",
+  "exampleDe": "Ich gehe jeden Dienstag und Donnerstag ins Fitnessstudio."
+ },
+ "w0861": {
+  "en": "come",
+  "exampleEn": "Can you come to my party on Saturday?",
+  "exampleDe": "Kommst du am Samstag zu meiner Party?"
+ },
+ "w0862": {
+  "en": "cross",
+  "exampleEn": "Look both ways before you cross the road.",
+  "exampleDe": "Schau in beide Richtungen, bevor du die Straße überquerst."
+ },
+ "w0863": {
+  "en": "turn",
+  "acceptEn": [
+   "turn off"
+  ],
+  "exampleEn": "Turn left at the next corner and you will see the station.",
+  "exampleDe": "Biege an der nächsten Ecke links ab, dann siehst du den Bahnhof."
+ },
+ "w0864": {
+  "en": "go on",
+  "acceptEn": [
+   "continue",
+   "carry on",
+   "walk on"
+  ],
+  "exampleEn": "Go on for about two hundred metres and then turn right.",
+  "exampleDe": "Gehen Sie etwa zweihundert Meter weiter und biegen Sie dann rechts ab."
+ },
+ "w0865": {
+  "en": "stop",
+  "acceptEn": [
+   "halt"
+  ],
+  "exampleEn": "The car stopped in front of the hotel.",
+  "exampleDe": "Das Auto hielt vor dem Hotel an."
+ },
+ "w0866": {
+  "en": "get on",
+  "acceptEn": [
+   "get in",
+   "board"
+  ],
+  "exampleEn": "We got on the bus at the station.",
+  "exampleDe": "Wir stiegen am Bahnhof in den Bus ein."
+ },
+ "w0867": {
+  "en": "get off",
+  "acceptEn": [
+   "get out",
+   "alight"
+  ],
+  "exampleEn": "Get off at the next stop and walk back fifty metres.",
+  "exampleDe": "Steigen Sie an der nächsten Haltestelle aus und gehen Sie fünfzig Meter zurück."
+ },
+ "w0868": {
+  "en": "nature",
+  "exampleEn": "We spent the whole weekend enjoying nature in the mountains.",
+  "exampleDe": "Wir verbrachten das ganze Wochenende in den Bergen und genossen die Natur."
+ },
+ "w0869": {
+  "en": "world",
+  "exampleEn": "She dreams of travelling around the world after university.",
+  "exampleDe": "Sie träumt davon, nach der Universität um die Welt zu reisen."
+ },
+ "w0870": {
+  "en": "earth",
+  "acceptEn": [
+   "ground",
+   "soil",
+   "land"
+  ],
+  "exampleEn": "The farmer planted the seeds in the soft earth.",
+  "exampleDe": "Der Bauer pflanzte die Samen in die weiche Erde."
+ },
+ "w0871": {
+  "en": "sky",
+  "exampleEn": "The sky turned bright orange just before sunset.",
+  "exampleDe": "Der Himmel färbte sich kurz vor Sonnenuntergang leuchtend orange."
+ },
+ "w0872": {
+  "en": "sun",
+  "exampleEn": "The sun came out after three days of rain.",
+  "exampleDe": "Nach drei Tagen Regen kam die Sonne heraus."
+ },
+ "w0873": {
+  "en": "moon",
+  "exampleEn": "The moon was huge and bright last night.",
+  "exampleDe": "Der Mond war letzte Nacht riesig und hell."
+ },
+ "w0874": {
+  "en": "star",
+  "exampleEn": "We could see thousands of stars from the mountain hut.",
+  "exampleDe": "Von der Berghütte aus konnten wir tausende Sterne sehen."
+ },
+ "w0875": {
+  "en": "planet",
+  "exampleEn": "Earth is the only planet where people can live.",
+  "exampleDe": "Die Erde ist der einzige Planet, auf dem Menschen leben können."
+ },
+ "w0876": {
+  "en": "universe",
+  "exampleEn": "Scientists still know very little about the beginning of the universe.",
+  "exampleDe": "Wissenschaftler wissen noch immer sehr wenig über den Anfang des Universums."
+ },
+ "w0877": {
+  "en": "space",
+  "de": "Weltraum",
+  "acceptEn": [
+   "outer space"
+  ],
+  "exampleEn": "The earth looks beautiful from space.",
+  "exampleDe": "Die Erde sieht aus dem Weltraum wunderschön aus."
+ },
+ "w0878": {
+  "en": "cloud",
+  "exampleEn": "Dark clouds gathered above the mountains before the storm.",
+  "exampleDe": "Dunkle Wolken zogen vor dem Sturm über den Bergen auf."
+ },
+ "w0879": {
+  "en": "rain",
+  "exampleEn": "We stayed indoors because of the heavy rain.",
+  "exampleDe": "Wegen des starken Regens blieben wir drinnen."
+ },
+ "w0880": {
+  "en": "snow",
+  "exampleEn": "The snow covered the whole village in one night.",
+  "exampleDe": "Der Schnee bedeckte das ganze Dorf in einer Nacht."
+ },
+ "w0881": {
+  "en": "hail",
+  "exampleEn": "Many cars were damaged by hail during the summer storm.",
+  "exampleDe": "Viele Autos wurden während des Sommersturms durch Hagel beschädigt."
+ },
+ "w0882": {
+  "en": "wind",
+  "exampleEn": "A cold wind blew across the empty beach.",
+  "exampleDe": "Ein kalter Wind wehte über den leeren Strand."
+ },
+ "w0883": {
+  "en": "storm",
+  "exampleEn": "The storm knocked down several trees in our street.",
+  "exampleDe": "Der Sturm riss in unserer Straße mehrere Bäume um."
+ },
+ "w0884": {
+  "en": "thunder",
+  "exampleEn": "The thunder was so loud that the dog hid under the sofa.",
+  "exampleDe": "Der Donner war so laut, dass sich der Hund unter dem Sofa versteckte."
+ },
+ "w0885": {
+  "en": "lightning",
+  "acceptEn": [
+   "flash of lightning"
+  ],
+  "exampleEn": "A flash of lightning lit up the night sky.",
+  "exampleDe": "Ein Blitz erhellte den Nachthimmel."
+ },
+ "w0886": {
+  "en": "rainbow",
+  "exampleEn": "A beautiful rainbow appeared over the valley after the rain.",
+  "exampleDe": "Nach dem Regen erschien ein wunderschöner Regenbogen über dem Tal."
+ },
+ "w0887": {
+  "en": "fog",
+  "acceptEn": [
+   "mist"
+  ],
+  "exampleEn": "Thick fog made driving on the motorway dangerous.",
+  "exampleDe": "Dichter Nebel machte das Fahren auf der Autobahn gefährlich."
+ },
+ "w0888": {
+  "en": "dew",
+  "exampleEn": "The grass was wet with dew in the early morning.",
+  "exampleDe": "Das Gras war am frühen Morgen vom Tau nass."
+ },
+ "w0889": {
+  "en": "heat",
+  "acceptEn": [
+   "hot weather"
+  ],
+  "exampleEn": "The heat in the city was hard to bear.",
+  "exampleDe": "Die Hitze in der Stadt war kaum zu ertragen."
+ },
+ "w0890": {
+  "en": "cold",
+  "acceptEn": [
+   "coldness"
+  ],
+  "exampleEn": "The cold kept us indoors for most of the week.",
+  "exampleDe": "Die Kälte hielt uns den größten Teil der Woche drinnen."
+ },
+ "w0891": {
+  "en": "temperature",
+  "exampleEn": "The temperature dropped below zero again last night.",
+  "exampleDe": "Die Temperatur fiel letzte Nacht wieder unter null."
+ },
+ "w0892": {
+  "en": "climate",
+  "exampleEn": "The climate here is mild and wet all year round.",
+  "exampleDe": "Das Klima ist hier das ganze Jahr über mild und feucht."
+ },
+ "w0893": {
+  "en": "weather",
+  "exampleEn": "The weather is lovely today, so let's go to the beach.",
+  "exampleDe": "Das Wetter ist heute herrlich, also lass uns an den Strand gehen.",
+  "de": "Wetter"
+ },
+ "w0894": {
+  "en": "season",
+  "acceptEn": [
+   "time of year"
+  ],
+  "exampleEn": "Autumn is my favourite season because the leaves are so colourful.",
+  "exampleDe": "Der Herbst ist meine liebste Jahreszeit, weil die Blätter so bunt sind."
+ },
+ "w0895": {
+  "en": "spring",
+  "exampleEn": "In spring, the gardens are full of colourful flowers.",
+  "exampleDe": "Im Frühling sind die Gärten voller bunter Blumen."
+ },
+ "w0896": {
+  "en": "summer",
+  "exampleEn": "We spent our summer holidays at my aunt's house in Wales.",
+  "exampleDe": "Unsere Sommerferien verbrachten wir im Haus meiner Tante in Wales."
+ },
+ "w0897": {
+  "en": "autumn",
+  "acceptEn": [
+   "fall"
+  ],
+  "exampleEn": "The leaves turn brown and red in autumn.",
+  "exampleDe": "Im Herbst werden die Blätter braun und rot."
+ },
+ "w0898": {
+  "en": "winter",
+  "exampleEn": "We rarely get much snow here in winter.",
+  "exampleDe": "Bei uns gibt es im Winter selten viel Schnee."
+ },
+ "w0899": {
+  "en": "sunrise",
+  "exampleEn": "We got up early to watch the sunrise from the hill.",
+  "exampleDe": "Wir standen früh auf, um den Sonnenaufgang vom Hügel aus zu beobachten."
+ },
+ "w0900": {
+  "en": "sunset",
+  "acceptEn": [
+   "sundown"
+  ],
+  "exampleEn": "The sunset over the sea was simply breathtaking.",
+  "exampleDe": "Der Sonnenuntergang über dem Meer war einfach atemberaubend."
+ },
+ "w0901": {
+  "en": "shadow",
+  "acceptEn": [
+   "shade"
+  ],
+  "exampleEn": "The big tree casts a long shadow on the lawn.",
+  "exampleDe": "Der große Baum wirft einen langen Schatten auf den Rasen."
+ },
+ "w0902": {
+  "en": "air",
+  "exampleEn": "The air in the mountains smelled fresh and clean.",
+  "exampleDe": "Die Luft in den Bergen roch frisch und sauber."
+ },
+ "w0903": {
+  "en": "oxygen",
+  "exampleEn": "Plants produce oxygen that animals and people need to breathe.",
+  "exampleDe": "Pflanzen produzieren Sauerstoff, den Tiere und Menschen zum Atmen brauchen."
+ },
+ "w0904": {
+  "en": "fire",
+  "exampleEn": "We sat around the fire and sang old songs.",
+  "exampleDe": "Wir saßen um das Feuer und sangen alte Lieder."
+ },
+ "w0905": {
+  "en": "sand",
+  "exampleEn": "The children built a huge castle in the sand.",
+  "exampleDe": "Die Kinder bauten eine riesige Burg im Sand."
+ },
+ "w0906": {
+  "en": "stone",
+  "acceptEn": [
+   "rock"
+  ],
+  "exampleEn": "He threw a small stone into the pond.",
+  "exampleDe": "Er warf einen kleinen Stein in den Teich."
+ },
+ "w0907": {
+  "en": "rock",
+  "acceptEn": [
+   "boulder"
+  ],
+  "exampleEn": "The heavy rock fell onto the path during the storm.",
+  "exampleDe": "Der schwere Fels stürzte während des Sturms auf den Pfad."
+ },
+ "w0908": {
+  "en": "volcano",
+  "exampleEn": "The volcano last erupted more than a hundred years ago.",
+  "exampleDe": "Der Vulkan brach zuletzt vor mehr als hundert Jahren aus."
+ },
+ "w0909": {
+  "en": "earthquake",
+  "exampleEn": "The earthquake damaged hundreds of houses in the region.",
+  "exampleDe": "Das Erdbeben beschädigte hunderte Häuser in der Region."
+ },
+ "w0910": {
+  "en": "flood",
+  "acceptEn": [
+   "flooding"
+  ],
+  "exampleEn": "The heavy rain caused a flood in the old town.",
+  "exampleDe": "Der starke Regen verursachte in der Altstadt eine Überschwemmung."
+ },
+ "w0911": {
+  "en": "drought",
+  "exampleEn": "The long drought left the fields brown and dry.",
+  "exampleDe": "Die lange Dürre hinterließ braune und trockene Felder."
+ },
+ "w0912": {
+  "en": "sea",
+  "acceptEn": [
+   "ocean"
+  ],
+  "exampleEn": "We swam in the sea even though the water was cold.",
+  "exampleDe": "Wir schwammen im Meer, obwohl das Wasser kalt war."
+ },
+ "w0913": {
+  "en": "ocean",
+  "acceptEn": [
+   "sea"
+  ],
+  "exampleEn": "Many plastic bottles end up in the ocean every year.",
+  "exampleDe": "Jedes Jahr landen viele Plastikflaschen im Ozean."
+ },
+ "w0914": {
+  "en": "coast",
+  "acceptEn": [
+   "shore",
+   "seaside"
+  ],
+  "exampleEn": "We drove along the coast and stopped at several small bays.",
+  "exampleDe": "Wir fuhren die Küste entlang und hielten an mehreren kleinen Buchten."
+ },
+ "w0915": {
+  "en": "island",
+  "exampleEn": "They spent a week on a small island near Greece.",
+  "exampleDe": "Sie verbrachten eine Woche auf einer kleinen Insel bei Griechenland."
+ },
+ "w0916": {
+  "en": "peninsula",
+  "exampleEn": "The peninsula stretches far into the sea.",
+  "exampleDe": "Die Halbinsel reicht weit ins Meer hinein."
+ },
+ "w0917": {
+  "en": "gulf",
+  "exampleEn": "The oil tanker sailed slowly into the gulf.",
+  "exampleDe": "Der Öltanker fuhr langsam in den Golf."
+ },
+ "w0918": {
+  "en": "bay",
+  "acceptEn": [
+   "cove"
+  ],
+  "exampleEn": "A small fishing boat lay quietly in the bay.",
+  "exampleDe": "Ein kleines Fischerboot lag ruhig in der Bucht."
+ },
+ "w0919": {
+  "en": "cape",
+  "acceptEn": [
+   "headland",
+   "point"
+  ],
+  "exampleEn": "The lighthouse stands at the tip of the cape.",
+  "exampleDe": "Der Leuchtturm steht an der Spitze des Kaps."
+ },
+ "w0920": {
+  "en": "stream",
+  "acceptEn": [
+   "brook",
+   "creek"
+  ],
+  "exampleEn": "A clear stream runs through the meadow behind the house.",
+  "exampleDe": "Ein klarer Bach fließt durch die Wiese hinter dem Haus."
+ },
+ "w0921": {
+  "en": "lagoon",
+  "exampleEn": "The small lagoon is perfect for swimming with children.",
+  "exampleDe": "Die kleine Lagune eignet sich ideal zum Schwimmen mit Kindern."
+ },
+ "w0922": {
+  "en": "swamp",
+  "acceptEn": [
+   "marsh",
+   "bog"
+  ],
+  "exampleEn": "Rare birds live in the swamp near the river.",
+  "exampleDe": "Seltene Vögel leben im Sumpf in der Nähe des Flusses."
+ },
+ "w0923": {
+  "en": "jungle",
+  "exampleEn": "The explorers cut their way through the thick jungle.",
+  "exampleDe": "Die Forscher bahnten sich ihren Weg durch den dichten Dschungel."
+ },
+ "w0924": {
+  "mergeInto": "w0923"
+ },
+ "w0925": {
+  "en": "desert",
+  "exampleEn": "Camels can travel for days across the hot desert.",
+  "exampleDe": "Kamele können tagelang durch die heiße Wüste reisen."
+ },
+ "w0926": {
+  "en": "oasis",
+  "exampleEn": "We found a small oasis with palm trees and fresh water.",
+  "exampleDe": "Wir fanden eine kleine Oase mit Palmen und frischem Wasser."
+ },
+ "w0927": {
+  "en": "meadow",
+  "exampleEn": "Cows were grazing peacefully in the green meadow.",
+  "exampleDe": "Kühe weideten friedlich auf der grünen Wiese."
+ },
+ "w0928": {
+  "en": "field",
+  "exampleEn": "The farmers are working in the field from early morning.",
+  "exampleDe": "Die Bauern arbeiten schon am frühen Morgen auf dem Feld."
+ },
+ "w0929": {
+  "en": "vegetable garden",
+  "acceptEn": [
+   "kitchen garden",
+   "vegetable patch"
+  ],
+  "exampleEn": "My grandfather grows potatoes and carrots in his vegetable garden.",
+  "exampleDe": "Mein Großvater baut in seinem Gemüsegarten Kartoffeln und Möhren an."
+ },
+ "w0930": {
+  "en": "flower",
+  "exampleEn": "She picked a yellow flower and put it in a vase.",
+  "exampleDe": "Sie pflückte eine gelbe Blume und stellte sie in eine Vase."
+ },
+ "w0931": {
+  "en": "rose",
+  "exampleEn": "He gave his mother a red rose for her birthday.",
+  "exampleDe": "Er schenkte seiner Mutter eine rote Rose zum Geburtstag."
+ },
+ "w0932": {
+  "en": "daisy",
+  "exampleEn": "She made a chain of daisies in the garden.",
+  "exampleDe": "Sie bastelte im Garten eine Kette aus Gänseblümchen."
+ },
+ "w0933": {
+  "en": "tulip",
+  "exampleEn": "The tulips in front of the town hall are already in bloom.",
+  "exampleDe": "Die Tulpen vor dem Rathaus blühen bereits."
+ },
+ "w0934": {
+  "en": "sunflower",
+  "exampleEn": "A tall sunflower grew beside our kitchen window.",
+  "exampleDe": "Eine hohe Sonnenblume wuchs neben unserem Küchenfenster."
+ },
+ "w0935": {
+  "en": "carnation",
+  "exampleEn": "My grandmother grows pink carnations in her garden.",
+  "exampleDe": "Meine Großmutter zieht rosa Nelken in ihrem Garten."
+ },
+ "w0936": {
+  "en": "lily",
+  "exampleEn": "The white lilies in the vase smell wonderful.",
+  "exampleDe": "Die weißen Lilien in der Vase duften wunderbar."
+ },
+ "w0937": {
+  "en": "orchid",
+  "exampleEn": "Her orchid finally opened its first flower this week.",
+  "exampleDe": "Ihre Orchidee hat diese Woche endlich ihre erste Blüte geöffnet."
+ },
+ "w0938": {
+  "en": "tree",
+  "exampleEn": "There is a huge oak tree in front of the school.",
+  "exampleDe": "Vor der Schule steht eine riesige Eiche."
+ },
+ "w0939": {
+  "en": "bush",
+  "acceptEn": [
+   "shrub"
+  ],
+  "exampleEn": "A blackbird built its nest in the bush by the fence.",
+  "exampleDe": "Eine Amsel baute ihr Nest in den Strauch am Zaun."
+ },
+ "w0940": {
+  "en": "grass",
+  "exampleEn": "The grass in the park was still wet from the rain.",
+  "exampleDe": "Das Gras im Park war vom Regen noch nass."
+ },
+ "w0941": {
+  "en": "plant",
+  "exampleEn": "This plant needs water and plenty of sunlight.",
+  "exampleDe": "Diese Pflanze braucht Wasser und viel Sonnenlicht."
+ },
+ "w0942": {
+  "en": "leaf",
+  "exampleEn": "A single yellow leaf fell slowly onto the ground.",
+  "exampleDe": "Ein einzelnes gelbes Blatt fiel langsam zu Boden."
+ },
+ "w0943": {
+  "en": "branch",
+  "acceptEn": [
+   "twig"
+  ],
+  "exampleEn": "A bird was singing on the branch outside my window.",
+  "exampleDe": "Ein Vogel sang auf dem Zweig vor meinem Fenster."
+ },
+ "w0944": {
+  "en": "trunk",
+  "exampleEn": "Someone had carved their initials into the tree trunk.",
+  "exampleDe": "Jemand hatte seine Initialen in den Baumstamm geritzt."
+ },
+ "w0945": {
+  "en": "root",
+  "exampleEn": "The old tree has roots that reach deep into the ground.",
+  "exampleDe": "Der alte Baum hat Wurzeln, die tief in den Boden reichen."
+ },
+ "w0946": {
+  "en": "seed",
+  "exampleEn": "We planted a seed and waited for it to grow.",
+  "exampleDe": "Wir pflanzten einen Samen und warteten darauf, dass er wächst."
+ },
+ "w0947": {
+  "en": "fruit",
+  "exampleEn": "The fruit on that tree is not ripe yet.",
+  "exampleDe": "Die Frucht an diesem Baum ist noch nicht reif."
+ },
+ "w0948": {
+  "en": "animal",
+  "exampleEn": "The zoo cares for animals from all over the world.",
+  "exampleDe": "Der Zoo kümmert sich um Tiere aus der ganzen Welt."
+ },
+ "w0949": {
+  "en": "mammal",
+  "exampleEn": "The whale is the largest mammal on the planet.",
+  "exampleDe": "Der Wal ist das größte Säugetier der Erde."
+ },
+ "w0950": {
+  "en": "bird",
+  "exampleEn": "A small bird was sitting on the garden fence.",
+  "exampleDe": "Ein kleiner Vogel saß auf dem Gartenzaun."
+ },
+ "w0951": {
+  "mergeInto": "w0950"
+ },
+ "w0952": {
+  "en": "fish",
+  "exampleEn": "We caught three fish in the river this afternoon.",
+  "exampleDe": "Wir haben heute Nachmittag drei Fische im Fluss gefangen.",
+  "de": "Fisch (Tier)"
+ },
+ "w0953": {
+  "en": "reptile",
+  "exampleEn": "Most reptiles need warmth from the sun to stay active.",
+  "exampleDe": "Die meisten Reptilien brauchen die Wärme der Sonne, um aktiv zu bleiben."
+ },
+ "w0954": {
+  "en": "amphibian",
+  "exampleEn": "Frogs are amphibians that live near water and in damp places.",
+  "exampleDe": "Frösche sind Amphibien, die in Wassernähe und an feuchten Orten leben."
+ },
+ "w0955": {
+  "en": "insect",
+  "acceptEn": [
+   "bug"
+  ],
+  "exampleEn": "An insect crawled slowly across the kitchen table.",
+  "exampleDe": "Ein Insekt kroch langsam über den Küchentisch."
+ },
+ "w0956": {
+  "en": "dog",
+  "exampleEn": "Our dog barks happily whenever the postman arrives.",
+  "exampleDe": "Unser Hund bellt fröhlich, wann immer der Briefträger kommt."
+ },
+ "w0957": {
+  "en": "puppy",
+  "acceptEn": [
+   "pup"
+  ],
+  "exampleEn": "The puppy played with an old tennis ball for hours.",
+  "exampleDe": "Der Welpe spielte stundenlang mit einem alten Tennisball."
+ },
+ "w0958": {
+  "en": "cat",
+  "exampleEn": "The cat is sleeping on the warm windowsill.",
+  "exampleDe": "Die Katze schläft auf der warmen Fensterbank."
+ },
+ "w0959": {
+  "en": "kitten",
+  "acceptEn": [
+   "kitty"
+  ],
+  "exampleEn": "Their new kitten is only eight weeks old.",
+  "exampleDe": "Ihr neues Kätzchen ist erst acht Wochen alt."
+ },
+ "w0960": {
+  "en": "horse",
+  "exampleEn": "She rode her horse along the beach every morning.",
+  "exampleDe": "Sie ritt jeden Morgen mit ihrem Pferd am Strand entlang."
+ },
+ "w0961": {
+  "en": "mare",
+  "exampleEn": "The mare and her foal stood quietly in the field.",
+  "exampleDe": "Die Stute und ihr Fohlen standen ruhig auf dem Feld."
+ },
+ "w0962": {
+  "en": "foal",
+  "exampleEn": "The young foal stayed close to its mother all day.",
+  "exampleDe": "Das junge Fohlen blieb den ganzen Tag in der Nähe seiner Mutter."
+ },
+ "w0963": {
+  "en": "cow",
+  "exampleEn": "Each cow on the farm has a name and a bell.",
+  "exampleDe": "Jede Kuh auf dem Bauernhof hat einen Namen und eine Glocke."
+ },
+ "w0964": {
+  "en": "bull",
+  "exampleEn": "The farmer keeps a strong black bull behind the old barn.",
+  "exampleDe": "Der Bauer hält einen starken schwarzen Stier hinter der alten Scheune."
+ },
+ "w0965": {
+  "en": "calf",
+  "exampleEn": "The newborn calf drank milk from its mother.",
+  "exampleDe": "Das neugeborene Kalb trank Milch von seiner Mutter."
+ },
+ "w0966": {
+  "en": "sheep",
+  "exampleEn": "A flock of sheep was grazing on the hillside.",
+  "exampleDe": "Eine Herde Schafe weidete am Hang."
+ },
+ "w0967": {
+  "en": "goat",
+  "exampleEn": "The goat ate the leaves from the low branches.",
+  "exampleDe": "Die Ziege fraß die Blätter von den unteren Zweigen."
+ },
+ "w0968": {
+  "en": "pig",
+  "acceptEn": [
+   "hog",
+   "swine"
+  ],
+  "exampleEn": "The farmer feeds his pigs twice a day.",
+  "exampleDe": "Der Bauer füttert seine Schweine zweimal am Tag."
+ },
+ "w0969": {
+  "en": "wild boar",
+  "acceptEn": [
+   "boar"
+  ],
+  "exampleEn": "A wild boar crossed the road in front of us.",
+  "exampleDe": "Ein Wildschwein überquerte vor uns die Straße."
+ },
+ "w0970": {
+  "en": "hare",
+  "exampleEn": "A hare ran across the field and disappeared into the woods.",
+  "exampleDe": "Ein Hase lief über das Feld und verschwand im Wald."
+ },
+ "w0971": {
+  "en": "mouse",
+  "exampleEn": "A little mouse ran under the kitchen cupboard.",
+  "exampleDe": "Eine kleine Maus lief unter den Küchenschrank."
+ },
+ "w0972": {
+  "en": "rat",
+  "exampleEn": "We heard a rat scratching behind the wooden wall.",
+  "exampleDe": "Wir hörten eine Ratte hinter der Holzwand kratzen."
+ },
+ "w0973": {
+  "en": "squirrel",
+  "exampleEn": "A red squirrel was hiding nuts under the old tree.",
+  "exampleDe": "Ein Eichhörnchen versteckte Nüsse unter dem alten Baum."
+ },
+ "w0974": {
+  "en": "fox",
+  "exampleEn": "A fox walked slowly across the frozen garden.",
+  "exampleDe": "Ein Fuchs lief langsam über den gefrorenen Garten."
+ },
+ "w0975": {
+  "en": "wolf",
+  "exampleEn": "The wolf howled loudly in the dark forest.",
+  "exampleDe": "Der Wolf heulte laut im dunklen Wald."
+ },
+ "w0976": {
+  "en": "bear",
+  "exampleEn": "We saw a brown bear catching fish in the river.",
+  "exampleDe": "Wir sahen einen Braunbären, der im Fluss Fische fing."
+ },
+ "w0977": {
+  "en": "deer",
+  "acceptEn": [
+   "stag"
+  ],
+  "exampleEn": "A deer stood at the edge of the forest and watched us.",
+  "exampleDe": "Ein Hirsch stand am Waldrand und beobachtete uns."
+ },
+ "w0978": {
+  "en": "roe deer",
+  "acceptEn": [
+   "roe"
+  ],
+  "exampleEn": "A shy roe deer appeared between the trees at dusk.",
+  "exampleDe": "In der Dämmerung erschien ein scheues Reh zwischen den Bäumen."
+ },
+ "w0979": {
+  "en": "elephant",
+  "exampleEn": "The elephant used its trunk to drink from the river.",
+  "exampleDe": "Der Elefant benutzte seinen Rüssel, um aus dem Fluss zu trinken."
+ },
+ "w0980": {
+  "en": "lion",
+  "exampleEn": "The lion rested in the shade of a large tree.",
+  "exampleDe": "Der Löwe ruhte im Schatten eines großen Baumes."
+ },
+ "w0981": {
+  "en": "lioness",
+  "exampleEn": "The lioness hunted while the cubs stayed near the rocks.",
+  "exampleDe": "Die Löwin jagte, während die Jungen bei den Felsen blieben."
+ },
+ "w0982": {
+  "en": "tiger",
+  "exampleEn": "The tiger swam slowly across the wide river.",
+  "exampleDe": "Der Tiger schwamm langsam durch den breiten Fluss."
+ },
+ "w0983": {
+  "en": "panther",
+  "exampleEn": "A black panther moved silently through the grass.",
+  "exampleDe": "Ein schwarzer Panther bewegte sich lautlos durch das Gras."
+ },
+ "w0984": {
+  "en": "giraffe",
+  "exampleEn": "The giraffe can reach leaves high up in the trees.",
+  "exampleDe": "Die Giraffe kann Blätter hoch oben in den Bäumen erreichen."
+ },
+ "w0985": {
+  "en": "zebra",
+  "exampleEn": "Every zebra has a unique pattern of black and white stripes.",
+  "exampleDe": "Jedes Zebra hat ein einzigartiges Muster aus schwarzen und weißen Streifen."
+ },
+ "w0986": {
+  "en": "monkey",
+  "exampleEn": "The monkey stole a banana right out of my bag.",
+  "exampleDe": "Der Affe klaute mir eine Banane direkt aus der Tasche."
+ },
+ "w0987": {
+  "en": "chimpanzee",
+  "acceptEn": [
+   "chimp"
+  ],
+  "exampleEn": "The chimpanzee used a stick to catch insects.",
+  "exampleDe": "Der Schimpanse benutzte einen Stock, um Insekten zu fangen."
+ },
+ "w0988": {
+  "en": "gorilla",
+  "exampleEn": "The huge gorilla sat quietly and watched the visitors.",
+  "exampleDe": "Der riesige Gorilla saß ruhig da und beobachtete die Besucher."
+ },
+ "w0989": {
+  "en": "hippopotamus",
+  "acceptEn": [
+   "hippo"
+  ],
+  "exampleEn": "The hippopotamus spent most of the day in the water.",
+  "exampleDe": "Das Flusspferd verbrachte den größten Teil des Tages im Wasser."
+ },
+ "w0990": {
+  "en": "rhinoceros",
+  "acceptEn": [
+   "rhino"
+  ],
+  "exampleEn": "The rhinoceros charged towards the jeep without warning.",
+  "exampleDe": "Das Nashorn stürmte ohne Vorwarnung auf den Jeep zu."
+ },
+ "w0991": {
+  "en": "camel",
+  "exampleEn": "A camel can go for days without drinking any water.",
+  "exampleDe": "Ein Kamel kann tagelang auskommen, ohne etwas zu trinken."
+ },
+ "w0992": {
+  "en": "dromedary",
+  "acceptEn": [
+   "one-humped camel"
+  ],
+  "exampleEn": "The dromedary has a single hump and long, thin legs.",
+  "exampleDe": "Das Dromedar hat einen einzigen Höcker und lange, dünne Beine."
+ },
+ "w0993": {
+  "en": "llama",
+  "exampleEn": "The llama carried our bags up the mountain path.",
+  "exampleDe": "Das Lama trug unsere Taschen den Bergpfad hinauf."
+ },
+ "w0994": {
+  "en": "alpaca",
+  "exampleEn": "We saw an alpaca for the first time at the farm.",
+  "exampleDe": "Wir sahen auf dem Bauernhof zum ersten Mal ein Alpaka."
+ },
+ "w0995": {
+  "en": "kangaroo",
+  "exampleEn": "The kangaroo hopped across the dry grass towards its baby.",
+  "exampleDe": "Das Känguru hüpfte über das trockene Gras zu seinem Jungen."
+ },
+ "w0996": {
+  "en": "koala",
+  "exampleEn": "The koala sleeps for most of the day in the trees.",
+  "exampleDe": "Der Koala schläft den größten Teil des Tages in den Bäumen."
+ },
+ "w0997": {
+  "en": "panda",
+  "exampleEn": "The panda sat in the corner eating bamboo leaves.",
+  "exampleDe": "Der Panda saß in der Ecke und fraß Bambusblätter."
+ },
+ "w0998": {
+  "en": "polar bear",
+  "exampleEn": "A polar bear was swimming between two large pieces of ice.",
+  "exampleDe": "Ein Eisbär schwamm zwischen zwei großen Eisschollen."
+ },
+ "w0999": {
+  "en": "seal",
+  "exampleEn": "A seal lay on the rock and enjoyed the sun.",
+  "exampleDe": "Eine Robbe lag auf dem Felsen und genoss die Sonne."
+ },
+ "w1000": {
+  "en": "dolphin",
+  "exampleEn": "We watched a dolphin jump out of the water.",
+  "exampleDe": "Wir sahen zu, wie ein Delfin aus dem Wasser sprang."
+ },
+ "w1001": {
+  "en": "whale",
+  "exampleEn": "The blue whale is the biggest animal in the world.",
+  "exampleDe": "Der Blauwal ist das größte Tier der Welt."
+ },
+ "w1002": {
+  "en": "shark",
+  "exampleEn": "We saw a shark fin far out at sea.",
+  "exampleDe": "Wir sahen eine Haiflosse weit draußen auf dem Meer."
+ },
+ "w1003": {
+  "en": "turtle",
+  "exampleEn": "A large sea turtle swam slowly past our boat.",
+  "exampleDe": "Eine große Meeresschildkröte schwamm langsam an unserem Boot vorbei."
+ },
+ "w1004": {
+  "en": "snake",
+  "exampleEn": "The snake disappeared quickly into the tall grass.",
+  "exampleDe": "Die Schlange verschwand schnell im hohen Gras."
+ },
+ "w1005": {
+  "en": "lizard",
+  "exampleEn": "A small green lizard was sitting on the warm stone.",
+  "exampleDe": "Eine kleine grüne Eidechse saß auf dem warmen Stein."
+ },
+ "w1006": {
+  "en": "crocodile",
+  "exampleEn": "The crocodile floated quietly just below the water.",
+  "exampleDe": "Das Krokodil trieb ruhig direkt unter der Wasseroberfläche."
+ },
+ "w1007": {
+  "en": "frog",
+  "exampleEn": "A frog jumped from the bank straight into the pond.",
+  "exampleDe": "Ein Frosch sprang vom Ufer direkt in den Teich."
+ },
+ "w1008": {
+  "en": "toad",
+  "exampleEn": "The toad hid under a damp stone in the garden.",
+  "exampleDe": "Die Kröte versteckte sich unter einem feuchten Stein im Garten."
+ },
+ "w1009": {
+  "en": "butterfly",
+  "exampleEn": "A colourful butterfly landed gently on her shoulder.",
+  "exampleDe": "Ein bunter Schmetterling landete sanft auf ihrer Schulter."
+ },
+ "w1010": {
+  "en": "bee",
+  "exampleEn": "A bee flew into the kitchen through the open window.",
+  "exampleDe": "Eine Biene flog durch das offene Fenster in die Küche."
+ },
+ "w1011": {
+  "en": "wasp",
+  "exampleEn": "A wasp landed on my plate during the picnic.",
+  "exampleDe": "Während des Picknicks landete eine Wespe auf meinem Teller."
+ },
+ "w1012": {
+  "en": "ant",
+  "exampleEn": "An ant was carrying a crumb across the kitchen floor.",
+  "exampleDe": "Eine Ameise trug einen Krümel über den Küchenboden."
+ },
+ "w1013": {
+  "en": "mosquito",
+  "exampleEn": "A mosquito bit my arm at the lake last night.",
+  "exampleDe": "Eine Mücke hat mich letzte Nacht am See gestochen."
+ },
+ "w1014": {
+  "en": "fly",
+  "exampleEn": "A fly was buzzing around the fruit bowl.",
+  "exampleDe": "Eine Fliege summte um die Obstschale."
+ },
+ "w1015": {
+  "en": "spider",
+  "exampleEn": "A big spider was sitting in the corner of the bath.",
+  "exampleDe": "Eine große Spinne saß in der Ecke der Badewanne."
+ },
+ "w1016": {
+  "en": "beetle",
+  "exampleEn": "A shiny black beetle crawled over the garden path.",
+  "exampleDe": "Ein glänzender schwarzer Käfer kroch über den Gartenweg."
+ },
+ "w1017": {
+  "en": "ladybird",
+  "acceptEn": [
+   "ladybug"
+  ],
+  "exampleEn": "A red ladybird with black spots landed on my hand.",
+  "exampleDe": "Ein roter Marienkäfer mit schwarzen Punkten landete auf meiner Hand."
+ },
+ "w1018": {
+  "en": "worm",
+  "exampleEn": "The bird pulled a long worm out of the grass.",
+  "exampleDe": "Der Vogel zog einen langen Wurm aus dem Gras."
+ },
+ "w1019": {
+  "en": "snail",
+  "exampleEn": "A slow snail left a silver trail on the path.",
+  "exampleDe": "Eine langsame Schnecke hinterließ eine silberne Spur auf dem Pfad."
+ },
+ "w1020": {
+  "en": "eagle",
+  "exampleEn": "We watched an eagle circle high above the valley.",
+  "exampleDe": "Wir beobachteten, wie ein Adler hoch über dem Tal kreiste."
+ },
+ "w1021": {
+  "en": "falcon",
+  "exampleEn": "The falcon dived quickly towards its prey.",
+  "exampleDe": "Der Falke stürzte schnell auf seine Beute hinab."
+ },
+ "w1022": {
+  "en": "eagle owl",
+  "exampleEn": "We heard an eagle owl calling in the forest at night.",
+  "exampleDe": "Wir hörten nachts einen Uhu im Wald rufen."
+ },
+ "w1023": {
+  "en": "barn owl",
+  "exampleEn": "A barn owl flew silently over the dark field.",
+  "exampleDe": "Eine Schleiereule flog lautlos über das dunkle Feld."
+ },
+ "w1024": {
+  "en": "raven",
+  "exampleEn": "A black raven was sitting on the old church tower.",
+  "exampleDe": "Ein schwarzer Rabe saß auf dem alten Kirchturm."
+ },
+ "w1025": {
+  "en": "pigeon",
+  "acceptEn": [
+   "dove"
+  ],
+  "exampleEn": "A grey pigeon walked across the busy station platform.",
+  "exampleDe": "Eine graue Taube lief über den belebten Bahnsteig."
+ },
+ "w1026": {
+  "en": "sparrow",
+  "exampleEn": "A sparrow was hopping about on the garden wall.",
+  "exampleDe": "Ein Spatz hüpfte auf der Gartenmauer herum."
+ },
+ "w1027": {
+  "en": "swallow",
+  "exampleEn": "A swallow built its nest under the roof of the barn.",
+  "exampleDe": "Eine Schwalbe baute ihr Nest unter dem Dach der Scheune."
+ },
+ "w1028": {
+  "en": "stork",
+  "exampleEn": "A stork stood in the shallow water looking for frogs.",
+  "exampleDe": "Ein Storch stand im flachen Wasser und suchte nach Fröschen."
+ },
+ "w1029": {
+  "en": "flamingo",
+  "exampleEn": "The flamingos stood on one leg beside the lake.",
+  "exampleDe": "Die Flamingos standen auf einem Bein neben dem See."
+ },
+ "w1030": {
+  "en": "penguin",
+  "exampleEn": "A penguin slid across the ice and dived into the sea.",
+  "exampleDe": "Ein Pinguin rutschte über das Eis und tauchte ins Meer."
+ },
+ "w1031": {
+  "en": "ostrich",
+  "exampleEn": "An ostrich can run faster than a horse.",
+  "exampleDe": "Ein Strauß kann schneller laufen als ein Pferd."
+ },
+ "w1032": {
+  "en": "hen",
+  "exampleEn": "The hen laid three eggs in the straw.",
+  "exampleDe": "Die Henne legte drei Eier ins Stroh."
+ },
+ "w1033": {
+  "en": "cock",
+  "acceptEn": [
+   "rooster",
+   "cockerel"
+  ],
+  "exampleEn": "The cock woke us up at five in the morning.",
+  "exampleDe": "Der Hahn weckte uns um fünf Uhr morgens."
+ },
+ "w1034": {
+  "en": "chicken",
+  "acceptEn": [
+   "hen"
+  ],
+  "exampleEn": "The chicken scratched the ground looking for seeds.",
+  "exampleDe": "Das Huhn scharrte am Boden und suchte nach Körnern.",
+  "de": "Huhn (Tier)"
+ },
+ "w1035": {
+  "en": "duck",
+  "exampleEn": "Several ducks were swimming behind the old bridge.",
+  "exampleDe": "Mehrere Enten schwammen hinter der alten Brücke."
+ },
+ "w1036": {
+  "en": "swan",
+  "exampleEn": "A white swan glided gracefully across the calm lake.",
+  "exampleDe": "Ein weißer Schwan glitt anmutig über den ruhigen See."
+ }
+}

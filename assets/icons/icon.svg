@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="Wordwise">
+  <rect width="512" height="512" rx="19" fill="#B4482F"/>
+  <circle cx="45" cy="19" r="6.5" fill="#F0C36A"/>
+  <rect x="15" y="21.5" width="34.5" height="22.5" rx="6.4" fill="#FFF8EF"/>
+  <path d="M29.5 41.5 28.8 52.5 39.5 43.2Z" fill="#FFF8EF"/>
+  <path d="M21.2 28.2 25.3 36.4 29.6 29.1 33.9 36.4 38 28.2" fill="none" stroke="#6E2A1D" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

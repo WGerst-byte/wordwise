@@ -1,0 +1,1537 @@
+{
+ "w0195": {
+  "en": "family",
+  "exampleEn": "My family usually has dinner together on Sundays.",
+  "exampleDe": "Meine Familie isst sonntags normalerweise gemeinsam zu Abend."
+ },
+ "w0196": {
+  "en": "father",
+  "exampleEn": "The father of the bride gave a short speech.",
+  "exampleDe": "Der Vater der Braut hielt eine kurze Rede."
+ },
+ "w0197": {
+  "en": "mother",
+  "exampleEn": "My mother makes the best apple cake in town.",
+  "exampleDe": "Meine Mutter backt den besten Apfelkuchen der Stadt."
+ },
+ "w0198": {
+  "en": "son",
+  "exampleEn": "Their son has just started primary school.",
+  "exampleDe": "Ihr Sohn hat gerade die Grundschule begonnen."
+ },
+ "w0199": {
+  "en": "daughter",
+  "exampleEn": "Our daughter loves reading stories before bedtime.",
+  "exampleDe": "Unsere Tochter liest abends vor dem Schlafengehen gern Geschichten."
+ },
+ "w0200": {
+  "en": "brother",
+  "exampleEn": "My little brother is learning to play the guitar.",
+  "exampleDe": "Mein kleiner Bruder lernt gerade Gitarre spielen."
+ },
+ "w0201": {
+  "en": "sister",
+  "exampleEn": "Her sister works as a nurse in Manchester.",
+  "exampleDe": "Ihre Schwester arbeitet als Krankenschwester in Manchester."
+ },
+ "w0202": {
+  "en": "grandfather",
+  "exampleEn": "My grandfather still rides his bicycle every morning.",
+  "exampleDe": "Mein Großvater fährt immer noch jeden Morgen Fahrrad."
+ },
+ "w0203": {
+  "en": "grandmother",
+  "exampleEn": "My grandmother tells wonderful stories about her childhood.",
+  "exampleDe": "Meine Großmutter erzählt wunderbare Geschichten aus ihrer Kindheit."
+ },
+ "w0204": {
+  "en": "grandson",
+  "exampleEn": "Her grandson calls her every weekend from Berlin.",
+  "exampleDe": "Ihr Enkel ruft sie jedes Wochenende aus Berlin an."
+ },
+ "w0205": {
+  "en": "granddaughter",
+  "exampleEn": "He walked his granddaughter to school every morning.",
+  "exampleDe": "Er brachte seine Enkelin jeden Morgen zur Schule."
+ },
+ "w0206": {
+  "en": "great-grandfather",
+  "exampleEn": "My great-grandfather built this small house himself.",
+  "exampleDe": "Mein Urgroßvater hat dieses kleine Haus selbst gebaut."
+ },
+ "w0207": {
+  "en": "great-grandmother",
+  "exampleEn": "My great-grandmother lived to be almost a hundred.",
+  "exampleDe": "Meine Urgroßmutter wurde fast hundert Jahre alt."
+ },
+ "w0208": {
+  "en": "uncle",
+  "exampleEn": "My uncle is visiting us next weekend.",
+  "exampleDe": "Mein Onkel besucht uns nächstes Wochenende."
+ },
+ "w0209": {
+  "en": "aunt",
+  "exampleEn": "My aunt brings homemade biscuits whenever she visits.",
+  "exampleDe": "Meine Tante bringt immer selbst gebackene Kekse mit, wenn sie zu Besuch kommt."
+ },
+ "w0210": {
+  "en": "cousin",
+  "de": "Cousin/Cousine",
+  "exampleEn": "My cousin and I played football in the garden.",
+  "exampleDe": "Mein Cousin und ich spielten im Garten Fußball."
+ },
+ "w0211": {
+  "mergeInto": "w0210"
+ },
+ "w0212": {
+  "en": "nephew",
+  "exampleEn": "My nephew is starting university in September.",
+  "exampleDe": "Mein Neffe beginnt im September sein Studium."
+ },
+ "w0213": {
+  "en": "niece",
+  "exampleEn": "My niece loves drawing pictures of animals.",
+  "exampleDe": "Meine Nichte zeichnet gern Bilder von Tieren."
+ },
+ "w0214": {
+  "en": "husband",
+  "exampleEn": "Her husband cooks dinner every Friday evening.",
+  "exampleDe": "Ihr Ehemann kocht jeden Freitagabend das Abendessen."
+ },
+ "w0215": {
+  "en": "wife",
+  "exampleEn": "His wife is a teacher at the local school.",
+  "exampleDe": "Seine Ehefrau ist Lehrerin an der örtlichen Schule."
+ },
+ "w0216": {
+  "mergeInto": "w0214"
+ },
+ "w0217": {
+  "en": "woman",
+  "exampleEn": "A tall woman in a red coat asked for directions.",
+  "exampleDe": "Eine große Frau in einem roten Mantel fragte nach dem Weg."
+ },
+ "w0218": {
+  "en": "partner",
+  "exampleEn": "My partner and I are going to Italy in May.",
+  "exampleDe": "Mein Partner und ich fahren im Mai nach Italien."
+ },
+ "w0219": {
+  "en": "boyfriend",
+  "exampleEn": "Her boyfriend forgot their anniversary again.",
+  "exampleDe": "Ihr Freund hat wieder einmal ihren Jahrestag vergessen.",
+  "de": "Freund"
+ },
+ "w0220": {
+  "en": "girlfriend",
+  "exampleEn": "His girlfriend is studying medicine in Vienna.",
+  "exampleDe": "Seine Freundin studiert Medizin in Wien.",
+  "de": "Freundin"
+ },
+ "w0221": {
+  "en": "friend",
+  "de": "Freund/in",
+  "exampleEn": "My best friend lives in a small village.",
+  "exampleDe": "Meine beste Freundin wohnt in einem kleinen Dorf."
+ },
+ "w0222": {
+  "mergeInto": "w0221"
+ },
+ "w0223": {
+  "en": "neighbour",
+  "de": "Nachbar/in",
+  "acceptEn": [
+   "neighbor"
+  ],
+  "exampleEn": "Our new neighbour invited us for coffee yesterday.",
+  "exampleDe": "Unser neuer Nachbar hat uns gestern zum Kaffee eingeladen."
+ },
+ "w0224": {
+  "mergeInto": "w0223"
+ },
+ "w0225": {
+  "en": "child",
+  "exampleEn": "The child was playing happily in the sand.",
+  "exampleDe": "Das Kind spielte glücklich im Sand.",
+  "de": "Kind"
+ },
+ "w0226": {
+  "en": "girl",
+  "exampleEn": "The little girl is singing a song for her teacher.",
+  "exampleDe": "Das kleine Mädchen singt ein Lied für ihre Lehrerin."
+ },
+ "w0227": {
+  "en": "baby",
+  "exampleEn": "The baby is sleeping peacefully in the pram.",
+  "exampleDe": "Das Baby schläft friedlich im Kinderwagen."
+ },
+ "w0228": {
+  "en": "adult",
+  "acceptEn": [
+   "grown-up"
+  ],
+  "exampleEn": "Every adult must show a ticket at the entrance.",
+  "exampleDe": "Jeder Erwachsene muss am Eingang eine Eintrittskarte vorzeigen."
+ },
+ "w0229": {
+  "en": "elderly person",
+  "acceptEn": [
+   "old person"
+  ],
+  "exampleEn": "An elderly person needs a seat on the crowded bus.",
+  "exampleDe": "Eine ältere Person braucht in dem vollen Bus einen Sitzplatz."
+ },
+ "w0230": {
+  "en": "young person",
+  "acceptEn": [
+   "youngster"
+  ],
+  "exampleEn": "The young person offered his seat to the old lady.",
+  "exampleDe": "Der junge Mensch bot der alten Dame seinen Platz an."
+ },
+ "w0231": {
+  "en": "teenager",
+  "acceptEn": [
+   "adolescent"
+  ],
+  "exampleEn": "The teenager spends too many hours on his phone.",
+  "exampleDe": "Der Jugendliche verbringt zu viele Stunden mit seinem Handy."
+ },
+ "w0232": {
+  "en": "man",
+  "exampleEn": "The old man sat quietly on the park bench.",
+  "exampleDe": "Der alte Mann saß still auf der Parkbank."
+ },
+ "w0233": {
+  "en": "person",
+  "exampleEn": "Only one person is allowed in the room at a time.",
+  "exampleDe": "Es darf immer nur eine Person den Raum betreten."
+ },
+ "w0234": {
+  "en": "people",
+  "exampleEn": "Many people are waiting for the bus in the rain.",
+  "exampleDe": "Viele Leute warten im Regen auf den Bus."
+ },
+ "w0235": {
+  "en": "human",
+  "acceptEn": [
+   "human being"
+  ],
+  "exampleEn": "Every human needs food, water and sleep to survive.",
+  "exampleDe": "Jeder Mensch braucht Nahrung, Wasser und Schlaf zum Überleben."
+ },
+ "w0236": {
+  "en": "citizen",
+  "exampleEn": "Every citizen pays taxes according to their income.",
+  "exampleDe": "Jeder Bürger zahlt Steuern nach seinem Einkommen."
+ },
+ "w0237": {
+  "en": "foreigner",
+  "exampleEn": "The foreigner asked me how to reach the station.",
+  "exampleDe": "Der Ausländer fragte mich, wie er zum Bahnhof kommt."
+ },
+ "w0238": {
+  "en": "stranger",
+  "exampleEn": "A stranger stopped me and asked for the time.",
+  "exampleDe": "Ein Unbekannter hielt mich an und fragte nach der Uhrzeit."
+ },
+ "w0239": {
+  "en": "acquaintance",
+  "exampleEn": "I met an old acquaintance at the supermarket today.",
+  "exampleDe": "Ich habe heute im Supermarkt einen alten Bekannten getroffen."
+ },
+ "w0240": {
+  "en": "companion",
+  "de": "Gefährte/Gefährtin",
+  "exampleEn": "My travel companion helped me carry the heavy bags.",
+  "exampleDe": "Mein Reisegefährte half mir, die schweren Taschen zu tragen."
+ },
+ "w0241": {
+  "mergeInto": "w0240"
+ },
+ "w0242": {
+  "en": "colleague",
+  "exampleEn": "My colleague from the London office is visiting today.",
+  "exampleDe": "Mein Kollege aus dem Londoner Büro besucht uns heute.",
+  "acceptEn": [
+   "coworker",
+   "co-worker"
+  ],
+  "de": "Kollege/Kollegin"
+ },
+ "w0243": {
+  "en": "boss",
+  "de": "Chef/in",
+  "exampleEn": "Our boss is friendly and fair to everyone.",
+  "exampleDe": "Unser Chef ist freundlich und fair zu allen."
+ },
+ "w0244": {
+  "mergeInto": "w0243"
+ },
+ "w0245": {
+  "en": "employee",
+  "de": "Angestellter/Angestellte",
+  "exampleEn": "The company has more than fifty employees.",
+  "exampleDe": "Die Firma hat mehr als fünfzig Angestellte."
+ },
+ "w0246": {
+  "mergeInto": "w0245"
+ },
+ "w0247": {
+  "en": "customer",
+  "acceptEn": [
+   "client"
+  ],
+  "exampleEn": "The customer asked the shop assistant for help.",
+  "exampleDe": "Der Kunde bat die Verkäuferin um Hilfe."
+ },
+ "w0248": {
+  "en": "teacher",
+  "de": "Lehrer/in",
+  "exampleEn": "Our English teacher always explains grammar very clearly.",
+  "exampleDe": "Unser Englischlehrer erklärt die Grammatik immer sehr klar."
+ },
+ "w0249": {
+  "mergeInto": "w0248"
+ },
+ "w0250": {
+  "en": "student",
+  "exampleEn": "The student is writing a paper about climate change.",
+  "exampleDe": "Der Student schreibt eine Arbeit über den Klimawandel."
+ },
+ "w0251": {
+  "en": "pupil",
+  "de": "Schüler/in",
+  "acceptEn": [
+   "student"
+  ],
+  "exampleEn": "The pupils are working quietly in the library.",
+  "exampleDe": "Die Schüler arbeiten ruhig in der Bibliothek."
+ },
+ "w0252": {
+  "mergeInto": "w0251"
+ },
+ "w0253": {
+  "en": "doctor",
+  "de": "Arzt/Ärztin",
+  "exampleEn": "The doctor checked my temperature and listened to my chest.",
+  "exampleDe": "Der Arzt kontrollierte meine Temperatur und hörte meine Brust ab."
+ },
+ "w0254": {
+  "mergeInto": "w0253"
+ },
+ "w0255": {
+  "en": "nurse",
+  "de": "Krankenpfleger/Krankenschwester",
+  "exampleEn": "The nurse brought me a glass of water and a tablet.",
+  "exampleDe": "Die Krankenschwester brachte mir ein Glas Wasser und eine Tablette."
+ },
+ "w0256": {
+  "mergeInto": "w0255"
+ },
+ "w0257": {
+  "en": "police officer",
+  "exampleEn": "A police officer stopped us near the railway station.",
+  "exampleDe": "Ein Polizist hielt uns in der Nähe des Bahnhofs an.",
+  "de": "Polizist/Polizistin"
+ },
+ "w0258": {
+  "en": "firefighter",
+  "de": "Feuerwehrmann/Feuerwehrfrau",
+  "acceptEn": [
+   "fireman"
+  ],
+  "exampleEn": "The firefighters arrived quickly and put out the fire.",
+  "exampleDe": "Die Feuerwehrleute kamen schnell und löschten das Feuer."
+ },
+ "w0259": {
+  "mergeInto": "w0258"
+ },
+ "w0260": {
+  "en": "driver",
+  "de": "Fahrer/in",
+  "exampleEn": "The bus driver waited until everyone was safely seated.",
+  "exampleDe": "Der Busfahrer wartete, bis alle sicher saßen."
+ },
+ "w0261": {
+  "mergeInto": "w0260"
+ },
+ "w0262": {
+  "en": "cook",
+  "de": "Koch/Köchin",
+  "acceptEn": [
+   "chef"
+  ],
+  "exampleEn": "Her uncle is a really good cook.",
+  "exampleDe": "Ihr Onkel ist ein richtig guter Koch."
+ },
+ "w0263": {
+  "mergeInto": "w0262"
+ },
+ "w0264": {
+  "en": "baker",
+  "de": "Bäcker/in",
+  "exampleEn": "The baker gets up at three o'clock every morning.",
+  "exampleDe": "Der Bäcker steht jeden Morgen um drei Uhr auf."
+ },
+ "w0265": {
+  "mergeInto": "w0264"
+ },
+ "w0266": {
+  "en": "butcher",
+  "de": "Metzger/in",
+  "exampleEn": "The butcher cut the meat into thin slices.",
+  "exampleDe": "Der Metzger schnitt das Fleisch in dünne Scheiben."
+ },
+ "w0267": {
+  "mergeInto": "w0266"
+ },
+ "w0268": {
+  "en": "shop assistant",
+  "de": "Verkäufer/in",
+  "acceptEn": [
+   "sales assistant",
+   "salesperson"
+  ],
+  "exampleEn": "The shop assistant helped me find a warm winter coat.",
+  "exampleDe": "Die Verkäuferin half mir, einen warmen Wintermantel zu finden."
+ },
+ "w0269": {
+  "mergeInto": "w0268"
+ },
+ "w0270": {
+  "en": "waiter",
+  "exampleEn": "The waiter brought our drinks and a basket of bread.",
+  "exampleDe": "Der Kellner brachte unsere Getränke und einen Korb Brot."
+ },
+ "w0271": {
+  "en": "waitress",
+  "exampleEn": "The waitress wrote our order on a small notepad.",
+  "exampleDe": "Die Kellnerin schrieb unsere Bestellung auf einen kleinen Notizblock."
+ },
+ "w0272": {
+  "en": "hairdresser",
+  "de": "Friseur/in",
+  "acceptEn": [
+   "barber"
+  ],
+  "exampleEn": "I have an appointment with the hairdresser on Thursday.",
+  "exampleDe": "Ich habe am Donnerstag einen Termin beim Friseur."
+ },
+ "w0273": {
+  "mergeInto": "w0272"
+ },
+ "w0274": {
+  "en": "plumber",
+  "de": "Klempner/in",
+  "exampleEn": "We called a plumber because the kitchen sink was blocked.",
+  "exampleDe": "Wir riefen einen Klempner, weil das Küchenwaschbecken verstopft war."
+ },
+ "w0275": {
+  "mergeInto": "w0274"
+ },
+ "w0276": {
+  "en": "electrician",
+  "exampleEn": "The electrician fixed the broken light in our hallway.",
+  "exampleDe": "Der Elektriker reparierte die kaputte Lampe in unserem Flur."
+ },
+ "w0277": {
+  "en": "mechanic",
+  "de": "Mechaniker/in",
+  "exampleEn": "The mechanic repaired my car in less than an hour.",
+  "exampleDe": "Der Mechaniker reparierte mein Auto in weniger als einer Stunde."
+ },
+ "w0278": {
+  "mergeInto": "w0277"
+ },
+ "w0279": {
+  "en": "lawyer",
+  "de": "Anwalt/Anwältin",
+  "acceptEn": [
+   "solicitor"
+  ],
+  "exampleEn": "We asked a lawyer to check the contract before signing.",
+  "exampleDe": "Wir baten einen Anwalt, den Vertrag vor der Unterschrift zu prüfen."
+ },
+ "w0280": {
+  "mergeInto": "w0279"
+ },
+ "w0281": {
+  "en": "engineer",
+  "de": "Ingenieur/in",
+  "exampleEn": "My cousin works as an engineer for a large car company.",
+  "exampleDe": "Mein Cousin arbeitet als Ingenieur bei einer großen Autofirma."
+ },
+ "w0282": {
+  "mergeInto": "w0281"
+ },
+ "w0283": {
+  "en": "architect",
+  "de": "Architekt/in",
+  "exampleEn": "The architect showed us her plans for the new library.",
+  "exampleDe": "Die Architektin zeigte uns ihre Pläne für die neue Bibliothek."
+ },
+ "w0284": {
+  "mergeInto": "w0283"
+ },
+ "w0285": {
+  "en": "journalist",
+  "exampleEn": "The journalist interviewed the mayor after the meeting.",
+  "exampleDe": "Der Journalist interviewte den Bürgermeister nach der Sitzung."
+ },
+ "w0286": {
+  "en": "writer",
+  "de": "Schriftsteller/in",
+  "acceptEn": [
+   "author"
+  ],
+  "exampleEn": "My favourite writer has just published a new novel.",
+  "exampleDe": "Mein Lieblingsautor hat gerade einen neuen Roman veröffentlicht."
+ },
+ "w0287": {
+  "mergeInto": "w0286"
+ },
+ "w0288": {
+  "en": "artist",
+  "exampleEn": "The artist painted a beautiful picture of the sea.",
+  "exampleDe": "Die Künstlerin malte ein wunderschönes Bild vom Meer."
+ },
+ "w0289": {
+  "en": "musician",
+  "de": "Musiker/in",
+  "exampleEn": "The musician played the violin on the street corner.",
+  "exampleDe": "Der Musiker spielte an der Straßenecke Geige."
+ },
+ "w0290": {
+  "mergeInto": "w0289"
+ },
+ "w0291": {
+  "en": "actor",
+  "exampleEn": "The actor forgot his lines during the second scene.",
+  "exampleDe": "Der Schauspieler vergaß während der zweiten Szene seinen Text."
+ },
+ "w0292": {
+  "en": "actress",
+  "exampleEn": "The actress won an award for her first film.",
+  "exampleDe": "Die Schauspielerin gewann einen Preis für ihren ersten Film."
+ },
+ "w0293": {
+  "en": "athlete",
+  "acceptEn": [
+   "sportsman",
+   "sportswoman"
+  ],
+  "exampleEn": "The young athlete trains every morning before school.",
+  "exampleDe": "Die junge Sportlerin trainiert jeden Morgen vor der Schule."
+ },
+ "w0294": {
+  "en": "coach",
+  "de": "Trainer/in",
+  "acceptEn": [
+   "trainer"
+  ],
+  "exampleEn": "Our football coach is strict but always fair.",
+  "exampleDe": "Unser Fußballtrainer ist streng, aber immer fair."
+ },
+ "w0295": {
+  "mergeInto": "w0294"
+ },
+ "w0296": {
+  "en": "body",
+  "exampleEn": "Regular exercise is good for your whole body.",
+  "exampleDe": "Regelmäßige Bewegung tut deinem ganzen Körper gut."
+ },
+ "w0297": {
+  "en": "head",
+  "exampleEn": "She nodded her head slowly without saying a word.",
+  "exampleDe": "Sie nickte langsam mit dem Kopf, ohne ein Wort zu sagen."
+ },
+ "w0298": {
+  "en": "face",
+  "exampleEn": "He washed his face with cold water after the run.",
+  "exampleDe": "Er wusch sich nach dem Lauf das Gesicht mit kaltem Wasser."
+ },
+ "w0299": {
+  "en": "forehead",
+  "exampleEn": "The nurse gently touched my forehead with a warm cloth.",
+  "exampleDe": "Die Krankenschwester berührte meine Stirn sanft mit einem warmen Tuch."
+ },
+ "w0300": {
+  "en": "eyebrow",
+  "exampleEn": "He raised one eyebrow and looked at me doubtfully.",
+  "exampleDe": "Er hob eine Augenbraue und sah mich zweifelnd an."
+ },
+ "w0301": {
+  "en": "eye",
+  "exampleEn": "The baby opened one eye and smiled at his mother.",
+  "exampleDe": "Das Baby öffnete ein Auge und lächelte seine Mutter an."
+ },
+ "w0302": {
+  "en": "eyelash",
+  "exampleEn": "She has long dark eyelashes like her mother.",
+  "exampleDe": "Sie hat lange dunkle Wimpern wie ihre Mutter."
+ },
+ "w0303": {
+  "en": "nose",
+  "exampleEn": "The cold wind made my nose turn red.",
+  "exampleDe": "Der kalte Wind ließ meine Nase rot werden."
+ },
+ "w0304": {
+  "en": "mouth",
+  "exampleEn": "Please close your mouth while you are chewing.",
+  "exampleDe": "Bitte schließe den Mund, während du kaust."
+ },
+ "w0305": {
+  "en": "lip",
+  "exampleEn": "He bit his lip nervously before the interview.",
+  "exampleDe": "Er biss sich vor dem Vorstellungsgespräch nervös auf die Lippe."
+ },
+ "w0306": {
+  "en": "tooth",
+  "exampleEn": "The dentist said that my tooth needs a filling.",
+  "exampleDe": "Der Zahnarzt sagte, dass mein Zahn eine Füllung braucht."
+ },
+ "w0307": {
+  "en": "tongue",
+  "exampleEn": "The doctor asked me to show him my tongue.",
+  "exampleDe": "Der Arzt bat mich, ihm meine Zunge zu zeigen."
+ },
+ "w0308": {
+  "en": "ear",
+  "exampleEn": "She whispered something funny into my ear.",
+  "exampleDe": "Sie flüsterte mir etwas Lustiges ins Ohr."
+ },
+ "w0309": {
+  "en": "neck",
+  "exampleEn": "He had a red scarf around his neck.",
+  "exampleDe": "Er hatte einen roten Schal um den Hals."
+ },
+ "w0310": {
+  "en": "shoulder",
+  "exampleEn": "The heavy bag hurt my shoulder on the way home.",
+  "exampleDe": "Die schwere Tasche tat meiner Schulter auf dem Heimweg weh."
+ },
+ "w0311": {
+  "en": "arm",
+  "exampleEn": "The little boy broke his arm while climbing a tree.",
+  "exampleDe": "Der kleine Junge brach sich beim Baumklettern den Arm."
+ },
+ "w0312": {
+  "en": "elbow",
+  "exampleEn": "She hurt her elbow when she fell off the bike.",
+  "exampleDe": "Sie verletzte sich den Ellenbogen, als sie vom Fahrrad fiel."
+ },
+ "w0313": {
+  "en": "hand",
+  "exampleEn": "Please wash your hands before you sit down to eat.",
+  "exampleDe": "Bitte wasch dir die Hände, bevor du dich zum Essen hinsetzt."
+ },
+ "w0314": {
+  "en": "finger",
+  "exampleEn": "She pointed at the map with her finger.",
+  "exampleDe": "Sie zeigte mit dem Finger auf die Karte."
+ },
+ "w0315": {
+  "en": "nail",
+  "acceptEn": [
+   "fingernail"
+  ],
+  "exampleEn": "She painted her nails bright red for the party.",
+  "exampleDe": "Sie lackierte sich die Nägel für die Party leuchtend rot."
+ },
+ "w0316": {
+  "en": "chest",
+  "acceptEn": [
+   "breast"
+  ],
+  "exampleEn": "He felt a sharp pain in his chest.",
+  "exampleDe": "Er spürte einen stechenden Schmerz in der Brust."
+ },
+ "w0317": {
+  "en": "back",
+  "exampleEn": "My back hurts after sitting at the desk all day.",
+  "exampleDe": "Mir tut der Rücken weh, nachdem ich den ganzen Tag am Schreibtisch gesessen habe."
+ },
+ "w0318": {
+  "en": "waist",
+  "exampleEn": "The dress fits well around her waist.",
+  "exampleDe": "Das Kleid sitzt gut um ihre Taille."
+ },
+ "w0319": {
+  "en": "hip",
+  "exampleEn": "He broke his hip in a fall last winter.",
+  "exampleDe": "Er brach sich letzten Winter bei einem Sturz die Hüfte."
+ },
+ "w0320": {
+  "en": "leg",
+  "exampleEn": "She ran so fast that her leg muscles hurt.",
+  "exampleDe": "Sie rannte so schnell, dass ihre Beinmuskeln schmerzten."
+ },
+ "w0321": {
+  "en": "knee",
+  "exampleEn": "He twisted his knee during the football match.",
+  "exampleDe": "Er verdrehte sich beim Fußballspiel das Knie."
+ },
+ "w0322": {
+  "en": "foot",
+  "exampleEn": "My left foot hurts inside these new shoes.",
+  "exampleDe": "Mein linker Fuß tut in diesen neuen Schuhen weh."
+ },
+ "w0323": {
+  "en": "ankle",
+  "exampleEn": "She sprained her ankle on the icy steps.",
+  "exampleDe": "Sie verstauchte sich den Knöchel auf den vereisten Stufen."
+ },
+ "w0324": {
+  "en": "skin",
+  "exampleEn": "Too much sun can damage your skin.",
+  "exampleDe": "Zu viel Sonne kann deiner Haut schaden."
+ },
+ "w0325": {
+  "en": "bone",
+  "exampleEn": "The X-ray confirmed that the bone was not broken.",
+  "exampleDe": "Das Röntgenbild bestätigte, dass der Knochen nicht gebrochen war."
+ },
+ "w0326": {
+  "en": "muscle",
+  "exampleEn": "Training every day helps build strong muscles.",
+  "exampleDe": "Tägliches Training hilft, starke Muskeln aufzubauen."
+ },
+ "w0327": {
+  "en": "blood",
+  "exampleEn": "The nurse took some blood from my arm.",
+  "exampleDe": "Die Krankenschwester nahm mir etwas Blut aus dem Arm."
+ },
+ "w0328": {
+  "en": "heart",
+  "exampleEn": "A healthy diet is good for your heart.",
+  "exampleDe": "Eine gesunde Ernährung ist gut für dein Herz."
+ },
+ "w0329": {
+  "en": "lung",
+  "exampleEn": "Smoking can seriously damage your lungs.",
+  "exampleDe": "Rauchen kann deine Lunge ernsthaft schädigen."
+ },
+ "w0330": {
+  "en": "stomach",
+  "exampleEn": "My stomach feels strange after that heavy meal.",
+  "exampleDe": "Mein Magen fühlt sich nach dem schweren Essen komisch an."
+ },
+ "w0331": {
+  "en": "liver",
+  "exampleEn": "Drinking too much alcohol can harm your liver.",
+  "exampleDe": "Zu viel Alkohol kann deiner Leber schaden."
+ },
+ "w0332": {
+  "en": "kidney",
+  "exampleEn": "A specialist examined his kidneys with a blood test.",
+  "exampleDe": "Ein Facharzt untersuchte seine Nieren mit einer Blutuntersuchung."
+ },
+ "w0333": {
+  "en": "brain",
+  "exampleEn": "Sleep helps your brain remember what you learned.",
+  "exampleDe": "Schlaf hilft deinem Gehirn, sich das Gelernte zu merken."
+ },
+ "w0334": {
+  "en": "nerve",
+  "exampleEn": "The cold water hurt a sensitive nerve in my tooth.",
+  "exampleDe": "Das kalte Wasser reizte einen empfindlichen Nerv in meinem Zahn."
+ },
+ "w0335": {
+  "en": "vein",
+  "exampleEn": "The nurse found a vein in my left arm.",
+  "exampleDe": "Die Krankenschwester fand eine Vene in meinem linken Arm."
+ },
+ "w0336": {
+  "en": "hair",
+  "exampleEn": "Her long brown hair is soft and shiny.",
+  "exampleDe": "Ihr langes braunes Haar ist weich und glänzend."
+ },
+ "w0337": {
+  "mergeInto": "w0336"
+ },
+ "w0338": {
+  "en": "beard",
+  "exampleEn": "He grew a thick beard during the winter holidays.",
+  "exampleDe": "Er ließ sich in den Winterferien einen dichten Bart wachsen."
+ },
+ "w0339": {
+  "en": "moustache",
+  "acceptEn": [
+   "mustache"
+  ],
+  "exampleEn": "The old gentleman has a white moustache.",
+  "exampleDe": "Der alte Herr hat einen weißen Schnurrbart."
+ },
+ "w0340": {
+  "en": "health",
+  "exampleEn": "Good food and exercise are important for your health.",
+  "exampleDe": "Gutes Essen und Bewegung sind wichtig für deine Gesundheit."
+ },
+ "w0341": {
+  "en": "illness",
+  "acceptEn": [
+   "disease"
+  ],
+  "exampleEn": "He missed two weeks of school because of illness.",
+  "exampleDe": "Wegen einer Krankheit fehlte er zwei Wochen in der Schule."
+ },
+ "w0342": {
+  "en": "pain",
+  "exampleEn": "I felt a sudden pain in my lower back.",
+  "exampleDe": "Ich spürte plötzlich einen Schmerz im unteren Rücken."
+ },
+ "w0343": {
+  "en": "fever",
+  "exampleEn": "The child has a high fever and should stay in bed.",
+  "exampleDe": "Das Kind hat hohes Fieber und sollte im Bett bleiben."
+ },
+ "w0344": {
+  "en": "cough",
+  "exampleEn": "His cough kept him awake for most of the night.",
+  "exampleDe": "Sein Husten hielt ihn die meiste Zeit der Nacht wach."
+ },
+ "w0345": {
+  "en": "cold",
+  "acceptEn": [
+   "common cold"
+  ],
+  "exampleEn": "I caught a bad cold on my way home.",
+  "exampleDe": "Ich habe mir auf dem Heimweg eine schlimme Erkältung geholt."
+ },
+ "w0346": {
+  "en": "flu",
+  "acceptEn": [
+   "influenza"
+  ],
+  "exampleEn": "Many people stayed at home because of the flu.",
+  "exampleDe": "Viele Menschen blieben wegen der Grippe zu Hause."
+ },
+ "w0347": {
+  "en": "allergy",
+  "exampleEn": "She has a serious allergy to nuts and milk.",
+  "exampleDe": "Sie hat eine schwere Allergie gegen Nüsse und Milch."
+ },
+ "w0348": {
+  "en": "wound",
+  "exampleEn": "The nurse cleaned the wound and put on a bandage.",
+  "exampleDe": "Die Krankenschwester reinigte die Wunde und legte einen Verband an."
+ },
+ "w0349": {
+  "en": "scar",
+  "exampleEn": "A long scar is still visible on his knee.",
+  "exampleDe": "Auf seinem Knie ist noch eine lange Narbe zu sehen."
+ },
+ "w0350": {
+  "en": "medicine",
+  "exampleEn": "Modern medicine helps people live longer lives.",
+  "exampleDe": "Die moderne Medizin hilft Menschen, länger zu leben."
+ },
+ "w0351": {
+  "en": "tablet",
+  "acceptEn": [
+   "pill"
+  ],
+  "exampleEn": "Take one tablet three times a day after meals.",
+  "exampleDe": "Nehmen Sie dreimal täglich nach dem Essen eine Tablette ein."
+ },
+ "w0352": {
+  "en": "prescription",
+  "exampleEn": "The doctor gave me a prescription for painkillers.",
+  "exampleDe": "Der Arzt gab mir ein Rezept für Schmerzmittel.",
+  "de": "Rezept (Arzt)"
+ },
+ "w0353": {
+  "en": "hospital",
+  "exampleEn": "My grandfather spent three nights in hospital last week.",
+  "exampleDe": "Mein Großvater verbrachte letzte Woche drei Nächte im Krankenhaus."
+ },
+ "w0354": {
+  "en": "clinic",
+  "exampleEn": "The new clinic opens at eight every weekday morning.",
+  "exampleDe": "Die neue Klinik öffnet werktags morgens um acht."
+ },
+ "w0355": {
+  "en": "ward",
+  "exampleEn": "My grandmother was moved to a quiet ward after her operation.",
+  "exampleDe": "Meine Großmutter wurde nach ihrer Operation auf eine ruhige Pflegestation verlegt."
+ },
+ "w0356": {
+  "en": "ambulance",
+  "exampleEn": "The ambulance arrived at the scene within five minutes.",
+  "exampleDe": "Der Krankenwagen war innerhalb von fünf Minuten vor Ort."
+ },
+ "w0357": {
+  "en": "emergency",
+  "exampleEn": "In a medical emergency, you should call an ambulance immediately.",
+  "exampleDe": "In einem medizinischen Notfall sollten Sie sofort einen Krankenwagen rufen."
+ },
+ "w0358": {
+  "en": "appointment",
+  "exampleEn": "I have a dentist's appointment at four o'clock.",
+  "exampleDe": "Ich habe um vier Uhr einen Termin beim Zahnarzt."
+ },
+ "w0359": {
+  "en": "treatment",
+  "exampleEn": "The new treatment worked well and he recovered quickly.",
+  "exampleDe": "Die neue Behandlung wirkte gut und er erholte sich schnell."
+ },
+ "w0360": {
+  "en": "operation",
+  "acceptEn": [
+   "surgery"
+  ],
+  "exampleEn": "She needs an operation on her left knee.",
+  "exampleDe": "Sie braucht eine Operation am linken Knie."
+ },
+ "w0361": {
+  "en": "vaccination",
+  "acceptEn": [
+   "jab"
+  ],
+  "exampleEn": "The vaccination protects children against several dangerous diseases.",
+  "exampleDe": "Die Impfung schützt Kinder vor mehreren gefährlichen Krankheiten."
+ },
+ "w0362": {
+  "en": "analysis",
+  "exampleEn": "The blood analysis showed that everything was normal.",
+  "exampleDe": "Die Blutanalyse zeigte, dass alles normal war."
+ },
+ "w0363": {
+  "en": "X-ray",
+  "exampleEn": "The X-ray showed that her arm was not broken.",
+  "exampleDe": "Das Röntgenbild zeigte, dass ihr Arm nicht gebrochen war."
+ },
+ "w0364": {
+  "en": "therapy",
+  "exampleEn": "He has been going to therapy since the accident.",
+  "exampleDe": "Er geht seit dem Unfall zur Therapie."
+ },
+ "w0365": {
+  "en": "diet",
+  "exampleEn": "She is on a strict diet until the end of the month.",
+  "exampleDe": "Sie macht bis Ende des Monats eine strenge Diät."
+ },
+ "w0366": {
+  "en": "exercise",
+  "exampleEn": "Daily exercise keeps your heart and lungs healthy.",
+  "exampleDe": "Tägliche Bewegung hält Herz und Lunge gesund."
+ },
+ "w0367": {
+  "en": "rest",
+  "exampleEn": "The doctor told him to get some rest at home.",
+  "exampleDe": "Der Arzt riet ihm, sich zu Hause etwas auszuruhen."
+ },
+ "w0368": {
+  "en": "sleep",
+  "exampleEn": "A good night's sleep will help you feel much better.",
+  "exampleDe": "Eine gute Nacht Schlaf wird dir helfen, dich viel besser zu fühlen."
+ },
+ "w0369": {
+  "en": "hunger",
+  "exampleEn": "The baby cried with hunger in the middle of the night.",
+  "exampleDe": "Das Baby weinte mitten in der Nacht vor Hunger."
+ },
+ "w0370": {
+  "en": "thirst",
+  "exampleEn": "He drank a whole bottle of water to satisfy his thirst.",
+  "exampleDe": "Er trank eine ganze Flasche Wasser, um seinen Durst zu löschen."
+ },
+ "w0371": {
+  "en": "tiredness",
+  "acceptEn": [
+   "fatigue"
+  ],
+  "exampleEn": "Tiredness often makes it hard to concentrate at work.",
+  "exampleDe": "Müdigkeit macht es oft schwer, sich bei der Arbeit zu konzentrieren."
+ },
+ "w0372": {
+  "en": "energy",
+  "exampleEn": "A good breakfast gives me energy for the morning.",
+  "exampleDe": "Ein gutes Frühstück gibt mir Energie für den Vormittag."
+ },
+ "w0373": {
+  "en": "strength",
+  "acceptEn": [
+   "power",
+   "force"
+  ],
+  "exampleEn": "Regular training gave him the strength to climb the mountain.",
+  "exampleDe": "Regelmäßiges Training gab ihm die Kraft, den Berg zu besteigen."
+ },
+ "w0374": {
+  "en": "weakness",
+  "exampleEn": "After the long illness, he still felt great weakness.",
+  "exampleDe": "Nach der langen Krankheit fühlte er noch immer eine große Schwäche."
+ },
+ "w0375": {
+  "en": "well-being",
+  "acceptEn": [
+   "wellbeing"
+  ],
+  "exampleEn": "Regular exercise and fresh food improve your well-being.",
+  "exampleDe": "Regelmäßige Bewegung und frische Lebensmittel verbessern dein Wohlbefinden."
+ },
+ "w0376": {
+  "en": "stress",
+  "exampleEn": "Too much stress at work can make you ill.",
+  "exampleDe": "Zu viel Stress bei der Arbeit kann dich krank machen."
+ },
+ "w0377": {
+  "en": "anxiety",
+  "acceptEn": [
+   "fear"
+  ],
+  "exampleEn": "She felt great anxiety before her driving test.",
+  "exampleDe": "Sie hatte große Angst vor ihrer Fahrprüfung."
+ },
+ "w0378": {
+  "en": "depression",
+  "exampleEn": "He is receiving treatment for depression from a specialist.",
+  "exampleDe": "Er wird wegen einer Depression von einem Facharzt behandelt."
+ },
+ "w0379": {
+  "en": "hygiene",
+  "exampleEn": "Good hygiene is important in every kitchen.",
+  "exampleDe": "Gute Hygiene ist in jeder Küche wichtig."
+ },
+ "w0380": {
+  "en": "cleanliness",
+  "exampleEn": "The cleanliness of the kitchen surprised all the guests.",
+  "exampleDe": "Die Sauberkeit der Küche überraschte alle Gäste."
+ },
+ "w0381": {
+  "en": "care",
+  "exampleEn": "Good care from the nurses helped him recover quickly.",
+  "exampleDe": "Die gute Pflege durch die Krankenpfleger half ihm, sich schnell zu erholen."
+ },
+ "w0382": {
+  "en": "prevention",
+  "exampleEn": "Prevention is often easier than treatment.",
+  "exampleDe": "Vorbeugung ist oft einfacher als Behandlung."
+ },
+ "w0383": {
+  "en": "recovery",
+  "exampleEn": "We all wished her a quick recovery after the operation.",
+  "exampleDe": "Wir wünschten ihr alle eine schnelle Genesung nach der Operation."
+ },
+ "w0384": {
+  "en": "symptom",
+  "exampleEn": "A sore throat can be the first symptom of a cold.",
+  "exampleDe": "Halsschmerzen können das erste Symptom einer Erkältung sein."
+ },
+ "w0385": {
+  "en": "diagnosis",
+  "exampleEn": "The doctor made a diagnosis after several tests.",
+  "exampleDe": "Der Arzt stellte nach mehreren Untersuchungen eine Diagnose."
+ },
+ "w0386": {
+  "en": "healthy",
+  "exampleEn": "Eating lots of vegetables keeps you healthy.",
+  "exampleDe": "Viel Gemüse zu essen hält dich gesund."
+ },
+ "w0387": {
+  "en": "ill",
+  "acceptEn": [
+   "sick"
+  ],
+  "exampleEn": "He stayed at home because he felt ill.",
+  "exampleDe": "Er blieb zu Hause, weil er sich krank fühlte."
+ },
+ "w0388": {
+  "mergeInto": "w0386"
+ },
+ "w0389": {
+  "en": "injured",
+  "acceptEn": [
+   "hurt",
+   "wounded"
+  ],
+  "exampleEn": "Three people were injured in the traffic accident.",
+  "exampleDe": "Bei dem Verkehrsunfall wurden drei Menschen verletzt."
+ },
+ "w0390": {
+  "en": "sore",
+  "acceptEn": [
+   "aching",
+   "painful"
+  ],
+  "exampleEn": "My legs were sore after the long hike.",
+  "exampleDe": "Meine Beine taten nach der langen Wanderung weh."
+ },
+ "w0391": {
+  "en": "tired",
+  "exampleEn": "I felt tired after working in the garden all afternoon.",
+  "exampleDe": "Ich fühlte mich müde, nachdem ich den ganzen Nachmittag im Garten gearbeitet hatte."
+ },
+ "w0392": {
+  "en": "rested",
+  "acceptEn": [
+   "well-rested"
+  ],
+  "exampleEn": "She felt rested and full of energy after the weekend.",
+  "exampleDe": "Sie fühlte sich nach dem Wochenende ausgeruht und voller Energie."
+ },
+ "w0393": {
+  "en": "strong",
+  "exampleEn": "He is strong enough to lift the heavy box alone.",
+  "exampleDe": "Er ist stark genug, um die schwere Kiste allein zu heben."
+ },
+ "w0394": {
+  "en": "weak",
+  "exampleEn": "After the illness, she was still very weak.",
+  "exampleDe": "Nach der Krankheit war sie noch immer sehr schwach."
+ },
+ "w0395": {
+  "en": "dizzy",
+  "exampleEn": "I felt dizzy when I stood up too quickly.",
+  "exampleDe": "Mir wurde schwindelig, als ich zu schnell aufstand."
+ },
+ "w0396": {
+  "en": "pregnant",
+  "exampleEn": "My sister is pregnant and expects her baby in June.",
+  "exampleDe": "Meine Schwester ist schwanger und erwartet ihr Baby im Juni."
+ },
+ "w0397": {
+  "en": "disability",
+  "exampleEn": "The new building is accessible to people with a disability.",
+  "exampleDe": "Das neue Gebäude ist für Menschen mit Behinderung zugänglich."
+ },
+ "w0398": {
+  "en": "blind",
+  "exampleEn": "The blind woman uses a guide dog to get around.",
+  "exampleDe": "Die blinde Frau nutzt einen Blindenhund, um sich fortzubewegen."
+ },
+ "w0399": {
+  "en": "deaf",
+  "exampleEn": "My grandfather is deaf in his right ear.",
+  "exampleDe": "Mein Großvater ist auf dem rechten Ohr taub."
+ },
+ "w0400": {
+  "en": "mute",
+  "exampleEn": "The boy was born mute and communicates with sign language.",
+  "exampleDe": "Der Junge wurde stumm geboren und verständigt sich mit Gebärdensprache."
+ },
+ "w0401": {
+  "en": "clothes",
+  "acceptEn": [
+   "clothing"
+  ],
+  "exampleEn": "She packed some warm clothes for the trip.",
+  "exampleDe": "Sie packte einige warme Kleidungsstücke für die Reise ein."
+ },
+ "w0402": {
+  "en": "shirt",
+  "exampleEn": "He chose a clean white shirt and a dark tie.",
+  "exampleDe": "Er wählte ein sauberes weißes Hemd und eine dunkle Krawatte."
+ },
+ "w0403": {
+  "en": "T-shirt",
+  "exampleEn": "I bought a blue T-shirt at the market.",
+  "exampleDe": "Ich habe auf dem Markt ein blaues T-Shirt gekauft."
+ },
+ "w0404": {
+  "en": "blouse",
+  "exampleEn": "A silk blouse goes well with her black skirt.",
+  "exampleDe": "Eine Seidenbluse passt gut zu ihrem schwarzen Rock."
+ },
+ "w0405": {
+  "en": "jumper",
+  "acceptEn": [
+   "sweater",
+   "pullover"
+  ],
+  "exampleEn": "Put on a warm jumper if you go outside.",
+  "exampleDe": "Zieh dir einen warmen Pullover an, wenn du nach draußen gehst."
+ },
+ "w0406": {
+  "en": "sweatshirt",
+  "exampleEn": "A grey sweatshirt and old jeans are perfect for the weekend.",
+  "exampleDe": "Ein graues Sweatshirt und eine alte Jeans sind perfekt fürs Wochenende."
+ },
+ "w0407": {
+  "en": "jacket",
+  "exampleEn": "My jacket has a broken zip and a small pocket.",
+  "exampleDe": "Meine Jacke hat einen kaputten Reißverschluss und eine kleine Tasche."
+ },
+ "w0408": {
+  "en": "coat",
+  "exampleEn": "Take your coat with you because it is cold outside.",
+  "exampleDe": "Nimm deinen Mantel mit, weil es draußen kalt ist."
+ },
+ "w0409": {
+  "en": "raincoat",
+  "exampleEn": "You will need a raincoat for the long walk today.",
+  "exampleDe": "Für die lange Wanderung heute brauchst du einen Regenmantel."
+ },
+ "w0410": {
+  "en": "suit",
+  "exampleEn": "A dark suit is the right choice for the job interview.",
+  "exampleDe": "Ein dunkler Anzug ist die richtige Wahl für das Vorstellungsgespräch."
+ },
+ "w0411": {
+  "en": "dress",
+  "exampleEn": "She needed a beautiful dress for her sister's wedding.",
+  "exampleDe": "Sie brauchte ein wunderschönes Kleid für die Hochzeit ihrer Schwester."
+ },
+ "w0412": {
+  "en": "skirt",
+  "exampleEn": "She chose a long skirt and a pair of boots.",
+  "exampleDe": "Sie wählte einen langen Rock und ein Paar Stiefel."
+ },
+ "w0413": {
+  "en": "trousers",
+  "acceptEn": [
+   "pants"
+  ],
+  "exampleEn": "These trousers are too tight around the waist.",
+  "exampleDe": "Diese Hose ist an der Taille zu eng."
+ },
+ "w0414": {
+  "en": "jeans",
+  "exampleEn": "He put on his favourite blue jeans and a T-shirt.",
+  "exampleDe": "Er zog seine Lieblingsjeans und ein T-Shirt an."
+ },
+ "w0415": {
+  "en": "shorts",
+  "exampleEn": "The boys wear shorts and sandals in summer.",
+  "exampleDe": "Die Jungen tragen im Sommer Shorts und Sandalen."
+ },
+ "w0416": {
+  "en": "socks",
+  "exampleEn": "I need a new pair of socks for the gym.",
+  "exampleDe": "Ich brauche für das Fitnessstudio ein neues Paar Socken."
+ },
+ "w0417": {
+  "en": "stockings",
+  "exampleEn": "She wore black stockings with her winter dress.",
+  "exampleDe": "Sie trug schwarze Strümpfe zu ihrem Winterkleid."
+ },
+ "w0418": {
+  "en": "shoes",
+  "exampleEn": "These new shoes hurt my feet a little.",
+  "exampleDe": "Diese neuen Schuhe drücken ein wenig an meinen Füßen."
+ },
+ "w0419": {
+  "en": "trainers",
+  "acceptEn": [
+   "sneakers"
+  ],
+  "exampleEn": "I bought white trainers for the school sports day.",
+  "exampleDe": "Ich habe weiße Turnschuhe für den Schulsporttag gekauft."
+ },
+ "w0420": {
+  "en": "boots",
+  "exampleEn": "She wore tall boots to keep her feet dry.",
+  "exampleDe": "Sie trug hohe Stiefel, um ihre Füße trocken zu halten."
+ },
+ "w0421": {
+  "en": "sandals",
+  "exampleEn": "These leather sandals are perfect for hot weather.",
+  "exampleDe": "Diese Ledersandalen sind perfekt für heißes Wetter."
+ },
+ "w0422": {
+  "en": "belt",
+  "exampleEn": "He tightened his belt after losing some weight.",
+  "exampleDe": "Er zog seinen Gürtel enger, nachdem er etwas abgenommen hatte."
+ },
+ "w0423": {
+  "en": "tie",
+  "acceptEn": [
+   "necktie"
+  ],
+  "exampleEn": "He loosened his tie after a long day at work.",
+  "exampleDe": "Nach einem langen Arbeitstag lockerte er seine Krawatte."
+ },
+ "w0424": {
+  "en": "scarf",
+  "exampleEn": "She wrapped a wool scarf around her neck.",
+  "exampleDe": "Sie schlang sich einen Wollschal um den Hals."
+ },
+ "w0425": {
+  "en": "gloves",
+  "exampleEn": "Wear your gloves because your hands will get cold.",
+  "exampleDe": "Zieh deine Handschuhe an, denn deine Hände werden kalt."
+ },
+ "w0426": {
+  "en": "woolly hat",
+  "acceptEn": [
+   "beanie"
+  ],
+  "exampleEn": "Remember to wear a woolly hat in this cold weather.",
+  "exampleDe": "Denk daran, bei diesem kalten Wetter eine Mütze zu tragen."
+ },
+ "w0427": {
+  "en": "hat",
+  "exampleEn": "A large straw hat protects her face from the sun.",
+  "exampleDe": "Ein großer Strohhut schützt ihr Gesicht vor der Sonne."
+ },
+ "w0428": {
+  "en": "cap",
+  "exampleEn": "He wears a red cap when he goes running.",
+  "exampleDe": "Er trägt eine rote Kappe, wenn er laufen geht."
+ },
+ "w0429": {
+  "en": "handkerchief",
+  "exampleEn": "He took a clean handkerchief from his pocket and sneezed.",
+  "exampleDe": "Er nahm ein sauberes Taschentuch aus der Tasche und nieste.",
+  "de": "Taschentuch"
+ },
+ "w0430": {
+  "en": "handbag",
+  "de": "Handtasche",
+  "exampleEn": "A new leather handbag caught her eye at the market.",
+  "exampleDe": "Eine neue Ledertasche fiel ihr auf dem Markt ins Auge."
+ },
+ "w0431": {
+  "en": "backpack",
+  "acceptEn": [
+   "rucksack"
+  ],
+  "exampleEn": "He carried his books in a heavy backpack.",
+  "exampleDe": "Er trug seine Bücher in einem schweren Rucksack."
+ },
+ "w0432": {
+  "en": "wallet",
+  "acceptEn": [
+   "purse"
+  ],
+  "exampleEn": "He lost his wallet on the train yesterday.",
+  "exampleDe": "Er hat gestern seinen Geldbeutel im Zug verloren."
+ },
+ "w0433": {
+  "en": "suitcase",
+  "exampleEn": "My suitcase is too heavy to carry upstairs.",
+  "exampleDe": "Mein Koffer ist zu schwer, um ihn die Treppe hinaufzutragen."
+ },
+ "w0434": {
+  "en": "glasses",
+  "acceptEn": [
+   "spectacles"
+  ],
+  "exampleEn": "I cannot read without my glasses.",
+  "exampleDe": "Ohne meine Brille kann ich nicht lesen."
+ },
+ "w0435": {
+  "en": "contact lenses",
+  "exampleEn": "She wears contact lenses instead of glasses.",
+  "exampleDe": "Sie trägt Kontaktlinsen statt einer Brille."
+ },
+ "w0436": {
+  "en": "watch",
+  "exampleEn": "My watch is five minutes fast this morning.",
+  "exampleDe": "Meine Uhr geht heute Morgen fünf Minuten vor."
+ },
+ "w0437": {
+  "en": "bracelet",
+  "exampleEn": "She gave me a silver bracelet for my birthday.",
+  "exampleDe": "Sie hat mir zum Geburtstag ein silbernes Armband geschenkt."
+ },
+ "w0438": {
+  "en": "necklace",
+  "exampleEn": "The gold necklace with a small heart was her birthday present.",
+  "exampleDe": "Die goldene Halskette mit einem kleinen Herzen war ihr Geburtstagsgeschenk."
+ },
+ "w0439": {
+  "en": "earring",
+  "exampleEn": "She lost one earring on the way to the party.",
+  "exampleDe": "Sie verlor auf dem Weg zur Party einen Ohrring."
+ },
+ "w0440": {
+  "en": "ring",
+  "exampleEn": "He gave her a ring on their tenth anniversary.",
+  "exampleDe": "Er schenkte ihr zu ihrem zehnten Jahrestag einen Ring."
+ },
+ "w0441": {
+  "en": "brooch",
+  "exampleEn": "Her grandmother gave her a beautiful silver brooch.",
+  "exampleDe": "Ihre Großmutter schenkte ihr eine wunderschöne silberne Brosche."
+ },
+ "w0442": {
+  "en": "button",
+  "exampleEn": "A button fell off my favourite winter coat.",
+  "exampleDe": "Mir ist ein Knopf von meinem Lieblingswintermantel abgefallen."
+ },
+ "w0443": {
+  "en": "zip",
+  "acceptEn": [
+   "zipper"
+  ],
+  "exampleEn": "The zip on my jacket is stuck again.",
+  "exampleDe": "Der Reißverschluss meiner Jacke klemmt schon wieder."
+ },
+ "w0444": {
+  "en": "pocket",
+  "de": "Tasche (am Kleidungsstück)",
+  "exampleEn": "He kept his train ticket in his coat pocket.",
+  "exampleDe": "Er bewahrte seine Fahrkarte in seiner Manteltasche auf."
+ },
+ "w0445": {
+  "en": "sleeve",
+  "exampleEn": "She rolled up the sleeves of her white shirt.",
+  "exampleDe": "Sie krempelte die Ärmel ihres weißen Hemdes hoch."
+ },
+ "w0446": {
+  "en": "collar",
+  "exampleEn": "He turned up his collar against the cold wind.",
+  "exampleDe": "Er schlug den Kragen gegen den kalten Wind hoch."
+ },
+ "w0447": {
+  "en": "hem",
+  "exampleEn": "The hem of her dress was dirty from the rain.",
+  "exampleDe": "Der Saum ihres Kleides war vom Regen schmutzig."
+ },
+ "w0448": {
+  "en": "size",
+  "exampleEn": "Excuse me, do you have this jacket in a larger size?",
+  "exampleDe": "Entschuldigung, haben Sie diese Jacke in einer größeren Größe?"
+ },
+ "w0449": {
+  "en": "colour",
+  "acceptEn": [
+   "color"
+  ],
+  "exampleEn": "What colour is the coat in the shop window?",
+  "exampleDe": "Welche Farbe hat der Mantel im Schaufenster?"
+ },
+ "w0450": {
+  "en": "fabric",
+  "acceptEn": [
+   "cloth",
+   "material"
+  ],
+  "exampleEn": "This fabric feels soft against the skin.",
+  "exampleDe": "Dieser Stoff fühlt sich weich auf der Haut an."
+ },
+ "w0451": {
+  "en": "cotton",
+  "exampleEn": "This shirt is made of soft cotton.",
+  "exampleDe": "Dieses Hemd besteht aus weicher Baumwolle."
+ },
+ "w0452": {
+  "en": "wool",
+  "exampleEn": "This warm jumper is made of pure wool.",
+  "exampleDe": "Dieser warme Pullover besteht aus reiner Wolle."
+ },
+ "w0453": {
+  "en": "silk",
+  "exampleEn": "Her wedding dress was made of white silk.",
+  "exampleDe": "Ihr Hochzeitskleid war aus weißer Seide."
+ },
+ "w0454": {
+  "en": "leather",
+  "exampleEn": "He bought a pair of brown leather boots.",
+  "exampleDe": "Er kaufte sich ein Paar braune Lederstiefel."
+ },
+ "w0455": {
+  "en": "plastic",
+  "exampleEn": "The cheap chair is made of light plastic.",
+  "exampleDe": "Der billige Stuhl besteht aus leichtem Plastik."
+ },
+ "w0456": {
+  "en": "wash",
+  "exampleEn": "I usually wash my clothes at the weekend.",
+  "exampleDe": "Normalerweise wasche ich meine Kleidung am Wochenende."
+ },
+ "w0457": {
+  "en": "iron",
+  "exampleEn": "I have to iron my shirt before the meeting.",
+  "exampleDe": "Ich muss mein Hemd vor der Besprechung bügeln."
+ },
+ "w0458": {
+  "en": "sew",
+  "exampleEn": "She learned to sew a button onto a shirt.",
+  "exampleDe": "Sie lernte, einen Knopf an ein Hemd zu nähen."
+ },
+ "w0459": {
+  "en": "get dressed",
+  "de": "sich anziehen",
+  "acceptEn": [
+   "dress"
+  ],
+  "exampleEn": "She gets dressed in five minutes every morning.",
+  "exampleDe": "Sie zieht sich jeden Morgen in fünf Minuten an."
+ },
+ "w0460": {
+  "en": "take off",
+  "exampleEn": "Please take off your wet shoes at the door.",
+  "exampleDe": "Bitte zieh deine nassen Schuhe an der Tür aus."
+ },
+ "w0461": {
+  "en": "put on",
+  "exampleEn": "Put on your warm coat before you go outside.",
+  "exampleDe": "Zieh deinen warmen Mantel an, bevor du nach draußen gehst."
+ },
+ "w0462": {
+  "en": "try on",
+  "exampleEn": "I want to try on this dress before I buy it.",
+  "exampleDe": "Ich möchte dieses Kleid anprobieren, bevor ich es kaufe."
+ },
+ "w0463": {
+  "en": "buy",
+  "exampleEn": "Where can I buy fresh bread near here?",
+  "exampleDe": "Wo kann ich hier in der Nähe frisches Brot kaufen?"
+ },
+ "w0464": {
+  "en": "sell",
+  "exampleEn": "They sell fresh fruit at the market every Saturday.",
+  "exampleDe": "Sie verkaufen samstags frisches Obst auf dem Markt."
+ },
+ "w0465": {
+  "en": "new",
+  "exampleEn": "My new shoes are much more comfortable than the old ones.",
+  "exampleDe": "Meine neuen Schuhe sind viel bequemer als die alten."
+ },
+ "w0466": {
+  "en": "old",
+  "exampleEn": "This old coat used to belong to my father.",
+  "exampleDe": "Dieser alte Mantel gehörte früher meinem Vater."
+ },
+ "w0467": {
+  "en": "clean",
+  "exampleEn": "Please put on a clean shirt for the interview.",
+  "exampleDe": "Zieh bitte für das Vorstellungsgespräch ein sauberes Hemd an."
+ },
+ "w0468": {
+  "en": "dirty",
+  "exampleEn": "His trousers were dirty after working in the garden.",
+  "exampleDe": "Seine Hose war nach der Arbeit im Garten schmutzig."
+ },
+ "w0469": {
+  "en": "comfortable",
+  "exampleEn": "These flat shoes are comfortable enough for a long walk.",
+  "exampleDe": "Diese flachen Schuhe sind bequem genug für einen langen Spaziergang."
+ },
+ "w0470": {
+  "en": "elegant",
+  "acceptEn": [
+   "smart",
+   "stylish"
+  ],
+  "exampleEn": "She wore an elegant black dress to the party.",
+  "exampleDe": "Sie trug ein elegantes schwarzes Kleid zur Party."
+ },
+ "w0471": {
+  "en": "informal",
+  "acceptEn": [
+   "casual"
+  ],
+  "exampleEn": "The invitation says the dress code is informal.",
+  "exampleDe": "In der Einladung steht, dass der Dresscode informell ist."
+ },
+ "w0472": {
+  "en": "sporty",
+  "exampleEn": "She looks sporty in her new trainers and shorts.",
+  "exampleDe": "Sie sieht in ihren neuen Turnschuhen und Shorts sportlich aus."
+ },
+ "w0473": {
+  "en": "modern",
+  "exampleEn": "The shop sells modern clothes for young people.",
+  "exampleDe": "Das Geschäft verkauft moderne Kleidung für junge Leute."
+ },
+ "w0474": {
+  "en": "classic",
+  "exampleEn": "A classic white shirt never goes out of fashion.",
+  "exampleDe": "Ein klassisches weißes Hemd kommt nie aus der Mode."
+ }
+}
