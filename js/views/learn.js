@@ -21,7 +21,7 @@ import {
   ringSvg,
   topicPill,
 } from '../ui.js';
-import { summarizeSession } from '../session.js';
+import { getSessionProgress, summarizeSession } from '../session.js';
 
 export default function renderLearn(container, ctx) {
   let busy = false;
@@ -228,9 +228,7 @@ export default function renderLearn(container, ctx) {
     const promptLabel = isRecognition ? 'Was bedeutet das auf Deutsch?' : 'Wie heißt das auf Englisch?';
     const exerciseLabel = `${isRecognition ? 'Erkennen' : 'Abrufen'} · ${item.exercise === 'typing' ? 'Schreiben' : 'Auswahl'}`;
     const showAudio = audioReady() && isRecognition;
-    const total = session.totalInitial;
-    const answered = Math.min(total, Number(session.firstTryAttempts) || 0);
-    const percent = total > 0 ? Math.round((answered / total) * 100) : 0;
+    const progress = getSessionProgress(session);
     const badge = item.retryCount > 0
       ? `<span class="badge badge--retry">${icon('rotate', { size: 13 })} Zweiter Anlauf</span>`
       : item.isNew
@@ -241,7 +239,7 @@ export default function renderLearn(container, ctx) {
     if (item.exercise === 'choice') {
       const optionsLang = isRecognition ? 'de' : 'en';
       answerArea = `
-        <div class="answer-options" role="group" aria-label="Antwortmöglichkeiten">
+        <div class="answer-options" role="group" aria-labelledby="question-label question-heading" aria-describedby="answer-help">
           ${(item.options || [])
             .map(
               (option, index) => `<button type="button" class="option-btn" data-action="choose-option" data-option-index="${index}">
@@ -252,7 +250,7 @@ export default function renderLearn(container, ctx) {
             )
             .join('')}
         </div>
-        <p class="answer-help">${icon('info', { size: 14 })} Wähle die passende Antwort. Mit den Tasten <kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd> geht es noch schneller.</p>
+        <p class="answer-help" id="answer-help">${icon('info', { size: 14 })} Wähle die passende Antwort. <span class="keyboard-hint">Mit den Tasten <kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd> geht es noch schneller.</span></p>
       `;
     } else {
       const showHints = booleanSetting(state, 'showHints');
@@ -262,10 +260,10 @@ export default function renderLearn(container, ctx) {
         <form id="answer-form" class="answer-form" autocomplete="off" novalidate>
           <label class="sr-only" for="answer-input">Deine Antwort</label>
           <div class="answer-input-row">
-            <input id="answer-input" name="answer" class="answer-input" type="text" placeholder="${placeholder}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="160" aria-describedby="answer-help">
+            <input id="answer-input" name="answer" class="answer-input" type="text" placeholder="${placeholder}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="160" aria-labelledby="question-label question-heading" aria-describedby="answer-help answer-error">
             <button type="submit" class="btn btn-primary btn-lg answer-submit">Prüfen ${icon('arrowRight', { size: 18 })}</button>
           </div>
-          <p id="answer-error" class="form-error" role="alert" hidden></p>
+          <p id="answer-error" class="form-error" hidden></p>
           <p id="answer-help" class="answer-help">${icon('info', { size: 14 })} ${isRecognition ? 'Groß-/Kleinschreibung, Artikel und kleine Tippfehler sind kein Drama.' : 'Schreib die englische Entsprechung. Gängige Schreibvarianten und kleine Tippfehler werden tolerant behandelt.'}</p>
           ${
             showHints
@@ -281,6 +279,15 @@ export default function renderLearn(container, ctx) {
       `;
     }
 
+    let mobileTip = '';
+    if (item.retryCount > 0) {
+      mobileTip = 'Zweiter Anlauf: Nimm dir einen Moment – die Auflösung kommt sofort.';
+    } else if (item.isNew) {
+      mobileTip = item.exercise === 'choice'
+        ? 'Neu für dich: Wähle, was plausibel klingt – die Auflösung kommt sofort.'
+        : 'Neu für dich: Tippe deine beste Vermutung ein – die Auflösung kommt sofort.';
+    }
+
     container.innerHTML = `
       <section class="page learn-page learn-page--active">
         <header class="learn-header">
@@ -289,12 +296,13 @@ export default function renderLearn(container, ctx) {
             <span class="learn-mode">${escapeHtml(exerciseLabel)}</span>
           </div>
           <div class="learn-header__right">
-            <span class="learn-counter"><strong>${formatNumber(answered)}</strong> von ${formatNumber(total)} Karten</span>
+            <span class="learn-counter"><strong>${formatNumber(progress.completed)}</strong> von ${formatNumber(progress.total)} Karten</span>
+            <button type="button" class="btn btn-ghost btn-small learn-pause" data-action="pause-session">${icon('pause', { size: 16 })} Pausieren</button>
             <button type="button" class="btn btn-ghost btn-small learn-end" data-action="end-session">${icon('x', { size: 16 })} Beenden</button>
           </div>
         </header>
-        <div class="learn-progress" role="progressbar" aria-label="Fortschritt der Einheit" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${answered}">
-          <span style="width:${percent}%"></span>
+        <div class="learn-progress" role="progressbar" aria-label="Fortschritt der Einheit" aria-valuemin="0" aria-valuemax="${progress.total}" aria-valuenow="${progress.completed}">
+          <span style="width:${progress.percent}%"></span>
         </div>
 
         <div class="learn-body">
@@ -308,8 +316,9 @@ export default function renderLearn(container, ctx) {
                 </div>
                 ${showAudio ? audioButton(word.en, { label: 'Englisch anhören' }) : ''}
               </div>
-              <p class="question-label">${promptLabel}</p>
+              <p class="question-label" id="question-label">${promptLabel}</p>
               <h1 class="question-word" id="question-heading" tabindex="-1" lang="${promptLang}">${escapeHtml(promptText)}</h1>
+              ${mobileTip ? `<p class="question-mobile-tip">${icon(item.retryCount > 0 ? 'rotate' : 'sparkles', { size: 15 })}<span>${escapeHtml(mobileTip)}</span></p>` : ''}
               ${answerArea}
             </article>
             <p class="learn-footnote">${icon('shield', { size: 14 })} Dein Fortschritt wird nach jeder Karte lokal gespeichert.</p>
@@ -325,6 +334,8 @@ export default function renderLearn(container, ctx) {
       if (focusInput) focusInput.focus({ preventScroll: true });
       else container.querySelector('#question-heading')?.focus({ preventScroll: true });
     });
+    const cardKind = item.retryCount > 0 ? 'Zweiter Anlauf' : item.isNew ? 'Neues Wort' : 'Wiederholung';
+    ctx.announce(`Frage ${Math.min(progress.completed + 1, progress.total)} von ${progress.total}: ${promptLabel} ${promptText}. ${cardKind}.`);
   }
 
   function booleanSetting(state, key) {
@@ -369,9 +380,6 @@ export default function renderLearn(container, ctx) {
       title = 'Sehr gut!';
     }
 
-    if (feedback.hintUsed && feedback.status === 'almost') {
-      notes.push('Mit Tipp gelöst – das zählt als geübt.');
-    }
     if (feedback.status === 'incorrect' && feedback.requeued) {
       notes.push('Diese Karte kommt in derselben Runde noch einmal – ohne Druck.');
     } else if (feedback.status === 'incorrect' && !feedback.requeued) {
@@ -399,9 +407,7 @@ export default function renderLearn(container, ctx) {
       return;
     }
     const state = getState();
-    const total = session.totalInitial;
-    const answered = Math.min(total, Number(session.firstTryAttempts) || 0);
-    const percent = total > 0 ? Math.round((answered / total) * 100) : 0;
+    const progress = getSessionProgress(session);
     const details = feedbackDetails(feedback, word);
     const audioOn = audioReady();
     const wrong = feedback.status === 'incorrect';
@@ -411,6 +417,33 @@ export default function renderLearn(container, ctx) {
     const noteText = word.note ? word.note.replace(/^Falscher Freund:\s*/i, '') : '';
     const directionLabel = feedback.direction === 'en-de' ? 'EN → DE' : 'DE → EN';
     const exerciseLabel = feedback.exercise === 'choice' ? 'Auswahl' : 'Schreiben';
+    const expectedLang = feedback.direction === 'en-de' ? 'de' : 'en';
+    const answerLabel = wrong ? 'Die Lösung' : feedback.status === 'almost' ? 'Richtig ist' : 'Richtig beantwortet';
+    const hasExample = Boolean(word.exampleEn || word.exampleDe);
+    const hasMnemonic = Boolean(word.mnemonic);
+    let wrongTip = '';
+    if (wrong) {
+      const mention = hasExample && hasMnemonic
+        ? 'Lies dir kurz Beispiel und Merkhilfe durch – dann geht es weiter.'
+        : hasExample
+          ? 'Lies dir kurz den Beispielsatz durch – dann geht es weiter.'
+          : hasMnemonic
+            ? 'Lies dir kurz die Merkhilfe durch – dann geht es weiter.'
+            : 'Dann geht es weiter.';
+      wrongTip = feedback.requeued
+        ? `Die Karte kommt in derselben Runde noch einmal. ${mention}`
+        : `Die Karte bleibt für die nächste Runde vorgemerkt. ${mention}`;
+    }
+    const rightTip = hasExample
+      ? 'Nimm dir einen Moment für das Beispiel. Danach wartet schon die nächste Karte.'
+      : hasMnemonic
+        ? 'Nimm dir einen Moment für die Merkhilfe. Danach wartet schon die nächste Karte.'
+        : 'Danach wartet schon die nächste Karte.';
+    const asideTitle = wrong
+      ? feedback.requeued
+        ? 'Gleich noch einmal – ganz in Ruhe.'
+        : 'Beim nächsten Mal sitzt es.'
+      : 'Weiter im Rhythmus.';
 
     const notesHtml = details.notes.length
       ? `<ul class="feedback-notes">${details.notes.map((note) => `<li>${escapeHtml(note)}</li>`).join('')}</ul>`
@@ -424,12 +457,13 @@ export default function renderLearn(container, ctx) {
             <span class="learn-mode">${directionLabel} · ${exerciseLabel}</span>
           </div>
           <div class="learn-header__right">
-            <span class="learn-counter"><strong>${formatNumber(answered)}</strong> von ${formatNumber(total)} Karten</span>
+            <span class="learn-counter"><strong>${formatNumber(progress.completed)}</strong> von ${formatNumber(progress.total)} Karten</span>
+            <button type="button" class="btn btn-ghost btn-small learn-pause" data-action="pause-session">${icon('pause', { size: 16 })} Pausieren</button>
             <button type="button" class="btn btn-ghost btn-small learn-end" data-action="end-session">${icon('x', { size: 16 })} Beenden</button>
           </div>
         </header>
-        <div class="learn-progress" role="progressbar" aria-label="Fortschritt der Einheit" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${answered}">
-          <span style="width:${percent}%"></span>
+        <div class="learn-progress" role="progressbar" aria-label="Fortschritt der Einheit" aria-valuemin="0" aria-valuemax="${progress.total}" aria-valuenow="${progress.completed}">
+          <span style="width:${progress.percent}%"></span>
         </div>
 
         <div class="learn-body">
@@ -442,10 +476,15 @@ export default function renderLearn(container, ctx) {
                 </div>
                 ${audioOn ? audioButton(word.en, { label: 'Englisch anhören' }) : ''}
               </div>
-              <p class="question-label">${feedback.status === 'incorrect' ? 'Die Lösung' : 'Erkannt'}</p>
+              <p class="question-label">${answerLabel}</p>
               <h1 class="question-word" id="question-heading" tabindex="-1" lang="en">${escapeHtml(word.en)}</h1>
               <p class="question-meaning" lang="de">${escapeHtml(word.de)}</p>
-              ${wrong ? `<p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>` : ''}
+              ${
+                wrong
+                  ? `<p class="feedback-user-answer feedback-expected">Richtige Antwort: <strong lang="${expectedLang}">${escapeHtml(feedback.expected || '–')}</strong></p>
+                     <p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>`
+                  : ''
+              }
             </article>
 
             <section class="feedback feedback--${details.tone}" aria-labelledby="feedback-title">
@@ -485,7 +524,7 @@ export default function renderLearn(container, ctx) {
                 }
                 <button type="button" class="btn btn-primary btn-lg feedback-next" id="next-button" data-action="next">${isLast ? 'Einheit abschließen' : 'Weiter'} ${icon('arrowRight', { size: 18 })}</button>
               </div>
-              <p class="feedback-keyhint"><kbd class="kbd">Enter</kbd> weiter${canEasy ? ' · <kbd class="kbd">E</kbd> leicht' : ''}${audioOn ? ' · <kbd class="kbd">L</kbd> anhören' : ''}</p>
+              <p class="feedback-keyhint keyboard-hint"><kbd class="kbd">Enter</kbd> weiter${canEasy ? ' · <kbd class="kbd">E</kbd> leicht' : ''}${audioOn ? ' · <kbd class="kbd">L</kbd> anhören' : ''}</p>
             </section>
             <p class="learn-footnote">${icon('shield', { size: 14 })} Dein Fortschritt ist gespeichert – auch wenn du die Einheit jetzt verlässt.</p>
           </div>
@@ -493,8 +532,8 @@ export default function renderLearn(container, ctx) {
             <div class="card learn-tip learn-tip--compact">
               <span class="learn-tip__icon">${icon(wrong ? 'rotate' : 'check', { size: 22 })}</span>
               <p class="eyebrow">${wrong ? 'Fehler sind Lernstoff' : 'Schön gemacht'}</p>
-              <h2>${wrong ? 'Beim nächsten Mal sitzt es.' : 'Weiter im Rhythmus.'}</h2>
-              <p>${wrong ? 'Die Karte wurde für später vorgemerkt. Lies dir kurz Beispiel und Merkhilfe durch – dann geht es weiter.' : 'Nimm dir einen Moment für das Beispiel. Danach wartet schon die nächste Karte.'}</p>
+              <h2>${asideTitle}</h2>
+              <p>${escapeHtml(wrong ? wrongTip : rightTip)}</p>
             </div>
             <div class="learn-shortcuts">
               <p class="eyebrow">Tastenkürzel</p>
@@ -510,7 +549,9 @@ export default function renderLearn(container, ctx) {
       </section>
     `;
 
-    const announcement = `${details.title} ${word.en} – ${word.de}. ${details.notes.join(' ')}`;
+    const announcement = wrong
+      ? `${details.title} ${word.en} – ${word.de}. Richtige Antwort: ${feedback.expected || '–'}. Deine Antwort: ${feedback.input || '–'}. ${details.notes.join(' ')}`
+      : `${details.title} ${word.en} – ${word.de}. ${details.notes.join(' ')}`;
     ctx.announce(announcement);
     window.requestAnimationFrame(() => {
       const feedbackEl = container.querySelector('.feedback');
@@ -549,7 +590,7 @@ export default function renderLearn(container, ctx) {
       goalCopy = `${nextDue ? `Die nächste Wiederholung wartet ${relativeDate(nextDue, ctx.today())}.` : ''} ${canContinue ? 'Eine weitere Runde ist schon vorbereitet.' : 'Für heute ist alles erledigt.'}`.trim();
     } else if (!canContinue) {
       goalTitle = 'Für heute ist alles erledigt.';
-      goalCopy = `Du hast ${formatNumber(goal.answered)} von ${formatNumber(goal.goal)} Karten geschafft. ${nextDue ? `Die nächste Wiederholung wartet ${relativeDate(nextDue, ctx.today())}.` : ''} Morgen geht es weiter – ganz ohne Druck.`;
+      goalCopy = `Du hast ${formatNumber(goal.answered)} von ${formatNumber(goal.goal)} Karten geschafft. ${nextDue ? `Die nächste Wiederholung wartet ${relativeDate(nextDue, ctx.today())}.` : ''} Alles Weitere kommt, wenn es wieder dran ist – ganz ohne Druck.`;
     } else {
       goalTitle = `Noch ${formatNumber(goal.remaining)} ${goal.remaining === 1 ? 'Karte' : 'Karten'} bis zum Tagesziel.`;
       goalCopy = `${nextDue ? `Die nächste Wiederholung wartet ${relativeDate(nextDue, ctx.today())}.` : ''} Eine weitere Runde ist schon vorbereitet.`.trim();
@@ -663,7 +704,12 @@ export default function renderLearn(container, ctx) {
     if (!input) return;
     const value = input.value.trim();
     if (!value) {
-      showInlineError('Schreib zuerst deine Antwort – oder hol dir mit „Tipp geben“ einen Hinweis.');
+      const showHints = booleanSetting(getState(), 'showHints');
+      showInlineError(
+        showHints
+          ? 'Schreib zuerst deine Antwort – oder hol dir mit „Tipp geben“ einen Hinweis.'
+          : 'Schreib zuerst deine Antwort.',
+      );
       return;
     }
     busy = true;
@@ -757,6 +803,16 @@ export default function renderLearn(container, ctx) {
     ctx.navigate('/heute');
   }
 
+  function pauseSession() {
+    if (!getActive()) {
+      ctx.navigate('/heute');
+      return;
+    }
+    ctx.prepareSession();
+    ctx.toast('Einheit pausiert. Unter ‚Heute‘ kannst du weitermachen.');
+    ctx.navigate('/heute');
+  }
+
   // -------------------------------------------------------------------------
   // Ereignisse
   // -------------------------------------------------------------------------
@@ -800,6 +856,9 @@ export default function renderLearn(container, ctx) {
     } else if (action === 'easy') {
       event.preventDefault();
       markEasy();
+    } else if (action === 'pause-session') {
+      event.preventDefault();
+      pauseSession();
     } else if (action === 'end-session') {
       event.preventDefault();
       endSession();

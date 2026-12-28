@@ -113,7 +113,8 @@ export default function renderData(container, ctx) {
           <div class="import-divider"><span>oder Wortliste direkt einfügen</span></div>
 
           <label class="sr-only" for="import-text">Wortliste als Text</label>
-          <textarea id="import-text" class="import-textarea" rows="8" placeholder="z. B.&#10;## Reisen&#10;- ferry – die Fähre&#10;- luggage – das Gepäck&#10;&#10;oder CSV:&#10;en;de;topic;exampleEn;exampleDe&#10;commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Arbeit." spellcheck="false"></textarea>
+          <textarea id="import-text" class="import-textarea" rows="8" aria-describedby="import-error import-format-help" placeholder="z. B.&#10;## Reisen&#10;- ferry – die Fähre&#10;- luggage – das Gepäck&#10;&#10;oder CSV:&#10;en;de;topic;exampleEn;exampleDe&#10;commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Arbeit." spellcheck="false"></textarea>
+          <p id="import-error" class="form-error" role="alert" hidden></p>
 
           <div class="import-actions">
             <button type="button" class="btn btn-primary" data-action="preview-import">${icon('search', { size: 17 })} Vorschau anzeigen</button>
@@ -121,7 +122,7 @@ export default function renderData(container, ctx) {
             <button type="button" class="link-btn" data-action="insert-demo">Beispiel einfügen</button>
           </div>
 
-          <details class="format-help">
+          <details class="format-help" id="import-format-help">
             <summary>${icon('info', { size: 16 })} Welches Format darf es sein?</summary>
             <div class="format-help__body">
               <div class="format-help__col">
@@ -148,7 +149,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
             <button type="button" class="link-btn" data-action="download-demo-md">${icon('download', { size: 15 })} Markdown-Beispiel herunterladen</button>
           </div>
 
-          <div id="import-preview" class="import-preview" hidden></div>
+          <div id="import-preview" class="import-preview" role="region" aria-live="polite" aria-labelledby="import-preview-title" hidden></div>
         </section>
 
         <aside class="data-side">
@@ -212,6 +213,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
   const fileInput = container.querySelector('#import-file');
   const textarea = container.querySelector('#import-text');
   const previewEl = container.querySelector('#import-preview');
+  const importError = container.querySelector('#import-error');
   const restoreInput = container.querySelector('#restore-file');
 
   function clearPreview() {
@@ -219,6 +221,40 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
     importMode = 'skip';
     previewEl.hidden = true;
     previewEl.innerHTML = '';
+  }
+
+  function showImportError(message) {
+    if (!importError) return;
+    importError.hidden = false;
+    importError.textContent = message;
+    textarea.setAttribute('aria-invalid', 'true');
+    textarea.focus();
+  }
+
+  function clearImportError() {
+    if (!importError) return;
+    importError.hidden = true;
+    importError.textContent = '';
+    textarea.removeAttribute('aria-invalid');
+  }
+
+  function focusPreviewTrigger() {
+    const trigger = container.querySelector('[data-action="preview-import"]');
+    if (trigger instanceof HTMLElement) {
+      trigger.focus();
+    } else {
+      textarea.focus();
+    }
+  }
+
+  function focusPreviewHeading() {
+    const heading = previewEl.querySelector('#import-preview-title');
+    if (!(heading instanceof HTMLElement)) return;
+    previewEl.scrollIntoView({
+      behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      block: 'start',
+    });
+    heading.focus({ preventScroll: true });
   }
 
   function classifyPreview(entries) {
@@ -272,7 +308,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
           <div class="preview-head">
             <div>
               <p class="eyebrow">${icon('alert', { size: 15 })} Vorschau</p>
-              <h3>Keine gültigen Einträge gefunden</h3>
+              <h3 id="import-preview-title" tabindex="-1">Keine gültigen Einträge gefunden</h3>
               <p>Prüfe das Format oder nutze die Beispiele unten. Die Fehlermeldungen zeigen dir, wo es hakt.</p>
             </div>
             <button type="button" class="icon-btn" data-action="close-preview" aria-label="Vorschau schließen">${icon('x', { size: 18 })}</button>
@@ -290,7 +326,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
         <div class="preview-head">
           <div>
             <p class="eyebrow">${icon('search', { size: 15 })} Vorschau · ${escapeHtml(formatLabel(format))}</p>
-            <h3>${wordCountLabel(entries.length)} ${entries.length === 1 ? 'erkannt' : 'erkannt'}</h3>
+            <h3 id="import-preview-title" tabindex="-1">${wordCountLabel(entries.length)} ${entries.length === 1 ? 'erkannt' : 'erkannt'}</h3>
             <p class="preview-summary">
               <span class="badge badge--new">${formatNumber(counts.fresh)} neu</span>
               <span class="badge badge--muted">${formatNumber(counts.builtIn)} bereits im Startwortschatz</span>
@@ -352,20 +388,17 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
   function runPreview(filename = '') {
     const text = textarea.value;
     if (!text.trim()) {
-      ctx.toast('Füge zuerst eine Wortliste ein oder wähle eine Datei aus.', { type: 'info' });
-      textarea.focus();
+      showImportError('Füge zuerst eine Wortliste ein oder wähle eine Datei aus.');
       return;
     }
+    clearImportError();
     currentFilename = filename || currentFilename;
     const result = parseImport(text, { filename: currentFilename });
     parsed = result;
     importMode = 'skip';
     previewEl.hidden = false;
     renderPreview();
-    previewEl.scrollIntoView({
-      behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-      block: 'nearest',
-    });
+    focusPreviewHeading();
   }
 
   async function readImportFile(file) {
@@ -524,6 +557,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
       textarea.value = '';
       currentFilename = '';
       fileInput.value = '';
+      clearImportError();
       clearPreview();
       textarea.focus();
     } else if (action === 'insert-demo') {
@@ -533,6 +567,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
       runPreview();
     } else if (action === 'close-preview') {
       clearPreview();
+      focusPreviewTrigger();
     } else if (action === 'confirm-import') {
       confirmImport();
     } else if (action === 'export-backup') {
@@ -609,6 +644,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
     }
   });
   textarea.addEventListener('input', () => {
+    clearImportError();
     if (parsed) clearPreview();
   });
 

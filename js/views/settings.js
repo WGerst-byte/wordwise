@@ -14,9 +14,11 @@ import { BASE_WORD_COUNT, META } from '../data.js';
 import { icon } from '../icons.js';
 import { escapeHtml, formatNumber } from '../ui.js';
 
-export default function renderSettings(container, ctx) {
+export default function renderSettings(container, ctx, info = {}) {
   let disposed = false;
   const initial = ctx.getState().settings;
+  const startAfterSave = info.query?.get('start') === '1';
+  const idleSaveLabel = startAfterSave ? 'Speichern & erste Runde starten' : 'Einstellungen speichern';
 
   const options = (list, current) =>
     list
@@ -47,7 +49,32 @@ export default function renderSettings(container, ctx) {
         <p class="lead">Wordwise passt sich dir an – nicht umgekehrt. Alles hier gilt nur auf diesem Gerät und lässt sich jederzeit ändern.</p>
       </header>
 
+      <nav class="settings-quicklinks" aria-label="Mehr: Weitere Bereiche">
+        <a class="settings-quicklink" href="#/daten">
+          <span class="settings-quicklink__icon">${icon('upload', { size: 18 })}</span>
+          <span class="settings-quicklink__text"><strong>Import &amp; Daten</strong><small>Backup, eigene Wörter</small></span>
+          ${icon('arrowRight', { size: 16 })}
+        </a>
+        <button type="button" class="settings-quicklink" data-action="show-shortcuts">
+          <span class="settings-quicklink__icon">${icon('info', { size: 18 })}</span>
+          <span class="settings-quicklink__text"><strong>Tastenkürzel</strong><small>Alle Kürzel ansehen</small></span>
+          ${icon('arrowRight', { size: 16 })}
+        </button>
+      </nav>
+
       <form id="settings-form" class="settings-form" novalidate>
+        ${
+          startAfterSave
+            ? `<div class="onboarding-banner" role="status">
+                <span class="onboarding-banner__icon">${icon('sparkles', { size: 20 })}</span>
+                <div>
+                  <p class="eyebrow">Fast geschafft · Schritt 2 von 2</p>
+                  <p class="onboarding-banner__title">Deinen Rhythmus wählen und direkt loslegen.</p>
+                  <p>Stelle ein, was zu deinem Alltag passt. Mit „Speichern &amp; erste Runde starten“ geht es ohne Umweg zur ersten Karte. Alles bleibt später änderbar.</p>
+                </div>
+              </div>`
+            : ''
+        }
         <div class="settings-grid">
           <div class="settings-main">
             <section class="card settings-section" aria-labelledby="rhythm-title">
@@ -75,8 +102,7 @@ export default function renderSettings(container, ctx) {
                   <label for="sessionMinutes" class="setting-label">Länge einer Einheit</label>
                   <p class="setting-help" id="sessionMinutes-help">Daraus ergibt sich die ungefähre Zahl der Karten pro Runde. <span id="session-estimate" class="inline-hint"></span></p>
                 </div>
-                <label class="select-wrap select-wrap--field">
-                  <span class="sr-only">Länge einer Einheit</span>
+                <div class="select-wrap select-wrap--field">
                   <select id="sessionMinutes" name="sessionMinutes" aria-describedby="sessionMinutes-help">
                     ${options(
                       ALLOWED_SESSION_MINUTES.map((minutes) => [String(minutes), `${minutes} Minuten`]),
@@ -84,7 +110,7 @@ export default function renderSettings(container, ctx) {
                     )}
                   </select>
                   ${icon('chevronDown', { size: 15 })}
-                </label>
+                </div>
               </div>
 
               <div class="setting-row setting-row--stack">
@@ -113,8 +139,7 @@ export default function renderSettings(container, ctx) {
                   <label for="direction" class="setting-label">Übungsrichtung</label>
                   <p class="setting-help" id="direction-help">„Gemischt“ beginnt mit Erkennen und wechselt später zum Abrufen – passend zu deiner Sicherheit.</p>
                 </div>
-                <label class="select-wrap select-wrap--field">
-                  <span class="sr-only">Übungsrichtung</span>
+                <div class="select-wrap select-wrap--field">
                   <select id="direction" name="direction" aria-describedby="direction-help">
                     ${options(
                       [
@@ -126,7 +151,7 @@ export default function renderSettings(container, ctx) {
                     )}
                   </select>
                   ${icon('chevronDown', { size: 15 })}
-                </label>
+                </div>
               </div>
 
               <div class="setting-row">
@@ -134,8 +159,7 @@ export default function renderSettings(container, ctx) {
                   <label for="answerMode" class="setting-label">Antwortform</label>
                   <p class="setting-help" id="answerMode-help">Gemischt wechselt zwischen Multiple Choice und Schreiben. Neue Wörter bleiben immer Multiple Choice.</p>
                 </div>
-                <label class="select-wrap select-wrap--field">
-                  <span class="sr-only">Antwortform</span>
+                <div class="select-wrap select-wrap--field">
                   <select id="answerMode" name="answerMode" aria-describedby="answerMode-help">
                     ${options(
                       [
@@ -147,7 +171,7 @@ export default function renderSettings(container, ctx) {
                     )}
                   </select>
                   ${icon('chevronDown', { size: 15 })}
-                </label>
+                </div>
               </div>
 
               ${toggleRow({
@@ -224,7 +248,7 @@ export default function renderSettings(container, ctx) {
               <p class="eyebrow">${icon('check', { size: 15 })} Speichern</p>
               <h2>Alles passend?</h2>
               <p id="save-status" class="save-status" aria-live="polite">Keine ungespeicherten Änderungen.</p>
-              <button type="submit" class="btn btn-primary btn-lg btn-block" id="save-settings">${icon('check', { size: 17 })} Einstellungen speichern</button>
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="save-settings" data-save-button>${icon('check', { size: 17 })} <span class="save-label">${escapeHtml(idleSaveLabel)}</span></button>
               <button type="button" class="link-btn link-btn--center" data-action="reset-settings">Einstellungen auf Standard setzen</button>
               <p class="fineprint">Dein Lernfortschritt und deine eigenen Wörter bleiben dabei unberührt.</p>
             </div>
@@ -248,6 +272,10 @@ export default function renderSettings(container, ctx) {
             </div>
           </aside>
         </div>
+        <div class="settings-sticky-save" id="settings-sticky-save" hidden>
+          <span class="settings-sticky-save__status" id="sticky-save-status">Ungespeicherte Änderungen</span>
+          <button type="submit" class="btn btn-primary" data-save-button>${icon('check', { size: 17 })} <span class="save-label">${escapeHtml(idleSaveLabel)}</span></button>
+        </div>
       </form>
     </section>
   `;
@@ -260,7 +288,24 @@ export default function renderSettings(container, ctx) {
   const dailyGoalOut = container.querySelector('#dailyGoal-out');
   const newWordsOut = container.querySelector('#newWordsPerDay-out');
   const sessionEstimate = container.querySelector('#session-estimate');
+  const stickySave = container.querySelector('#settings-sticky-save');
+  const stickySaveStatus = container.querySelector('#sticky-save-status');
+  const saveButtons = [...container.querySelectorAll('[data-save-button]')];
   let dirty = false;
+  let saveResetTimer = null;
+
+  async function confirmLeave() {
+    if (!dirty) return true;
+    const confirmed = await ctx.confirm({
+      title: 'Änderungen verwerfen?',
+      message: 'Deine Einstellungen wurden noch nicht gespeichert. Möchtest du sie verwerfen und die Seite verlassen?',
+      confirmLabel: 'Verwerfen und verlassen',
+      cancelLabel: 'Weiters bearbeiten',
+      danger: true,
+    });
+    if (disposed) return false;
+    return confirmed;
+  }
 
   function updateOutputs() {
     const goalValue = Number(dailyGoal.value);
@@ -270,32 +315,43 @@ export default function renderSettings(container, ctx) {
     sessionEstimate.textContent = `Das sind etwa ${sessionCardLimit({ sessionMinutes: Number(sessionMinutes.value) })} Karten pro Einheit.`;
   }
 
+  function updateStickySave() {
+    if (!stickySave) return;
+    stickySave.hidden = !(dirty || startAfterSave);
+    if (stickySaveStatus) {
+      stickySaveStatus.textContent = dirty ? 'Ungespeicherte Änderungen' : 'Bereit für deine erste Runde';
+    }
+  }
+
+  function setSaveButtonsSaved(saved) {
+    saveButtons.forEach((button) => {
+      button.classList.toggle('is-saved', saved);
+      const label = button.querySelector('.save-label');
+      if (label) label.textContent = saved ? 'Gespeichert' : idleSaveLabel;
+    });
+  }
+
   function setDirty(value) {
     dirty = value;
-    if (!saveStatus) return;
-    saveStatus.classList.toggle('is-dirty', value);
-    saveStatus.classList.toggle('is-saved', !value);
-    saveStatus.textContent = value
-      ? 'Ungespeicherte Änderungen – noch nicht gespeichert.'
-      : 'Gespeichert. Deine Änderungen sind aktiv.';
+    ctx.setLeaveGuard(value ? confirmLeave : null);
+    if (saveStatus) {
+      saveStatus.classList.toggle('is-dirty', value);
+      saveStatus.classList.toggle('is-saved', !value);
+      saveStatus.textContent = value
+        ? 'Ungespeicherte Änderungen – noch nicht gespeichert.'
+        : 'Gespeichert. Deine Änderungen sind aktiv.';
+    }
+    updateStickySave();
   }
 
   form.addEventListener('input', () => {
     updateOutputs();
-    if (!dirty) {
-      dirty = true;
-      saveStatus.classList.add('is-dirty');
-      saveStatus.textContent = 'Ungespeicherte Änderungen – noch nicht gespeichert.';
-    }
+    if (!dirty) setDirty(true);
   });
 
   form.addEventListener('change', () => {
     updateOutputs();
-    if (!dirty) {
-      dirty = true;
-      saveStatus.classList.add('is-dirty');
-      saveStatus.textContent = 'Ungespeicherte Änderungen – noch nicht gespeichert.';
-    }
+    if (!dirty) setDirty(true);
   });
 
   form.addEventListener('submit', (event) => {
@@ -317,26 +373,34 @@ export default function renderSettings(container, ctx) {
     const nextState = normalizeState({ ...current, settings: candidateSettings });
     ctx.setState(nextState);
     dirty = false;
+    ctx.setLeaveGuard(null);
     if (saveStatus) {
       saveStatus.classList.remove('is-dirty');
       saveStatus.classList.add('is-saved');
       saveStatus.textContent = 'Gespeichert. Deine Änderungen sind aktiv.';
     }
-    const saveButton = container.querySelector('#save-settings');
-    if (saveButton) {
-      saveButton.classList.add('is-saved');
-      const label = saveButton.lastChild;
-      if (label && label.nodeType === Node.TEXT_NODE) label.textContent = ' Gespeichert';
-      window.setTimeout(() => {
-        if (!disposed && saveButton.isConnected) {
-          saveButton.classList.remove('is-saved');
-          if (label && label.nodeType === Node.TEXT_NODE) label.textContent = ' Einstellungen speichern';
-        }
-      }, 2200);
-    }
+    setSaveButtonsSaved(true);
+    updateStickySave();
+    window.clearTimeout(saveResetTimer);
+    saveResetTimer = window.setTimeout(() => {
+      if (!disposed) setSaveButtonsSaved(false);
+    }, 2200);
     updateOutputs();
-    ctx.toast('Einstellungen gespeichert.', { type: 'success', duration: 3000 });
     ctx.announce('Einstellungen gespeichert.');
+
+    if (startAfterSave) {
+      if (!ctx.getActiveSession()) ctx.startSession({ fresh: true });
+      if (ctx.getActiveSession()) {
+        ctx.toast('Einstellungen gespeichert. Viel Freude mit deiner ersten Runde!', { type: 'success', duration: 3000 });
+        ctx.navigate('/lernen');
+        return;
+      }
+      ctx.toast('Einstellungen gespeichert. Mit neuen Wörtern kannst du jederzeit starten.', { type: 'info', duration: 5000 });
+      ctx.navigate('/heute');
+      return;
+    }
+
+    ctx.toast('Einstellungen gespeichert.', { type: 'success', duration: 3000 });
   });
 
   container.addEventListener('click', async (event) => {
@@ -354,17 +418,22 @@ export default function renderSettings(container, ctx) {
         danger: true,
       });
       if (disposed || !confirmed) return;
+      dirty = false;
+      ctx.setLeaveGuard(null);
       const current = ctx.getState();
       ctx.setState(normalizeState({ ...current, settings: { ...DEFAULT_SETTINGS } }));
       ctx.toast('Einstellungen wurden auf den Standard gesetzt.', { type: 'success' });
-      ctx.navigate('/einstellungen');
+      ctx.navigate(startAfterSave ? '/einstellungen?start=1' : '/einstellungen');
     }
   });
 
   updateOutputs();
+  updateStickySave();
   if (saveStatus) saveStatus.classList.add('is-saved');
 
   return () => {
     disposed = true;
+    window.clearTimeout(saveResetTimer);
+    ctx.setLeaveGuard(null);
   };
 }

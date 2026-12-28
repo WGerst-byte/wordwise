@@ -29,7 +29,7 @@ export const ALLOWED_ANSWER_MODES = Object.freeze(['mixed', 'choice', 'typing'])
 export const ALLOWED_THEMES = Object.freeze(['system', 'light', 'dark']);
 
 export const DEFAULT_SETTINGS = Object.freeze({
-  dailyGoal: 20,
+  dailyGoal: 10,
   sessionMinutes: 10,
   newWordsPerDay: 10,
   showHints: true,
@@ -46,7 +46,7 @@ export const ONBOARDING_PRESETS = Object.freeze([
     id: 'gentle',
     title: 'Sanfter Start',
     minutes: 5,
-    dailyGoal: 10,
+    dailyGoal: 5,
     newWordsPerDay: 5,
     description: 'Fünf ruhige Minuten am Tag – gut für den Einstieg.',
   },
@@ -54,7 +54,7 @@ export const ONBOARDING_PRESETS = Object.freeze([
     id: 'regular',
     title: 'Regelmäßig',
     minutes: 10,
-    dailyGoal: 20,
+    dailyGoal: 10,
     newWordsPerDay: 10,
     description: 'Zehn Minuten, die sich gut in den Alltag einfügen.',
     recommended: true,
@@ -63,7 +63,7 @@ export const ONBOARDING_PRESETS = Object.freeze([
     id: 'steady',
     title: 'Mit Schwung',
     minutes: 15,
-    dailyGoal: 30,
+    dailyGoal: 15,
     newWordsPerDay: 15,
     description: 'Etwas mehr Tempo für alle, die dranbleiben möchten.',
   },

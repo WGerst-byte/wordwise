@@ -11,7 +11,7 @@
  * Bei Änderungen an gecachten Dateien VERSION erhöhen.
  */
 
-const VERSION = 'wordwise-v1.0.0';
+const VERSION = 'wordwise-v1.1.0';
 const CACHE_NAME = `static-${VERSION}`;
 
 const APP_SHELL = [

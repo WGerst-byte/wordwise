@@ -18,6 +18,7 @@ import {
   validateBackup,
 } from '../js/core/state.js';
 import { MASTERY_THRESHOLD, getStatus, reviewWord } from '../js/core/srs.js';
+import { buildSession } from '../js/core/selection.js';
 
 const TODAY = '2026-12-21';
 const WORDS = [
@@ -77,6 +78,32 @@ test('Einstellungen werden begrenzt und unbekannte Werte sicher ersetzt', () => 
   assert.equal(more.dailyGoal, 30);
   assert.equal(more.sessionMinutes, 20);
   assert.equal(more.newWordsPerDay, 12);
+});
+
+test('Tagesziele sind am ersten Tag in einer Einheit erreichbar', () => {
+  const words = Array.from({ length: 200 }, (_, index) => ({
+    id: `w${String(index + 1).padStart(4, '0')}`,
+    en: `word${index + 1}`,
+    de: `Wort ${index + 1}`,
+    topic: index % 15 === 0 ? 'Alltag' : 'Reisen',
+  }));
+  const settingsList = [
+    { ...DEFAULT_SETTINGS },
+    ...ONBOARDING_PRESETS.map((preset) => ({
+      ...DEFAULT_SETTINGS,
+      dailyGoal: preset.dailyGoal,
+      sessionMinutes: preset.minutes,
+      newWordsPerDay: preset.newWordsPerDay,
+    })),
+  ];
+  for (const settings of settingsList) {
+    const plan = buildSession({ words, reviews: {}, settings, today: TODAY });
+    assert.ok(
+      settings.dailyGoal <= plan.items.length,
+      `Tagesziel ${settings.dailyGoal} ist mit ${plan.items.length} Karten am ersten Tag nicht erreichbar.`,
+    );
+    assert.ok(settings.dailyGoal <= settings.newWordsPerDay);
+  }
 });
 
 test('normalizeState bereinigt beschädigte Einträge statt abzustürzen', () => {

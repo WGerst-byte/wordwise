@@ -40,7 +40,7 @@ export default function renderWelcome(container, ctx) {
           <p class="eyebrow">Englisch lernen, ganz bei dir</p>
           <h1 id="welcome-title" tabindex="-1">Englisch,<br><em>das bleibt.</em></h1>
           <p class="welcome__lead">
-            Kleine Runden, kluge Wiederholungen und echte Beispielsätze – damit englische Wörter nicht nur bekannt vorkommen, sondern wirklich sitzen.
+            Kleine Runden, kluge Wiederholungen, echte Beispielsätze – so bleibt Englisch hängen.
           </p>
           <ul class="welcome__features">
             <li>${icon('check', { size: 16 })}<span><strong>${formatNumber(BASE_WORD_COUNT)} Grundwörter</strong> aus 15 Themen, alle mit Beispielsatz</span></li>
@@ -147,7 +147,7 @@ export default function renderWelcome(container, ctx) {
     });
     ctx.setState(nextState);
     if (customize) {
-      ctx.navigate('/einstellungen');
+      ctx.navigate('/einstellungen?start=1');
       return;
     }
     ctx.startSession({ fresh: true });

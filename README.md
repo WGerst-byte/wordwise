@@ -58,6 +58,7 @@ Enthalten sind außerdem:
 - `.github/ISSUE_TEMPLATE/` – Bug- und Ideenvorlagen
 - `LICENSE` (MIT für Code), `CONTRIBUTING.md`, `.gitignore`, `.gitattributes`, `.editorconfig`
 - `docs/VEROEFFENTLICHEN.md`, `docs/QA.md`, `docs/import-vorlage.csv`, `docs/import-beispiel.md`
+- `docs/UX-AUDIT.md` – Bestandsaufnahme, Usability-Findings und die umgesetzten Verbesserungen (Stand 28.12.2026)
 
 ## Auf dem Smartphone installieren
 

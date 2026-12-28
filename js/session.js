@@ -45,6 +45,24 @@ export function createSessionFromPlan(plan, today, now = Date.now()) {
 }
 
 /**
+ * Sichtbarer Fortschritt einer Einheit. Gezählt werden bearbeitete Karten in
+ * der aktuellen Warteschlange – inklusive Wiederholungen, die nach einem
+ * Fehlversuch hinten angehängt wurden. So steht die Anzeige nie auf 100 %,
+ * solange noch eine Karte zu bearbeiten ist.
+ */
+export function getSessionProgress(session) {
+  const total = Array.isArray(session?.queue) ? session.queue.length : 0;
+  const currentIndex = Math.max(0, Math.min(total, Number(session?.currentIndex) || 0));
+  const completed = Math.min(total, currentIndex + (session?.phase === 'feedback' ? 1 : 0));
+  return {
+    completed,
+    total,
+    remaining: Math.max(0, total - completed),
+    percent: total > 0 ? Math.round((completed / total) * 100) : 0,
+  };
+}
+
+/**
  * Stellt sicher, dass die aktuelle Karte Übungsform und Optionen hat.
  * Mutiert die Session (die App speichert sie danach).
  */

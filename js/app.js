@@ -60,10 +60,10 @@ const SECONDARY_NAV = [
 
 const MOBILE_NAV = [
   { path: '/heute', label: 'Heute', icon: 'home' },
-  { path: '/lernen', label: 'Lernen', icon: 'learn' },
-  { path: '/wortschatz', label: 'Wörter', icon: 'words' },
+  { path: '/lernen', label: 'Lernen', icon: 'learn', badge: true },
+  { path: '/wortschatz', label: 'Wortschatz', icon: 'words' },
   { path: '/fortschritt', label: 'Fortschritt', icon: 'progress' },
-  { path: '/einstellungen', label: 'Mehr', icon: 'settings' },
+  { path: '/einstellungen', label: 'Mehr', icon: 'settings', match: ['/daten'], ariaLabel: 'Mehr – Einstellungen, Import und Backup' },
 ];
 
 const appEl = document.getElementById('app');
@@ -88,6 +88,8 @@ let updateNotified = false;
 let storageErrorShown = false;
 let audioSupported = false;
 let speechVoices = [];
+let leaveGuard = null;
+let lastRenderedHash = '#/heute';
 
 const systemTheme = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 const reducedMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
@@ -567,7 +569,7 @@ function navLink(item, extraClass = '') {
   const badge = item.badge
     ? `<span class="nav-item__count" id="nav-learn-count" hidden></span>`
     : '';
-  return `<a href="#${item.path}" class="nav-item ${extraClass}" data-route="${item.path}">
+  return `<a href="#${item.path}" class="nav-item ${extraClass}" data-route="${item.path}"${item.match ? ` data-route-match="${escapeHtml(item.match.join(','))}"` : ''}>
     <span class="nav-item__icon">${icon(item.icon, { size: 20 })}</span>
     <span class="nav-item__label">${escapeHtml(item.label)}</span>
     ${badge}
@@ -625,8 +627,8 @@ function renderShell() {
   const bottomNav = `
     <nav class="bottom-nav" aria-label="Mobile Navigation">
       ${MOBILE_NAV.map(
-        (item) => `<a href="#${item.path}" class="bottom-nav__item" data-route="${item.path}">
-          <span class="bottom-nav__icon">${icon(item.icon, { size: 21 })}</span>
+        (item) => `<a href="#${item.path}" class="bottom-nav__item" data-route="${item.path}"${item.match ? ` data-route-match="${escapeHtml(item.match.join(','))}"` : ''}${item.ariaLabel ? ` aria-label="${escapeHtml(item.ariaLabel)}"` : ''}>
+          <span class="bottom-nav__icon">${icon(item.icon, { size: 21 })}${item.badge ? '<span class="bottom-nav__count" data-learn-count hidden></span>' : ''}</span>
           <span class="bottom-nav__label">${escapeHtml(item.label)}</span>
         </a>`,
       ).join('')}
@@ -649,7 +651,8 @@ function renderShell() {
 function updateShell() {
   const today = getToday();
   document.querySelectorAll('[data-route]').forEach((link) => {
-    const active = link.getAttribute('data-route') === currentPath;
+    const aliases = (link.getAttribute('data-route-match') || '').split(',').filter(Boolean);
+    const active = link.getAttribute('data-route') === currentPath || aliases.includes(currentPath);
     link.classList.toggle('is-active', active);
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -668,12 +671,11 @@ function updateShell() {
     );
   }
   const dueCount = countDue(state.reviews, today);
-  const dueBadge = document.getElementById('nav-learn-count');
-  if (dueBadge) {
+  document.querySelectorAll('#nav-learn-count, [data-learn-count]').forEach((dueBadge) => {
     dueBadge.hidden = dueCount === 0;
     dueBadge.textContent = dueCount > 99 ? '99+' : String(dueCount);
     dueBadge.setAttribute('aria-label', `${dueCount} fällige Karten`);
-  }
+  });
   updateInstallUi();
   updateOnlineUi();
 }
@@ -736,6 +738,7 @@ async function renderRoute({ initial = false } = {}) {
     history.replaceState(null, '', onboarded ? '#/heute' : '#/willkommen');
     path = onboarded ? '/heute' : '/willkommen';
   }
+  lastRenderedHash = location.hash || '#/heute';
   if (currentPath === '/lernen' && path !== '/lernen' && session?.status === 'done') {
     session = null;
   }
@@ -928,6 +931,9 @@ const ctx = {
   refreshShell: () => {
     if (shellReady) updateShell();
   },
+  setLeaveGuard: (guard) => {
+    leaveGuard = typeof guard === 'function' ? guard : null;
+  },
   isModalOpen: () => Boolean(currentModal),
   keys: { reducedMotion: Boolean(reducedMotion?.matches) },
   schemaVersion: SCHEMA_VERSION,
@@ -941,6 +947,16 @@ const ctx = {
 document.addEventListener('click', (event) => {
   const target = event.target instanceof Element ? event.target : null;
   if (!target) return;
+  const skipLink = target.closest('.skip-link');
+  if (skipLink) {
+    event.preventDefault();
+    const targetMain = document.getElementById('main');
+    if (targetMain) {
+      targetMain.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: reducedMotion?.matches ? 'auto' : 'smooth' });
+    }
+    return;
+  }
   const speakTarget = target.closest('[data-speak]');
   if (speakTarget) {
     event.preventDefault();
@@ -976,8 +992,28 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-window.addEventListener('hashchange', () => {
+window.addEventListener('hashchange', async () => {
+  if (leaveGuard) {
+    let allow = false;
+    try {
+      allow = await leaveGuard();
+    } catch {
+      allow = false;
+    }
+    if (!allow) {
+      // URL und Ansicht bleiben auf dem bisherigen Stand; der Guard bleibt aktiv.
+      history.replaceState(null, '', lastRenderedHash);
+      return;
+    }
+    leaveGuard = null;
+  }
   renderRoute();
+});
+
+window.addEventListener('beforeunload', (event) => {
+  if (!leaveGuard) return;
+  event.preventDefault();
+  event.returnValue = '';
 });
 
 window.addEventListener('online', () => {

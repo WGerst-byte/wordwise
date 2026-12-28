@@ -100,7 +100,7 @@ auch ohne Internet.
    öffnen und die Begrüßung abschließen.
 2. Eine Karte beantworten, Seite neu laden: Der Fortschritt bleibt erhalten.
 3. In den DevTools unter **Application → Service Workers** prüfen, ob der
-   Worker aktiv ist; unter **Cache Storage** liegt `static-wordwise-v1.0.0`.
+   Worker aktiv ist; unter **Cache Storage** liegt `static-wordwise-v1.1.0`.
 4. Flugmodus/Offline-Modus aktivieren und die Seite neu laden: Sie muss
    weiter funktionieren.
 5. Auf dem Smartphone installieren und die App einmal im Standalone-Modus
