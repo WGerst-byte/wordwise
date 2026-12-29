@@ -1,6 +1,6 @@
 # Wordwise – Weiterentwicklung für jedes Alter
 
-Stand: 29. Dezember 2026 · Ausgangscommit: `43d26df` · Cache-Version: `wordwise-v1.2.0`
+Stand: 29. Dezember 2026 · Ausgangscommit: `43d26df` · Umsetzung: `e2972e0` · Cache-Version: `wordwise-v1.2.0`
 
 Diese Runde baut auf der bestehenden Wordwise-App und dem UX-Audit vom 28.12.2026 auf. Nichts wurde neu erfunden, kein Screen entfernt und kein Lernstand-Format gebrochen.
 
@@ -65,6 +65,7 @@ Die App bleibt vollständig lokal, offlinefähig, kontofrei und ohne Tracking.
 | Browser-Abläufe (Edge/Playwright, Headless) | **99/99 Prüfungen bestanden** |
 | Barrierefreiheit (axe-core 4.14.1, WCAG 2.0/2.1/2.2 A + AA) | **0 Verstöße in 12 Ansichten**; 12 Kontrastgruppen zur manuellen Prüfung markiert |
 | PWA/Offline | bestanden: Cache `static-wordwise-v1.2.0`, 38 Einträge, geänderte Dateien im Cache, Offline-Neuladen, Lerneinheit und „Lösung zeigen“ offline |
+| Veröffentlichung | Commit `e2972e0` auf `origin/main`; CI, GitHub Pages und Pages-Build erfolgreich. Die Live-App unter `https://wgerst-byte.github.io/wordwise/` bestand die Prüfung mit Cache `v1.2.0`, Schriftgrößen, Themenstreuung, Aufdecken, Lückensatz, Einstellungen und Offline-Neuladen. |
 
 Die Browserprüfung umfasste: Einstieg, Schriftgröße, Speichern/Reload, Themenstreuung, Aufdecken in Auswahl, Schreiben und Lückensatz, Lückensatz-Auswertung, Reload-Fortsetzung, falsche Antwort, Wiederholung, Abschlussauswertung, Pause/Fortsetzen sowie 320 × 568, 360 × 740, 390 × 844, 768 × 1024 und 1366 × 900 px mit Standard-, großer und sehr großer Schrift. Es gab keine Laufzeit-, Konsolen- oder HTTP-Fehler.
 
