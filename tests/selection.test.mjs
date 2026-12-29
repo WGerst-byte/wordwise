@@ -361,3 +361,48 @@ test('buildOptions mutiert weder Wörter noch Einstellungen', () => {
   assert.equal(JSON.stringify(optionWords), before);
   assert.equal(JSON.stringify(cfg), cfgBefore);
 });
+
+test('neue Wörter werden beim Einstieg über die Themen gestreut', () => {
+  const blocked = [
+    ...Array.from({ length: 12 }, (_, index) => ({
+      id: `z${index + 1}`,
+      en: `number${index + 1}`,
+      de: `Zahl ${index + 1}`,
+      topic: 'Zahlen',
+    })),
+    ...Array.from({ length: 12 }, (_, index) => ({
+      id: `e${index + 1}`,
+      en: `food${index + 1}`,
+      de: `Essen ${index + 1}`,
+      topic: 'Essen',
+    })),
+    ...Array.from({ length: 12 }, (_, index) => ({
+      id: `r${index + 1}`,
+      en: `trip${index + 1}`,
+      de: `Reise ${index + 1}`,
+      topic: 'Reisen',
+    })),
+  ];
+  const plan = buildSession({
+    words: blocked,
+    reviews: {},
+    settings: settings({ sessionMinutes: 10, newWordsPerDay: 12 }),
+    today: TODAY,
+  });
+  assert.equal(plan.items.length, 12);
+  assert.deepEqual(
+    [...new Set(plan.items.map((item) => item.topic))].sort(),
+    ['Essen', 'Reisen', 'Zahlen'],
+    'die erste Lektion enthält alle verfügbaren Themen',
+  );
+  assert.equal(plan.items.filter((item) => item.topic === 'Zahlen').length, 4);
+  assert.equal(plan.items.filter((item) => item.topic === 'Essen').length, 4);
+  assert.equal(plan.items.filter((item) => item.topic === 'Reisen').length, 4);
+  for (let i = 1; i < plan.items.length; i += 1) {
+    assert.notEqual(plan.items[i].topic, plan.items[i - 1].topic);
+  }
+  assert.ok(
+    plan.items.slice(0, 3).some((item) => item.wordId.startsWith('e')),
+    'nicht nur Wörter des ersten Themas',
+  );
+});

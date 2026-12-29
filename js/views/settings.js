@@ -130,7 +130,7 @@ export default function renderSettings(container, ctx, info = {}) {
                 <span class="settings-section__icon">${icon('learn', { size: 20 })}</span>
                 <div>
                   <h2 id="learning-title">Lernweise</h2>
-                  <p>Richtung, Übungsform und Toleranz – so, wie es für dich am angenehmsten ist.</p>
+                  <p>Richtung, Übungsform, Satzaufgaben und Toleranz – so, wie es für dich am angenehmsten ist.</p>
                 </div>
               </div>
 
@@ -173,6 +173,15 @@ export default function renderSettings(container, ctx, info = {}) {
                   ${icon('chevronDown', { size: 15 })}
                 </div>
               </div>
+
+              ${toggleRow({
+                id: 'sentenceExercises',
+                name: 'sentenceExercises',
+                label: 'Satzaufgaben',
+                help: 'In gemischten Runden und im Schreibmodus wird bei bekannten Wörtern gelegentlich aus einer Schreibaufgabe ein Lückensatz: Du ergänzt das englische Wort in einem echten Beispielsatz. Neue Wörter bleiben geschützt und werden nicht als Lückensatz abgefragt.',
+                checked: initial.sentenceExercises,
+                iconName: 'message',
+              })}
 
               ${toggleRow({
                 id: 'showHints',
@@ -221,7 +230,7 @@ export default function renderSettings(container, ctx, info = {}) {
                 <span class="settings-section__icon">${icon('sun', { size: 20 })}</span>
                 <div>
                   <h2 id="appearance-title">Darstellung</h2>
-                  <p>Warm und hell, ruhig und dunkel – oder passend zu deinem System.</p>
+                  <p>Farbe, Schriftgröße und Bewegung – passend zu dir.</p>
                 </div>
               </div>
               <fieldset class="theme-fieldset">
@@ -239,7 +248,35 @@ export default function renderSettings(container, ctx, info = {}) {
                   <span class="theme-option__body">${icon('moon', { size: 19 })}<span><strong>Dunkel</strong><small>Wald &amp; warmes Licht</small></span></span>
                 </label>
               </fieldset>
-              <p class="setting-help setting-help--below">${icon('info', { size: 14 })} Reduzierte Bewegung wird automatisch respektiert, wenn dein System „Bewegung reduzieren“ eingestellt hat.</p>
+
+              <div class="textsize-group" role="radiogroup" aria-labelledby="textsize-label">
+                <p class="setting-label" id="textsize-label">Schriftgröße</p>
+                <div class="theme-fieldset textsize-fieldset">
+                  <label class="theme-option">
+                    <input type="radio" name="textSize" value="normal" ${initial.textSize === 'normal' ? 'checked' : ''}>
+                    <span class="theme-option__body"><span class="textsize-sample textsize-sample--normal" aria-hidden="true">Aa</span><span><strong>Standard</strong><small>Wie bisher</small></span></span>
+                  </label>
+                  <label class="theme-option">
+                    <input type="radio" name="textSize" value="large" ${initial.textSize === 'large' ? 'checked' : ''}>
+                    <span class="theme-option__body"><span class="textsize-sample textsize-sample--large" aria-hidden="true">Aa</span><span><strong>Groß</strong><small>Deutlich größer</small></span></span>
+                  </label>
+                  <label class="theme-option">
+                    <input type="radio" name="textSize" value="xlarge" ${initial.textSize === 'xlarge' ? 'checked' : ''}>
+                    <span class="theme-option__body"><span class="textsize-sample textsize-sample--xlarge" aria-hidden="true">Aa</span><span><strong>Sehr groß</strong><small>Für entspanntes Lesen</small></span></span>
+                  </label>
+                </div>
+              </div>
+
+              ${toggleRow({
+                id: 'reduceMotion',
+                name: 'reduceMotion',
+                label: 'Ruhige Bewegung',
+                help: 'Reduziert Animationen und scrollt ohne Bewegung. Die Systemeinstellung „Bewegung reduzieren“ wird unabhängig davon immer respektiert.',
+                checked: initial.reduceMotion,
+                iconName: 'pause',
+              })}
+
+              <p class="setting-help setting-help--below">${icon('info', { size: 14 })} Schriftgröße, Farbschema und Bewegung gelten für die ganze App auf diesem Gerät.</p>
             </section>
           </div>
 
@@ -364,6 +401,9 @@ export default function renderSettings(container, ctx, info = {}) {
       direction: formData.get('direction'),
       answerMode: formData.get('answerMode'),
       theme: formData.get('theme'),
+      textSize: formData.get('textSize'),
+      reduceMotion: form.elements.reduceMotion.checked,
+      sentenceExercises: form.elements.sentenceExercises.checked,
       showHints: form.elements.showHints.checked,
       audioEnabled: form.elements.audioEnabled.checked,
       variantTolerance: form.elements.variantTolerance.checked,

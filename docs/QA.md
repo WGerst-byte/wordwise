@@ -2,7 +2,7 @@
 
 Stand: 27.12.2026 · Wordwise 1.0.0
 
-> **Hinweis:** Dieses Dokument beschreibt den QA-Stand vor dem UX-Update vom 28.12.2026. Die aktuellen Prüfungen (67 Tests) und Änderungen stehen in [UX-AUDIT.md](UX-AUDIT.md).
+> **Hinweis:** Dieses Dokument beschreibt den QA-Stand vor dem UX-Update vom 28.12.2026. Die Prüfungen des UX-Updates (67 Tests) stehen in [UX-AUDIT.md](UX-AUDIT.md); die Weiterentwicklung vom 29.12.2026 (75 Tests, 12 axe-Ansichten, 38 Cache-Einträge) steht in [WEITERENTWICKLUNG.md](WEITERENTWICKLUNG.md).
 
 Geprüft wurde die lokale Fassung im Projektordner `EnglischApp` und die
 veröffentlichte Fassung unter **https://wgerst-byte.github.io/wordwise/**.

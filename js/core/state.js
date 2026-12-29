@@ -27,6 +27,7 @@ export const ALLOWED_SESSION_MINUTES = Object.freeze([5, 10, 15, 20, 30]);
 export const ALLOWED_DIRECTIONS = Object.freeze(['mixed', ...DIRECTIONS]);
 export const ALLOWED_ANSWER_MODES = Object.freeze(['mixed', 'choice', 'typing']);
 export const ALLOWED_THEMES = Object.freeze(['system', 'light', 'dark']);
+export const ALLOWED_TEXT_SIZES = Object.freeze(['normal', 'large', 'xlarge']);
 
 export const DEFAULT_SETTINGS = Object.freeze({
   dailyGoal: 10,
@@ -39,6 +40,9 @@ export const DEFAULT_SETTINGS = Object.freeze({
   direction: 'mixed',
   answerMode: 'mixed',
   theme: 'system',
+  textSize: 'normal',
+  reduceMotion: false,
+  sentenceExercises: true,
 });
 
 export const ONBOARDING_PRESETS = Object.freeze([
@@ -118,6 +122,9 @@ export function normalizeSettings(raw = {}) {
     direction: pick(source.direction, ALLOWED_DIRECTIONS, DEFAULT_SETTINGS.direction),
     answerMode: pick(source.answerMode, ALLOWED_ANSWER_MODES, DEFAULT_SETTINGS.answerMode),
     theme: pick(source.theme, ALLOWED_THEMES, DEFAULT_SETTINGS.theme),
+    textSize: pick(source.textSize, ALLOWED_TEXT_SIZES, DEFAULT_SETTINGS.textSize),
+    reduceMotion: toBool(source.reduceMotion, DEFAULT_SETTINGS.reduceMotion),
+    sentenceExercises: toBool(source.sentenceExercises, DEFAULT_SETTINGS.sentenceExercises),
   };
 }
 

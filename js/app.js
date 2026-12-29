@@ -134,6 +134,18 @@ function applyTheme() {
   if (meta) meta.setAttribute('content', resolved === 'dark' ? '#101B17' : '#F5EFE4');
 }
 
+function applyTextPreferences() {
+  const size = state?.settings?.textSize || 'normal';
+  if (size === 'normal') delete document.documentElement.dataset.textSize;
+  else document.documentElement.dataset.textSize = size;
+  if (state?.settings?.reduceMotion) document.documentElement.dataset.reduceMotion = 'true';
+  else delete document.documentElement.dataset.reduceMotion;
+}
+
+function prefersReducedMotion() {
+  return Boolean(reducedMotion?.matches) || Boolean(state?.settings?.reduceMotion);
+}
+
 function loadVoices() {
   if (!audioSupported) return;
   try {
@@ -817,7 +829,7 @@ function startSession({ fresh = true } = {}) {
   return { started: true, empty: false, plan, session };
 }
 
-function submitSessionAnswer({ input = '', optionIndex = null } = {}) {
+function submitSessionAnswer({ input = '', optionIndex = null, reveal = false } = {}) {
   if (!session || session.status !== 'active') return { error: 'Es läuft gerade keine Einheit.' };
   const today = getToday();
   const d = getDerived();
@@ -826,6 +838,7 @@ function submitSessionAnswer({ input = '', optionIndex = null } = {}) {
     state,
     input,
     optionIndex,
+    reveal,
     today,
     words: d.words,
     lexicon: d.lexicon,
@@ -883,6 +896,7 @@ function commitState(nextState, { persist = true } = {}) {
     if (!ok) showStorageError();
   }
   applyTheme();
+  applyTextPreferences();
   if (shellReady) updateShell();
   return state;
 }
@@ -935,7 +949,9 @@ const ctx = {
     leaveGuard = typeof guard === 'function' ? guard : null;
   },
   isModalOpen: () => Boolean(currentModal),
-  keys: { reducedMotion: Boolean(reducedMotion?.matches) },
+  get keys() {
+    return { reducedMotion: prefersReducedMotion() };
+  },
   schemaVersion: SCHEMA_VERSION,
   baseWords: BASE_WORDS,
 };
@@ -953,7 +969,7 @@ document.addEventListener('click', (event) => {
     const targetMain = document.getElementById('main');
     if (targetMain) {
       targetMain.focus({ preventScroll: true });
-      window.scrollTo({ top: 0, behavior: reducedMotion?.matches ? 'auto' : 'smooth' });
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
     }
     return;
   }
@@ -1094,6 +1110,7 @@ async function registerServiceWorker() {
 async function boot() {
   setupAudio();
   applyTheme();
+  applyTextPreferences();
 
   const today = getToday();
   const d = getDerived();

@@ -5,6 +5,7 @@
 
 import { buildSession } from '../core/selection.js';
 import { buildHint } from '../core/matching.js';
+import { buildCloze } from '../core/cloze.js';
 import { getNextDueDate } from '../core/srs.js';
 import { dailyGoalProgress } from '../core/state.js';
 import { getConfusableEntries } from '../data.js';
@@ -165,7 +166,14 @@ export default function renderLearn(container, ctx) {
 
   function questionAside(item) {
     let tip;
-    if (item.retryCount > 0) {
+    if (item.exercise === 'cloze') {
+      tip = {
+        kicker: 'Wort im Satz',
+        title: 'Der Kontext trägt dich.',
+        text: 'Lies den Satz und die deutsche Übersetzung. Welches englische Wort passt in die Lücke? Du darfst einen Tipp nehmen.',
+        icon: 'message',
+      };
+    } else if (item.retryCount > 0) {
       tip = {
         kicker: 'Zweiter Anlauf',
         title: 'Kein Problem – noch einmal.',
@@ -189,8 +197,9 @@ export default function renderLearn(container, ctx) {
     }
     const state = getState();
     const shortcutRows = [];
-    shortcutRows.push(`<div><dt>${item.exercise === 'choice' ? '<kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd>' : '<kbd class="kbd">Enter</kbd>'}</dt><dd>${item.exercise === 'choice' ? 'Antwort wählen' : 'Antwort prüfen'}</dd></div>`);
-    if (item.exercise === 'typing' && state.settings.showHints) shortcutRows.push('<div><dt><kbd class="kbd">Alt</kbd>+<kbd class="kbd">H</kbd></dt><dd>Tipp einblenden</dd></div>');
+    const isTyped = item.exercise === 'typing' || item.exercise === 'cloze';
+    shortcutRows.push(`<div><dt>${item.exercise === 'choice' ? '<kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd>' : '<kbd class="kbd">Enter</kbd>'}</dt><dd>${item.exercise === 'choice' ? 'Antwort wählen' : item.exercise === 'cloze' ? 'Wort in die Lücke schreiben' : 'Antwort prüfen'}</dd></div>`);
+    if (isTyped && state.settings.showHints) shortcutRows.push('<div><dt><kbd class="kbd">Alt</kbd>+<kbd class="kbd">H</kbd></dt><dd>Tipp einblenden</dd></div>');
     if (audioReady() && item.direction === 'en-de') {
       shortcutRows.push(
         `<div><dt>${item.exercise === 'typing' ? '<kbd class="kbd">Alt</kbd>+<kbd class="kbd">L</kbd>' : '<kbd class="kbd">L</kbd>'}</dt><dd>Englisch anhören</dd></div>`,
@@ -221,19 +230,33 @@ export default function renderLearn(container, ctx) {
     }
     const state = getState();
     const isRecognition = item.direction === 'en-de';
+    const cloze = item.exercise === 'cloze' ? buildCloze(word) : null;
+    const isCloze = Boolean(cloze);
     const promptText = isRecognition ? word.en : word.de;
     const promptLang = isRecognition ? 'en' : 'de';
     const targetText = isRecognition ? word.de : word.en;
     const hint = buildHint(targetText);
-    const promptLabel = isRecognition ? 'Was bedeutet das auf Deutsch?' : 'Wie heißt das auf Englisch?';
-    const exerciseLabel = `${isRecognition ? 'Erkennen' : 'Abrufen'} · ${item.exercise === 'typing' ? 'Schreiben' : 'Auswahl'}`;
-    const showAudio = audioReady() && isRecognition;
+    const promptLabel = isCloze ? 'Welches englische Wort fehlt?' : isRecognition ? 'Was bedeutet das auf Deutsch?' : 'Wie heißt das auf Englisch?';
+    const exerciseKind = item.exercise === 'choice' ? 'Auswahl' : isCloze ? 'Satz ergänzen' : 'Schreiben';
+    const exerciseLabel = `${isRecognition ? 'Erkennen' : 'Abrufen'} · ${exerciseKind}`;
+    const showAudio = audioReady() && isRecognition && !isCloze;
     const progress = getSessionProgress(session);
+    const questionHeading = isCloze && cloze
+      ? `<h1 class="question-cloze" id="question-heading" tabindex="-1" lang="en">${escapeHtml(cloze.before)}<span class="cloze-blank" aria-hidden="true">_____</span><span class="sr-only">Lücke</span>${escapeHtml(cloze.after)}</h1>
+         ${word.exampleDe ? `<p class="question-cloze-de" lang="de">${escapeHtml(word.exampleDe)}</p>` : ''}`
+      : `<h1 class="question-word" id="question-heading" tabindex="-1" lang="${promptLang}">${escapeHtml(promptText)}</h1>`;
     const badge = item.retryCount > 0
       ? `<span class="badge badge--retry">${icon('rotate', { size: 13 })} Zweiter Anlauf</span>`
       : item.isNew
         ? `<span class="badge badge--new">${icon('sparkles', { size: 13 })} Neu für dich</span>`
         : `<span class="badge badge--due">${icon('rotate', { size: 13 })} Wiederholung</span>`;
+    const revealRow = `
+      <div class="question-skip-row">
+        <button type="button" class="link-btn question-skip" data-action="reveal">
+          ${icon('info', { size: 15 })} <span>Lösung zeigen</span>
+          <span class="question-skip__note">zählt als noch nicht gewusst</span>
+        </button>
+      </div>`;
 
     let answerArea = '';
     if (item.exercise === 'choice') {
@@ -251,10 +274,15 @@ export default function renderLearn(container, ctx) {
             .join('')}
         </div>
         <p class="answer-help" id="answer-help">${icon('info', { size: 14 })} Wähle die passende Antwort. <span class="keyboard-hint">Mit den Tasten <kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd> geht es noch schneller.</span></p>
+        ${revealRow}
       `;
     } else {
       const showHints = booleanSetting(state, 'showHints');
-      const placeholder = isRecognition ? 'Deutsche Übersetzung …' : 'Englische Übersetzung …';
+      const placeholder = isCloze
+        ? 'Fehlendes Wort …'
+        : isRecognition
+          ? 'Deutsche Übersetzung …'
+          : 'Englische Übersetzung …';
       const hintUsed = Boolean(item.hintUsed);
       answerArea = `
         <form id="answer-form" class="answer-form" autocomplete="off" novalidate>
@@ -264,7 +292,7 @@ export default function renderLearn(container, ctx) {
             <button type="submit" class="btn btn-primary btn-lg answer-submit">Prüfen ${icon('arrowRight', { size: 18 })}</button>
           </div>
           <p id="answer-error" class="form-error" hidden></p>
-          <p id="answer-help" class="answer-help">${icon('info', { size: 14 })} ${isRecognition ? 'Groß-/Kleinschreibung, Artikel und kleine Tippfehler sind kein Drama.' : 'Schreib die englische Entsprechung. Gängige Schreibvarianten und kleine Tippfehler werden tolerant behandelt.'}</p>
+          <p id="answer-help" class="answer-help">${icon('info', { size: 14 })} ${isCloze ? 'Schreib das englische Wort, das in die Lücke passt. Groß-/Kleinschreibung und kleine Tippfehler sind kein Drama.' : isRecognition ? 'Groß-/Kleinschreibung, Artikel und kleine Tippfehler sind kein Drama.' : 'Schreib die englische Entsprechung. Gängige Schreibvarianten und kleine Tippfehler werden tolerant behandelt.'}</p>
           ${
             showHints
               ? `<div class="hint-row">
@@ -276,11 +304,14 @@ export default function renderLearn(container, ctx) {
               : ''
           }
         </form>
+        ${revealRow}
       `;
     }
 
     let mobileTip = '';
-    if (item.retryCount > 0) {
+    if (isCloze) {
+      mobileTip = 'Satzaufgabe: Lies den Satz und die deutsche Übersetzung – welches englische Wort fehlt?';
+    } else if (item.retryCount > 0) {
       mobileTip = 'Zweiter Anlauf: Nimm dir einen Moment – die Auflösung kommt sofort.';
     } else if (item.isNew) {
       mobileTip = item.exercise === 'choice'
@@ -317,7 +348,7 @@ export default function renderLearn(container, ctx) {
                 ${showAudio ? audioButton(word.en, { label: 'Englisch anhören' }) : ''}
               </div>
               <p class="question-label" id="question-label">${promptLabel}</p>
-              <h1 class="question-word" id="question-heading" tabindex="-1" lang="${promptLang}">${escapeHtml(promptText)}</h1>
+              ${questionHeading}
               ${mobileTip ? `<p class="question-mobile-tip">${icon(item.retryCount > 0 ? 'rotate' : 'sparkles', { size: 15 })}<span>${escapeHtml(mobileTip)}</span></p>` : ''}
               ${answerArea}
             </article>
@@ -335,7 +366,10 @@ export default function renderLearn(container, ctx) {
       else container.querySelector('#question-heading')?.focus({ preventScroll: true });
     });
     const cardKind = item.retryCount > 0 ? 'Zweiter Anlauf' : item.isNew ? 'Neues Wort' : 'Wiederholung';
-    ctx.announce(`Frage ${Math.min(progress.completed + 1, progress.total)} von ${progress.total}: ${promptLabel} ${promptText}. ${cardKind}.`);
+    const questionText = isCloze && cloze
+      ? `Welches englische Wort fehlt? ${cloze.before}Lücke${cloze.after}. ${word.exampleDe || ''}`
+      : `${promptLabel} ${promptText}.`;
+    ctx.announce(`Frage ${Math.min(progress.completed + 1, progress.total)} von ${progress.total}: ${questionText} ${cardKind}.`);
   }
 
   function booleanSetting(state, key) {
@@ -365,10 +399,17 @@ export default function renderLearn(container, ctx) {
         notes.push(`Mit der vollständigen Form „${feedback.matched || feedback.expected}“ ist es perfekt.`);
       }
     } else if (feedback.status === 'incorrect') {
-      tone = 'incorrect';
-      iconName = 'rotate';
-      kicker = feedback.requeued ? 'Noch nicht – wir sehen uns gleich wieder' : 'Noch nicht – das wird später wiederholt';
-      title = feedback.requeued ? 'Das üben wir gleich noch einmal.' : 'Noch nicht ganz – kein Problem.';
+      if (feedback.revealed) {
+        tone = 'almost';
+        iconName = 'bulb';
+        kicker = 'Lösung angezeigt – zählt als noch nicht gewusst';
+        title = feedback.requeued ? 'Gleich noch einmal – dann klappt es.' : 'Für die nächste Runde vorgemerkt.';
+      } else {
+        tone = 'incorrect';
+        iconName = 'rotate';
+        kicker = feedback.requeued ? 'Noch nicht – wir sehen uns gleich wieder' : 'Noch nicht – das wird später wiederholt';
+        title = feedback.requeued ? 'Das üben wir gleich noch einmal.' : 'Noch nicht ganz – kein Problem.';
+      }
     } else if (feedback.easyApplied) {
       kicker = 'Als leicht markiert';
       title = 'Perfekt!';
@@ -411,12 +452,13 @@ export default function renderLearn(container, ctx) {
     const details = feedbackDetails(feedback, word);
     const audioOn = audioReady();
     const wrong = feedback.status === 'incorrect';
+    const revealed = Boolean(feedback.revealed);
     const canEasy = feedback.grade === 'good' && feedback.status === 'correct' && !feedback.easyApplied && !feedback.hintUsed;
     const isLast = session.currentIndex + 1 >= session.queue.length;
     const confusables = getConfusableEntries(word, ctx.getWords());
     const noteText = word.note ? word.note.replace(/^Falscher Freund:\s*/i, '') : '';
     const directionLabel = feedback.direction === 'en-de' ? 'EN → DE' : 'DE → EN';
-    const exerciseLabel = feedback.exercise === 'choice' ? 'Auswahl' : 'Schreiben';
+    const exerciseLabel = feedback.exercise === 'choice' ? 'Auswahl' : feedback.exercise === 'cloze' ? 'Satz ergänzen' : 'Schreiben';
     const expectedLang = feedback.direction === 'en-de' ? 'de' : 'en';
     const answerLabel = wrong ? 'Die Lösung' : feedback.status === 'almost' ? 'Richtig ist' : 'Richtig beantwortet';
     const hasExample = Boolean(word.exampleEn || word.exampleDe);
@@ -430,20 +472,26 @@ export default function renderLearn(container, ctx) {
           : hasMnemonic
             ? 'Lies dir kurz die Merkhilfe durch – dann geht es weiter.'
             : 'Dann geht es weiter.';
-      wrongTip = feedback.requeued
-        ? `Die Karte kommt in derselben Runde noch einmal. ${mention}`
-        : `Die Karte bleibt für die nächste Runde vorgemerkt. ${mention}`;
+      wrongTip = revealed
+        ? feedback.requeued
+          ? `Du hast die Lösung aufgedeckt. Nimm dir kurz das Beispiel mit – gleich versuchst du es selbst noch einmal.`
+          : `Du hast die Lösung aufgedeckt. Nimm dir kurz das Beispiel mit – die Karte ist für die nächste Runde vorgemerkt.`
+        : feedback.requeued
+          ? `Die Karte kommt in derselben Runde noch einmal. ${mention}`
+          : `Die Karte bleibt für die nächste Runde vorgemerkt. ${mention}`;
     }
     const rightTip = hasExample
       ? 'Nimm dir einen Moment für das Beispiel. Danach wartet schon die nächste Karte.'
       : hasMnemonic
         ? 'Nimm dir einen Moment für die Merkhilfe. Danach wartet schon die nächste Karte.'
         : 'Danach wartet schon die nächste Karte.';
-    const asideTitle = wrong
-      ? feedback.requeued
-        ? 'Gleich noch einmal – ganz in Ruhe.'
-        : 'Beim nächsten Mal sitzt es.'
-      : 'Weiter im Rhythmus.';
+    const asideTitle = revealed
+      ? 'Jetzt kennst du die Lösung.'
+      : wrong
+        ? feedback.requeued
+          ? 'Gleich noch einmal – ganz in Ruhe.'
+          : 'Beim nächsten Mal sitzt es.'
+        : 'Weiter im Rhythmus.';
 
     const notesHtml = details.notes.length
       ? `<ul class="feedback-notes">${details.notes.map((note) => `<li>${escapeHtml(note)}</li>`).join('')}</ul>`
@@ -482,7 +530,7 @@ export default function renderLearn(container, ctx) {
               ${
                 wrong
                   ? `<p class="feedback-user-answer feedback-expected">Richtige Antwort: <strong lang="${expectedLang}">${escapeHtml(feedback.expected || '–')}</strong></p>
-                     <p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>`
+                     ${revealed ? '' : `<p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>`}`
                   : ''
               }
             </article>
@@ -530,8 +578,8 @@ export default function renderLearn(container, ctx) {
           </div>
           <aside class="learn-aside" aria-label="Tastenkürzel">
             <div class="card learn-tip learn-tip--compact">
-              <span class="learn-tip__icon">${icon(wrong ? 'rotate' : 'check', { size: 22 })}</span>
-              <p class="eyebrow">${wrong ? 'Fehler sind Lernstoff' : 'Schön gemacht'}</p>
+              <span class="learn-tip__icon">${icon(revealed ? 'bulb' : wrong ? 'rotate' : 'check', { size: 22 })}</span>
+              <p class="eyebrow">${revealed ? 'Lösung angesehen' : wrong ? 'Fehler sind Lernstoff' : 'Schön gemacht'}</p>
               <h2>${asideTitle}</h2>
               <p>${escapeHtml(wrong ? wrongTip : rightTip)}</p>
             </div>
@@ -550,13 +598,13 @@ export default function renderLearn(container, ctx) {
     `;
 
     const announcement = wrong
-      ? `${details.title} ${word.en} – ${word.de}. Richtige Antwort: ${feedback.expected || '–'}. Deine Antwort: ${feedback.input || '–'}. ${details.notes.join(' ')}`
+      ? `${details.title} ${word.en} – ${word.de}. Richtige Antwort: ${feedback.expected || '–'}. ${revealed ? '' : `Deine Antwort: ${feedback.input || '–'}. `}${details.notes.join(' ')}`
       : `${details.title} ${word.en} – ${word.de}. ${details.notes.join(' ')}`;
     ctx.announce(announcement);
     window.requestAnimationFrame(() => {
       const feedbackEl = container.querySelector('.feedback');
       const nextBtn = container.querySelector('#next-button');
-      const reduce = Boolean(container.ownerDocument?.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+      const reduce = Boolean(ctx.keys?.reducedMotion);
       feedbackEl?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
       nextBtn?.focus({ preventScroll: true });
     });
@@ -723,6 +771,21 @@ export default function renderLearn(container, ctx) {
     renderAll();
   }
 
+  function revealAnswer() {
+    if (busy) return;
+    const session = getActive();
+    if (!session || session.phase !== 'question') return;
+    busy = true;
+    const result = ctx.submitSessionAnswer({ reveal: true });
+    if (result.error) {
+      busy = false;
+      ctx.toast(result.error, { type: 'info' });
+      return;
+    }
+    busy = false;
+    renderAll();
+  }
+
   function goNext() {
     if (busy) return;
     const session = getActive();
@@ -752,7 +815,7 @@ export default function renderLearn(container, ctx) {
     if (!session || session.phase !== 'question') return;
     const { item } = currentWord(session);
     const state = getState();
-    if (!item || item.exercise !== 'typing' || !state.settings.showHints || item.hintUsed) return;
+    if (!item || !['typing', 'cloze'].includes(item.exercise) || !state.settings.showHints || item.hintUsed) return;
     item.hintUsed = true;
     ctx.prepareSession();
     const hintBox = container.querySelector('#hint-box');
@@ -850,6 +913,9 @@ export default function renderLearn(container, ctx) {
     } else if (action === 'hint') {
       event.preventDefault();
       revealHint();
+    } else if (action === 'reveal') {
+      event.preventDefault();
+      revealAnswer();
     } else if (action === 'next') {
       event.preventDefault();
       goNext();

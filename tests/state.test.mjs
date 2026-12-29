@@ -62,6 +62,9 @@ test('Einstellungen werden begrenzt und unbekannte Werte sicher ersetzt', () => 
     direction: 'quer',
     answerMode: 'typing',
     theme: 'dark',
+    textSize: 'riesig',
+    reduceMotion: 'ja',
+    sentenceExercises: 0,
   });
   assert.equal(normalized.dailyGoal, 100);
   assert.equal(normalized.sessionMinutes, DEFAULT_SETTINGS.sessionMinutes);
@@ -73,11 +76,24 @@ test('Einstellungen werden begrenzt und unbekannte Werte sicher ersetzt', () => 
   assert.equal(normalized.direction, 'mixed');
   assert.equal(normalized.answerMode, 'typing');
   assert.equal(normalized.theme, 'dark');
+  assert.equal(normalized.textSize, DEFAULT_SETTINGS.textSize);
+  assert.equal(normalized.reduceMotion, DEFAULT_SETTINGS.reduceMotion);
+  assert.equal(normalized.sentenceExercises, DEFAULT_SETTINGS.sentenceExercises);
 
-  const more = normalizeSettings({ dailyGoal: 30, sessionMinutes: 20, newWordsPerDay: 12 });
+  const more = normalizeSettings({
+    dailyGoal: 30,
+    sessionMinutes: 20,
+    newWordsPerDay: 12,
+    textSize: 'xlarge',
+    reduceMotion: true,
+    sentenceExercises: false,
+  });
   assert.equal(more.dailyGoal, 30);
   assert.equal(more.sessionMinutes, 20);
   assert.equal(more.newWordsPerDay, 12);
+  assert.equal(more.textSize, 'xlarge');
+  assert.equal(more.reduceMotion, true);
+  assert.equal(more.sentenceExercises, false);
 });
 
 test('Tagesziele sind am ersten Tag in einer Einheit erreichbar', () => {

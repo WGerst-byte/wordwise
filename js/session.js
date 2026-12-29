@@ -12,7 +12,8 @@ import {
   chooseExercise,
   requeueAfterMiss,
 } from './core/selection.js';
-import { checkAnswer, getExpectedAnswer } from './core/matching.js';
+import { buildCloze } from './core/cloze.js';
+import { checkAnswer, getAcceptedAnswers, getExpectedAnswer } from './core/matching.js';
 import {
   applyAnswerToState,
   registerSessionFinished,
@@ -70,16 +71,30 @@ export function ensureCurrentExercise(session, { state, words, lexicon = null, r
   if (!session || session.status !== 'active') return session;
   const item = session.queue[session.currentIndex];
   if (!item) return session;
-  if (item.exercise === 'choice' || item.exercise === 'typing') return session;
+  if (item.exercise === 'choice' || item.exercise === 'typing' || item.exercise === 'cloze') return session;
   const word = words.find((candidate) => candidate.id === item.wordId);
   if (!word) return session;
   const review = state.reviews?.[item.wordId] || null;
-  const exercise = chooseExercise({
+  let exercise = chooseExercise({
     review,
     direction: item.direction,
     settings: state.settings,
     random,
   });
+  // Aus einer Schreibaufgabe kann gelegentlich eine Satzaufgabe werden – aber
+  // nur für bereits bekannte Wörter, nicht für den ersten Kontakt und nicht
+  // im reinen Auswahlmodus. So bleibt die erste Begegnung geschützt.
+  if (
+    exercise === 'typing' &&
+    state.settings?.sentenceExercises !== false &&
+    (Number(item.retryCount) || 0) === 0 &&
+    review?.firstSeenAt &&
+    buildCloze(word) &&
+    Number(random()) < 0.4
+  ) {
+    exercise = 'cloze';
+    item.direction = 'de-en';
+  }
   item.exercise = exercise;
   item.hintUsed = false;
   item.options =
@@ -113,6 +128,7 @@ export function submitAnswer({
   state,
   input = '',
   optionIndex = null,
+  reveal = false,
   today,
   words,
   lexicon = null,
@@ -126,7 +142,20 @@ export function submitAnswer({
   const expected = getExpectedAnswer(word, item.direction);
   let result;
 
-  if (item.exercise === 'choice') {
+  if (reveal) {
+    // Wer nicht weiterweiß, darf die Lösung aufdecken. Das zählt bewusst als
+    // „noch nicht gewusst“ und plant die Karte für dieselbe Runde neu ein.
+    result = {
+      status: 'incorrect',
+      reason: 'revealed',
+      expected,
+      accepted: getAcceptedAnswers(word, item.direction, words, lexicon),
+      matched: null,
+      input: '',
+    };
+    input = '';
+    optionIndex = null;
+  } else if (item.exercise === 'choice') {
     if (!Number.isInteger(optionIndex) || !item.options?.[optionIndex]) {
       return { error: 'Bitte wähle eine Antwort aus.' };
     }
@@ -219,6 +248,7 @@ export function submitAnswer({
     retryCount: Number(item.retryCount) || 0,
     isFirstAttempt,
     wasNew,
+    revealed: Boolean(reveal),
     requeued,
     easyApplied: false,
     previousReview: applied.previousReview,

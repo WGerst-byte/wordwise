@@ -9,6 +9,7 @@ import { escapeHtml, formatNumber, topicPill } from '../ui.js';
 
 export default function renderWelcome(container, ctx) {
   let selectedId = 'regular';
+  let textSize = ctx.getState().settings?.textSize || 'normal';
 
   const sample = ctx.getWords().find((word) => word.en === 'house' && word.de === 'Haus') || {
     en: 'house',
@@ -40,11 +41,12 @@ export default function renderWelcome(container, ctx) {
           <p class="eyebrow">Englisch lernen, ganz bei dir</p>
           <h1 id="welcome-title" tabindex="-1">Englisch,<br><em>das bleibt.</em></h1>
           <p class="welcome__lead">
-            Kleine Runden, kluge Wiederholungen, echte Beispielsätze – so bleibt Englisch hängen.
+            Kleine Runden, kluge Wiederholungen, echte Beispielsätze – für jedes Alter und in deinem Tempo.
           </p>
           <ul class="welcome__features">
             <li>${icon('check', { size: 16 })}<span><strong>${formatNumber(BASE_WORD_COUNT)} Grundwörter</strong> aus 15 Themen, alle mit Beispielsatz</span></li>
             <li>${icon('check', { size: 16 })}<span><strong>Kluge Wiederholungen</strong>, die sich deinem Tempo anpassen</span></li>
+            <li>${icon('check', { size: 16 })}<span><strong>Für jedes Alter:</strong> große Schrift, ruhige Bewegung, Audio und ein Tempo, das passt</span></li>
             <li>${icon('check', { size: 16 })}<span><strong>Ganz lokal:</strong> kein Konto, keine Werbung, kein Tracking</span></li>
           </ul>
 
@@ -69,7 +71,21 @@ export default function renderWelcome(container, ctx) {
         <div class="welcome__setup">
           <div class="welcome-panel">
             <div class="welcome-panel__head">
-              <p class="eyebrow">Dein Rhythmus</p>
+              <div class="welcome-panel__meta">
+                <p class="eyebrow">Dein Rhythmus</p>
+                <div class="textsize-switch" role="group" aria-label="Schriftgröße wählen">
+                  ${[
+                    ['normal', 'A', 'Standard'],
+                    ['large', 'A+', 'Groß'],
+                    ['xlarge', 'A++', 'Sehr groß'],
+                  ]
+                    .map(
+                      ([value, label, name]) =>
+                        `<button type="button" class="textsize-switch__btn" data-textsize-choice="${value}" aria-pressed="${textSize === value}" title="Schriftgröße ${name}">${label}<span class="sr-only"> – Schriftgröße ${name}</span></button>`,
+                    )
+                    .join('')}
+                </div>
+              </div>
               <h2>Wie möchtest du starten?</h2>
               <p>Wähle ein Tempo, das gut in deinen Alltag passt. Du kannst alles später ändern.</p>
             </div>
@@ -120,6 +136,7 @@ export default function renderWelcome(container, ctx) {
   const startLabel = container.querySelector('#start-button-label');
   const startButton = container.querySelector('#start-button');
   const customizeButton = container.querySelector('#customize-button');
+  const textSizeButtons = [...container.querySelectorAll('[data-textsize-choice]')];
 
   function selectPreset(id) {
     selectedId = id;
@@ -154,8 +171,24 @@ export default function renderWelcome(container, ctx) {
     ctx.navigate('/lernen');
   }
 
+  function selectTextSize(value) {
+    textSize = value;
+    textSizeButtons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.textsizeChoice === value));
+    });
+    const current = ctx.getState();
+    ctx.setState(
+      normalizeState({ ...current, settings: { ...current.settings, textSize: value } }),
+    );
+    const name = { normal: 'Standard', large: 'Groß', xlarge: 'Sehr groß' }[value] || value;
+    ctx.announce?.(`Schriftgröße: ${name}.`);
+  }
+
   presetButtons.forEach((button) => {
     button.addEventListener('click', () => selectPreset(button.dataset.preset));
+  });
+  textSizeButtons.forEach((button) => {
+    button.addEventListener('click', () => selectTextSize(button.dataset.textsizeChoice));
   });
   startButton?.addEventListener('click', () => finishOnboarding(false));
   customizeButton?.addEventListener('click', () => finishOnboarding(true));

@@ -251,7 +251,7 @@ commute;pendeln;Alltag;I commute to work by train.;Ich pendle mit dem Zug zur Ar
     const heading = previewEl.querySelector('#import-preview-title');
     if (!(heading instanceof HTMLElement)) return;
     previewEl.scrollIntoView({
-      behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      behavior: ctx.keys?.reducedMotion ? 'auto' : 'smooth',
       block: 'start',
     });
     heading.focus({ preventScroll: true });

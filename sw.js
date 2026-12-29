@@ -11,7 +11,7 @@
  * Bei Änderungen an gecachten Dateien VERSION erhöhen.
  */
 
-const VERSION = 'wordwise-v1.1.0';
+const VERSION = 'wordwise-v1.2.0';
 const CACHE_NAME = `static-${VERSION}`;
 
 const APP_SHELL = [
@@ -42,6 +42,7 @@ const APP_SHELL = [
   './js/core/srs.js',
   './js/core/matching.js',
   './js/core/variants.js',
+  './js/core/cloze.js',
   './js/core/selection.js',
   './js/core/importer.js',
   './js/core/state.js',

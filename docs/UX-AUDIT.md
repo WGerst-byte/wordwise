@@ -4,6 +4,8 @@ Stand: 28.12.2026 · Scope: Oberfläche, Onboarding, Lernfluss, Formulare, Navig
 Kein Screen wurde gelöscht. Selten genutzte Inhalte auf „Heute“ wurden nur in ein aufklappbares „Mehr entdecken“ verschoben.
 Die Zeilenangaben beziehen sich auf den Stand nach der Umsetzung; bei späteren Änderungen können sie sich verschieben.
 
+> **Hinweis:** Dieses Dokument beschreibt das UX-Update vom 28.12.2026 (67 Tests, Cache `wordwise-v1.1.0`). Die Weiterentwicklung vom 29.12.2026 (75 Tests, Cache `wordwise-v1.2.0` mit 38 Einträgen, Lesbarkeit, Aufdecken und Satzaufgaben) steht in [WEITERENTWICKLUNG.md](WEITERENTWICKLUNG.md).
+
 ## 1. Bestandsaufnahme
 
 ### Technik

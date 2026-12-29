@@ -66,7 +66,7 @@ Alternativ kannst du Git for Windows installieren; danach genügen `git add
 
 **Wichtig:** Wurden Dateien geändert, die im `APP_SHELL` von `sw.js` stehen
 (z. B. HTML, CSS, JS, Daten, Bilder), dort `VERSION` erhöhen (z. B.
-`wordwise-v1.0.1`). Sonst zeigen bereits installierte Geräte unter Umständen
+`wordwise-v1.2.1`). Sonst zeigen bereits installierte Geräte unter Umständen
 noch die alte App-Shell. Der Pages-Workflow deployt danach automatisch; die
 App bietet bei geöffneter Seite „Eine neue Version von Wordwise ist
 verfügbar“ mit „Jetzt aktualisieren“ an.
@@ -100,7 +100,7 @@ auch ohne Internet.
    öffnen und die Begrüßung abschließen.
 2. Eine Karte beantworten, Seite neu laden: Der Fortschritt bleibt erhalten.
 3. In den DevTools unter **Application → Service Workers** prüfen, ob der
-   Worker aktiv ist; unter **Cache Storage** liegt `static-wordwise-v1.1.0`.
+   Worker aktiv ist; unter **Cache Storage** liegt `static-wordwise-v1.2.0`.
 4. Flugmodus/Offline-Modus aktivieren und die Seite neu laden: Sie muss
    weiter funktionieren.
 5. Auf dem Smartphone installieren und die App einmal im Standalone-Modus
